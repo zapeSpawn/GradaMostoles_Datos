@@ -1,0 +1,423 @@
+{
+ "version": 1,
+ "id": "2026-2027_futbol-7_1a-fase-de-liga_benjamin-g3",
+ "deporte": "FÚTBOL 7",
+ "fase": "1ª FASE DE LIGA",
+ "categoria": "BENJAMÍN",
+ "grupo": "3",
+ "temporada": "2026/2027",
+ "actualizado": "2026-11-27T18:32:08+00:00",
+ "equipos": [
+  {
+   "clave": "ASD MOSTOLES EUROVAN 2000",
+   "nombre": "ASD MÓSTOLES EUROVAN 2000",
+   "topic": "eq-97f342bd7b945284ce4e"
+  },
+  {
+   "clave": "CD ESTORIL II C",
+   "nombre": "CD ESTORIL II \"C\"",
+   "topic": "eq-8eed847e4fee720e6a5e"
+  },
+  {
+   "clave": "CD MOSTOLES URJC",
+   "nombre": "CD MÓSTOLES URJC",
+   "topic": "eq-8a1000bbd22f4047b2f1"
+  },
+  {
+   "clave": "CDE TECHNITEAM MOSTOLES B",
+   "nombre": "CDE TECHNITEAM MÓSTOLES \"B\"",
+   "topic": "eq-44a2487328feb03ad6c3"
+  },
+  {
+   "clave": "CONSTELACIONES MOSTOLES B",
+   "nombre": "CONSTELACIONES MÓSTOLES \"B\"",
+   "topic": "eq-d70b809c7721a684793a"
+  }
+ ],
+ "partidos": [
+  {
+   "id": "j01-cde-techniteam-mostoles-b-vs-cd-estoril-ii-c",
+   "jornada": 1,
+   "orden": 1,
+   "local": "CDE TECHNITEAM MÓSTOLES \"B\"",
+   "visitante": "CD ESTORIL II \"C\"",
+   "local_clave": "CDE TECHNITEAM MOSTOLES B",
+   "visitante_clave": "CD ESTORIL II C",
+   "fecha": "2026-11-06",
+   "hora": "17:50",
+   "instalacion": "IKER CAMPO 2 ZONA \"A\"",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j01-cd-mostoles-urjc-vs-asd-mostoles-eurovan-2000",
+   "jornada": 1,
+   "orden": 2,
+   "local": "CD MÓSTOLES URJC",
+   "visitante": "ASD MÓSTOLES EUROVAN 2000",
+   "local_clave": "CD MOSTOLES URJC",
+   "visitante_clave": "ASD MOSTOLES EUROVAN 2000",
+   "fecha": "2026-11-06",
+   "hora": "17:50",
+   "instalacion": "IKER CAMPO 2 ZONA \"B\"",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j02-constelaciones-mostoles-b-vs-cd-mostoles-urjc",
+   "jornada": 2,
+   "orden": 1,
+   "local": "CONSTELACIONES MÓSTOLES \"B\"",
+   "visitante": "CD MÓSTOLES URJC",
+   "local_clave": "CONSTELACIONES MOSTOLES B",
+   "visitante_clave": "CD MOSTOLES URJC",
+   "fecha": "2026-11-13",
+   "hora": "17:50",
+   "instalacion": "IKER CAMPO 2 ZONA \"A\"",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j02-asd-mostoles-eurovan-2000-vs-cde-techniteam-mostoles-b",
+   "jornada": 2,
+   "orden": 2,
+   "local": "ASD MÓSTOLES EUROVAN 2000",
+   "visitante": "CDE TECHNITEAM MÓSTOLES \"B\"",
+   "local_clave": "ASD MOSTOLES EUROVAN 2000",
+   "visitante_clave": "CDE TECHNITEAM MOSTOLES B",
+   "fecha": "2026-11-13",
+   "hora": "17:50",
+   "instalacion": "IKER CAMPO 2 ZONA \"B\"",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j03-cd-estoril-ii-c-vs-asd-mostoles-eurovan-2000",
+   "jornada": 3,
+   "orden": 1,
+   "local": "CD ESTORIL II \"C\"",
+   "visitante": "ASD MÓSTOLES EUROVAN 2000",
+   "local_clave": "CD ESTORIL II C",
+   "visitante_clave": "ASD MOSTOLES EUROVAN 2000",
+   "fecha": "2026-11-20",
+   "hora": "17:50",
+   "instalacion": "IKER CAMPO 2 ZONA \"A\"",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j03-cde-techniteam-mostoles-b-vs-constelaciones-mostoles-b",
+   "jornada": 3,
+   "orden": 2,
+   "local": "CDE TECHNITEAM MÓSTOLES \"B\"",
+   "visitante": "CONSTELACIONES MÓSTOLES \"B\"",
+   "local_clave": "CDE TECHNITEAM MOSTOLES B",
+   "visitante_clave": "CONSTELACIONES MOSTOLES B",
+   "fecha": "2026-11-20",
+   "hora": "17:50",
+   "instalacion": "IKER CAMPO 2 ZONA \"B\"",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j04-cd-mostoles-urjc-vs-cde-techniteam-mostoles-b",
+   "jornada": 4,
+   "orden": 1,
+   "local": "CD MÓSTOLES URJC",
+   "visitante": "CDE TECHNITEAM MÓSTOLES \"B\"",
+   "local_clave": "CD MOSTOLES URJC",
+   "visitante_clave": "CDE TECHNITEAM MOSTOLES B",
+   "fecha": "2026-11-27",
+   "hora": "17:50",
+   "instalacion": "IKER CAMPO 2 ZONA \"A\"",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j04-constelaciones-mostoles-b-vs-cd-estoril-ii-c",
+   "jornada": 4,
+   "orden": 2,
+   "local": "CONSTELACIONES MÓSTOLES \"B\"",
+   "visitante": "CD ESTORIL II \"C\"",
+   "local_clave": "CONSTELACIONES MOSTOLES B",
+   "visitante_clave": "CD ESTORIL II C",
+   "fecha": "2026-11-27",
+   "hora": "17:50",
+   "instalacion": "IKER CAMPO 2 ZONA \"B\"",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j05-asd-mostoles-eurovan-2000-vs-constelaciones-mostoles-b",
+   "jornada": 5,
+   "orden": 1,
+   "local": "ASD MÓSTOLES EUROVAN 2000",
+   "visitante": "CONSTELACIONES MÓSTOLES \"B\"",
+   "local_clave": "ASD MOSTOLES EUROVAN 2000",
+   "visitante_clave": "CONSTELACIONES MOSTOLES B",
+   "fecha": "2026-12-11",
+   "hora": "17:50",
+   "instalacion": "IKER CAMPO 2 ZONA \"A\"",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j05-cd-estoril-ii-c-vs-cd-mostoles-urjc",
+   "jornada": 5,
+   "orden": 2,
+   "local": "CD ESTORIL II \"C\"",
+   "visitante": "CD MÓSTOLES URJC",
+   "local_clave": "CD ESTORIL II C",
+   "visitante_clave": "CD MOSTOLES URJC",
+   "fecha": "2026-12-11",
+   "hora": "17:50",
+   "instalacion": "IKER CAMPO 2 ZONA \"B\"",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j06-cd-estoril-ii-c-vs-cde-techniteam-mostoles-b",
+   "jornada": 6,
+   "orden": 1,
+   "local": "CD ESTORIL II \"C\"",
+   "visitante": "CDE TECHNITEAM MÓSTOLES \"B\"",
+   "local_clave": "CD ESTORIL II C",
+   "visitante_clave": "CDE TECHNITEAM MOSTOLES B",
+   "fecha": "2027-01-08",
+   "hora": "17:50",
+   "instalacion": "IKER CAMPO 2 ZONA \"A\"",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j06-asd-mostoles-eurovan-2000-vs-cd-mostoles-urjc",
+   "jornada": 6,
+   "orden": 2,
+   "local": "ASD MÓSTOLES EUROVAN 2000",
+   "visitante": "CD MÓSTOLES URJC",
+   "local_clave": "ASD MOSTOLES EUROVAN 2000",
+   "visitante_clave": "CD MOSTOLES URJC",
+   "fecha": "2027-01-08",
+   "hora": "17:50",
+   "instalacion": "IKER CAMPO 2 ZONA \"B\"",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j07-cd-mostoles-urjc-vs-constelaciones-mostoles-b",
+   "jornada": 7,
+   "orden": 1,
+   "local": "CD MÓSTOLES URJC",
+   "visitante": "CONSTELACIONES MÓSTOLES \"B\"",
+   "local_clave": "CD MOSTOLES URJC",
+   "visitante_clave": "CONSTELACIONES MOSTOLES B",
+   "fecha": "2027-01-15",
+   "hora": "17:50",
+   "instalacion": "IKER CAMPO 2 ZONA \"A\"",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j07-cde-techniteam-mostoles-b-vs-asd-mostoles-eurovan-2000",
+   "jornada": 7,
+   "orden": 2,
+   "local": "CDE TECHNITEAM MÓSTOLES \"B\"",
+   "visitante": "ASD MÓSTOLES EUROVAN 2000",
+   "local_clave": "CDE TECHNITEAM MOSTOLES B",
+   "visitante_clave": "ASD MOSTOLES EUROVAN 2000",
+   "fecha": "2027-01-15",
+   "hora": "17:50",
+   "instalacion": "IKER CAMPO 2 ZONA \"B\"",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j08-asd-mostoles-eurovan-2000-vs-cd-estoril-ii-c",
+   "jornada": 8,
+   "orden": 1,
+   "local": "ASD MÓSTOLES EUROVAN 2000",
+   "visitante": "CD ESTORIL II \"C\"",
+   "local_clave": "ASD MOSTOLES EUROVAN 2000",
+   "visitante_clave": "CD ESTORIL II C",
+   "fecha": "2027-01-22",
+   "hora": "17:50",
+   "instalacion": "IKER CAMPO 2 ZONA \"A\"",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j08-constelaciones-mostoles-b-vs-cde-techniteam-mostoles-b",
+   "jornada": 8,
+   "orden": 2,
+   "local": "CONSTELACIONES MÓSTOLES \"B\"",
+   "visitante": "CDE TECHNITEAM MÓSTOLES \"B\"",
+   "local_clave": "CONSTELACIONES MOSTOLES B",
+   "visitante_clave": "CDE TECHNITEAM MOSTOLES B",
+   "fecha": "2027-01-22",
+   "hora": "17:50",
+   "instalacion": "IKER CAMPO 2 ZONA \"B\"",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j09-cde-techniteam-mostoles-b-vs-cd-mostoles-urjc",
+   "jornada": 9,
+   "orden": 1,
+   "local": "CDE TECHNITEAM MÓSTOLES \"B\"",
+   "visitante": "CD MÓSTOLES URJC",
+   "local_clave": "CDE TECHNITEAM MOSTOLES B",
+   "visitante_clave": "CD MOSTOLES URJC",
+   "fecha": "2027-01-29",
+   "hora": "17:50",
+   "instalacion": "IKER CAMPO 2 ZONA \"A\"",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j09-cd-estoril-ii-c-vs-constelaciones-mostoles-b",
+   "jornada": 9,
+   "orden": 2,
+   "local": "CD ESTORIL II \"C\"",
+   "visitante": "CONSTELACIONES MÓSTOLES \"B\"",
+   "local_clave": "CD ESTORIL II C",
+   "visitante_clave": "CONSTELACIONES MOSTOLES B",
+   "fecha": "2027-01-29",
+   "hora": "17:50",
+   "instalacion": "IKER CAMPO 2 ZONA \"B\"",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j10-constelaciones-mostoles-b-vs-asd-mostoles-eurovan-2000",
+   "jornada": 10,
+   "orden": 1,
+   "local": "CONSTELACIONES MÓSTOLES \"B\"",
+   "visitante": "ASD MÓSTOLES EUROVAN 2000",
+   "local_clave": "CONSTELACIONES MOSTOLES B",
+   "visitante_clave": "ASD MOSTOLES EUROVAN 2000",
+   "fecha": "2027-02-05",
+   "hora": "17:50",
+   "instalacion": "IKER CAMPO 2 ZONA \"A\"",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j10-cd-mostoles-urjc-vs-cd-estoril-ii-c",
+   "jornada": 10,
+   "orden": 2,
+   "local": "CD MÓSTOLES URJC",
+   "visitante": "CD ESTORIL II \"C\"",
+   "local_clave": "CD MOSTOLES URJC",
+   "visitante_clave": "CD ESTORIL II C",
+   "fecha": "2027-02-05",
+   "hora": "17:50",
+   "instalacion": "IKER CAMPO 2 ZONA \"B\"",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  }
+ ],
+ "descansos": [
+  {
+   "jornada": 1,
+   "equipo": "CONSTELACIONES MÓSTOLES \"B\"",
+   "clave": "CONSTELACIONES MOSTOLES B"
+  },
+  {
+   "jornada": 2,
+   "equipo": "CD ESTORIL II \"C\"",
+   "clave": "CD ESTORIL II C"
+  },
+  {
+   "jornada": 3,
+   "equipo": "CD MÓSTOLES URJC",
+   "clave": "CD MOSTOLES URJC"
+  },
+  {
+   "jornada": 4,
+   "equipo": "ASD MÓSTOLES EUROVAN 2000",
+   "clave": "ASD MOSTOLES EUROVAN 2000"
+  },
+  {
+   "jornada": 5,
+   "equipo": "CDE TECHNITEAM MÓSTOLES \"B\"",
+   "clave": "CDE TECHNITEAM MOSTOLES B"
+  },
+  {
+   "jornada": 6,
+   "equipo": "CONSTELACIONES MÓSTOLES \"B\"",
+   "clave": "CONSTELACIONES MOSTOLES B"
+  },
+  {
+   "jornada": 7,
+   "equipo": "CD ESTORIL II \"C\"",
+   "clave": "CD ESTORIL II C"
+  },
+  {
+   "jornada": 8,
+   "equipo": "CD MÓSTOLES URJC",
+   "clave": "CD MOSTOLES URJC"
+  },
+  {
+   "jornada": 9,
+   "equipo": "ASD MÓSTOLES EUROVAN 2000",
+   "clave": "ASD MOSTOLES EUROVAN 2000"
+  },
+  {
+   "jornada": 10,
+   "equipo": "CDE TECHNITEAM MÓSTOLES \"B\"",
+   "clave": "CDE TECHNITEAM MOSTOLES B"
+  }
+ ],
+ "clasificaciones": {},
+ "jornada_clasificacion": null,
+ "documentos": [
+  {
+   "tipo": "CALENDARIO DE ENCUENTROS",
+   "url": "https://www.mostoles.es/MostolesDeporte/es/campeonatos-municipales-deporte-infantil/futbol-7/calendario.ficheros/1499708-CALENDARIO%201%C2%AA%20FASE%20F%C3%9ATBOL%207%20BENJAMIN%20GRUPO%203.%2026-27.pdf",
+   "hash": "37a257cfd6730a9a323a880397479d6cd33d4bfd0a9047e5bbc6ddb88cbc52ba",
+   "fecha_generacion": "2026-11-05T14:52:00",
+   "jornada": null,
+   "procesado": "2026-11-27T18:32:08+00:00"
+  }
+ ]
+}

@@ -1,0 +1,423 @@
+{
+ "version": 1,
+ "id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g1",
+ "deporte": "FÚTBOL SALA",
+ "fase": "1ª FASE DE LIGA",
+ "categoria": "BENJAMÍN",
+ "grupo": "1",
+ "temporada": "2026/2027",
+ "actualizado": "2026-11-27T18:32:08+00:00",
+ "equipos": [
+  {
+   "clave": "CDE ANDRES SEGOVIA C",
+   "nombre": "CDE ANDRÉS SEGOVIA \"C\"",
+   "topic": "eq-33d4354a32581cad4ecc"
+  },
+  {
+   "clave": "CIUDAD DE ROMA INTERSALA B",
+   "nombre": "CIUDAD DE ROMA-INTERSALA \"B\"",
+   "topic": "eq-f06be521eb593e8b7b38"
+  },
+  {
+   "clave": "INTER VILLA A",
+   "nombre": "INTER VILLA \"A\"",
+   "topic": "eq-f2eb1156327752a7485d"
+  },
+  {
+   "clave": "LA VILLA MOSTOLES B",
+   "nombre": "LA VILLA MÓSTOLES \"B\"",
+   "topic": "eq-b04f17de45eb5b5b8128"
+  },
+  {
+   "clave": "MOST SUR FS M DELIBES A",
+   "nombre": "MÓST.SUR FS-M. DELIBES \"A\"",
+   "topic": "eq-c5588c572eb7371973bd"
+  }
+ ],
+ "partidos": [
+  {
+   "id": "j01-inter-villa-a-vs-ciudad-de-roma-intersala-b",
+   "jornada": 1,
+   "orden": 1,
+   "local": "INTER VILLA \"A\"",
+   "visitante": "CIUDAD DE ROMA-INTERSALA \"B\"",
+   "local_clave": "INTER VILLA A",
+   "visitante_clave": "CIUDAD DE ROMA INTERSALA B",
+   "fecha": "2026-11-07",
+   "hora": "12:00",
+   "instalacion": "COLEGIO VILLA DE MÓSTOLES",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j01-la-villa-mostoles-b-vs-most-sur-fs-m-delibes-a",
+   "jornada": 1,
+   "orden": 2,
+   "local": "LA VILLA MÓSTOLES \"B\"",
+   "visitante": "MÓST.SUR FS-M. DELIBES \"A\"",
+   "local_clave": "LA VILLA MOSTOLES B",
+   "visitante_clave": "MOST SUR FS M DELIBES A",
+   "fecha": "2026-11-07",
+   "hora": "12:00",
+   "instalacion": "PISTA VILLAEUROPA",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j02-cde-andres-segovia-c-vs-la-villa-mostoles-b",
+   "jornada": 2,
+   "orden": 1,
+   "local": "CDE ANDRÉS SEGOVIA \"C\"",
+   "visitante": "LA VILLA MÓSTOLES \"B\"",
+   "local_clave": "CDE ANDRES SEGOVIA C",
+   "visitante_clave": "LA VILLA MOSTOLES B",
+   "fecha": "2026-11-14",
+   "hora": "12:00",
+   "instalacion": "ANDRES SEGOVIA",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j02-most-sur-fs-m-delibes-a-vs-inter-villa-a",
+   "jornada": 2,
+   "orden": 2,
+   "local": "MÓST.SUR FS-M. DELIBES \"A\"",
+   "visitante": "INTER VILLA \"A\"",
+   "local_clave": "MOST SUR FS M DELIBES A",
+   "visitante_clave": "INTER VILLA A",
+   "fecha": "2026-11-14",
+   "hora": "11:00",
+   "instalacion": "MIGUEL DELIBES",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j03-ciudad-de-roma-intersala-b-vs-most-sur-fs-m-delibes-a",
+   "jornada": 3,
+   "orden": 1,
+   "local": "CIUDAD DE ROMA-INTERSALA \"B\"",
+   "visitante": "MÓST.SUR FS-M. DELIBES \"A\"",
+   "local_clave": "CIUDAD DE ROMA INTERSALA B",
+   "visitante_clave": "MOST SUR FS M DELIBES A",
+   "fecha": "2026-11-21",
+   "hora": "10:00",
+   "instalacion": "CIUDAD DE ROMA",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j03-inter-villa-a-vs-cde-andres-segovia-c",
+   "jornada": 3,
+   "orden": 2,
+   "local": "INTER VILLA \"A\"",
+   "visitante": "CDE ANDRÉS SEGOVIA \"C\"",
+   "local_clave": "INTER VILLA A",
+   "visitante_clave": "CDE ANDRES SEGOVIA C",
+   "fecha": "2026-11-21",
+   "hora": "12:00",
+   "instalacion": "COLEGIO VILLA DE MÓSTOLES",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j04-la-villa-mostoles-b-vs-inter-villa-a",
+   "jornada": 4,
+   "orden": 1,
+   "local": "LA VILLA MÓSTOLES \"B\"",
+   "visitante": "INTER VILLA \"A\"",
+   "local_clave": "LA VILLA MOSTOLES B",
+   "visitante_clave": "INTER VILLA A",
+   "fecha": "2026-12-12",
+   "hora": "12:00",
+   "instalacion": "PISTA VILLAEUROPA",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j04-cde-andres-segovia-c-vs-ciudad-de-roma-intersala-b",
+   "jornada": 4,
+   "orden": 2,
+   "local": "CDE ANDRÉS SEGOVIA \"C\"",
+   "visitante": "CIUDAD DE ROMA-INTERSALA \"B\"",
+   "local_clave": "CDE ANDRES SEGOVIA C",
+   "visitante_clave": "CIUDAD DE ROMA INTERSALA B",
+   "fecha": "2026-12-12",
+   "hora": "12:00",
+   "instalacion": "ANDRES SEGOVIA",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j05-most-sur-fs-m-delibes-a-vs-cde-andres-segovia-c",
+   "jornada": 5,
+   "orden": 1,
+   "local": "MÓST.SUR FS-M. DELIBES \"A\"",
+   "visitante": "CDE ANDRÉS SEGOVIA \"C\"",
+   "local_clave": "MOST SUR FS M DELIBES A",
+   "visitante_clave": "CDE ANDRES SEGOVIA C",
+   "fecha": "2026-12-19",
+   "hora": "11:00",
+   "instalacion": "MIGUEL DELIBES",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j05-ciudad-de-roma-intersala-b-vs-la-villa-mostoles-b",
+   "jornada": 5,
+   "orden": 2,
+   "local": "CIUDAD DE ROMA-INTERSALA \"B\"",
+   "visitante": "LA VILLA MÓSTOLES \"B\"",
+   "local_clave": "CIUDAD DE ROMA INTERSALA B",
+   "visitante_clave": "LA VILLA MOSTOLES B",
+   "fecha": "2026-12-19",
+   "hora": "10:00",
+   "instalacion": "CIUDAD DE ROMA",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j06-ciudad-de-roma-intersala-b-vs-inter-villa-a",
+   "jornada": 6,
+   "orden": 1,
+   "local": "CIUDAD DE ROMA-INTERSALA \"B\"",
+   "visitante": "INTER VILLA \"A\"",
+   "local_clave": "CIUDAD DE ROMA INTERSALA B",
+   "visitante_clave": "INTER VILLA A",
+   "fecha": "2027-01-09",
+   "hora": "10:00",
+   "instalacion": "CIUDAD DE ROMA",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j06-most-sur-fs-m-delibes-a-vs-la-villa-mostoles-b",
+   "jornada": 6,
+   "orden": 2,
+   "local": "MÓST.SUR FS-M. DELIBES \"A\"",
+   "visitante": "LA VILLA MÓSTOLES \"B\"",
+   "local_clave": "MOST SUR FS M DELIBES A",
+   "visitante_clave": "LA VILLA MOSTOLES B",
+   "fecha": "2027-01-09",
+   "hora": "11:00",
+   "instalacion": "MIGUEL DELIBES",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j07-la-villa-mostoles-b-vs-cde-andres-segovia-c",
+   "jornada": 7,
+   "orden": 1,
+   "local": "LA VILLA MÓSTOLES \"B\"",
+   "visitante": "CDE ANDRÉS SEGOVIA \"C\"",
+   "local_clave": "LA VILLA MOSTOLES B",
+   "visitante_clave": "CDE ANDRES SEGOVIA C",
+   "fecha": "2027-01-16",
+   "hora": "12:00",
+   "instalacion": "PISTA VILLAEUROPA",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j07-inter-villa-a-vs-most-sur-fs-m-delibes-a",
+   "jornada": 7,
+   "orden": 2,
+   "local": "INTER VILLA \"A\"",
+   "visitante": "MÓST.SUR FS-M. DELIBES \"A\"",
+   "local_clave": "INTER VILLA A",
+   "visitante_clave": "MOST SUR FS M DELIBES A",
+   "fecha": "2027-01-16",
+   "hora": "12:00",
+   "instalacion": "COLEGIO VILLA DE MÓSTOLES",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j08-most-sur-fs-m-delibes-a-vs-ciudad-de-roma-intersala-b",
+   "jornada": 8,
+   "orden": 1,
+   "local": "MÓST.SUR FS-M. DELIBES \"A\"",
+   "visitante": "CIUDAD DE ROMA-INTERSALA \"B\"",
+   "local_clave": "MOST SUR FS M DELIBES A",
+   "visitante_clave": "CIUDAD DE ROMA INTERSALA B",
+   "fecha": "2027-01-23",
+   "hora": "11:00",
+   "instalacion": "MIGUEL DELIBES",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j08-cde-andres-segovia-c-vs-inter-villa-a",
+   "jornada": 8,
+   "orden": 2,
+   "local": "CDE ANDRÉS SEGOVIA \"C\"",
+   "visitante": "INTER VILLA \"A\"",
+   "local_clave": "CDE ANDRES SEGOVIA C",
+   "visitante_clave": "INTER VILLA A",
+   "fecha": "2027-01-23",
+   "hora": "12:00",
+   "instalacion": "ANDRES SEGOVIA",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j09-inter-villa-a-vs-la-villa-mostoles-b",
+   "jornada": 9,
+   "orden": 1,
+   "local": "INTER VILLA \"A\"",
+   "visitante": "LA VILLA MÓSTOLES \"B\"",
+   "local_clave": "INTER VILLA A",
+   "visitante_clave": "LA VILLA MOSTOLES B",
+   "fecha": "2027-01-30",
+   "hora": "12:00",
+   "instalacion": "COLEGIO VILLA DE MÓSTOLES",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j09-ciudad-de-roma-intersala-b-vs-cde-andres-segovia-c",
+   "jornada": 9,
+   "orden": 2,
+   "local": "CIUDAD DE ROMA-INTERSALA \"B\"",
+   "visitante": "CDE ANDRÉS SEGOVIA \"C\"",
+   "local_clave": "CIUDAD DE ROMA INTERSALA B",
+   "visitante_clave": "CDE ANDRES SEGOVIA C",
+   "fecha": "2027-01-30",
+   "hora": "10:00",
+   "instalacion": "CIUDAD DE ROMA",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j10-cde-andres-segovia-c-vs-most-sur-fs-m-delibes-a",
+   "jornada": 10,
+   "orden": 1,
+   "local": "CDE ANDRÉS SEGOVIA \"C\"",
+   "visitante": "MÓST.SUR FS-M. DELIBES \"A\"",
+   "local_clave": "CDE ANDRES SEGOVIA C",
+   "visitante_clave": "MOST SUR FS M DELIBES A",
+   "fecha": "2027-02-06",
+   "hora": "12:00",
+   "instalacion": "ANDRES SEGOVIA",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j10-la-villa-mostoles-b-vs-ciudad-de-roma-intersala-b",
+   "jornada": 10,
+   "orden": 2,
+   "local": "LA VILLA MÓSTOLES \"B\"",
+   "visitante": "CIUDAD DE ROMA-INTERSALA \"B\"",
+   "local_clave": "LA VILLA MOSTOLES B",
+   "visitante_clave": "CIUDAD DE ROMA INTERSALA B",
+   "fecha": "2027-02-06",
+   "hora": "12:00",
+   "instalacion": "PISTA VILLAEUROPA",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  }
+ ],
+ "descansos": [
+  {
+   "jornada": 1,
+   "equipo": "CDE ANDRÉS SEGOVIA \"C\"",
+   "clave": "CDE ANDRES SEGOVIA C"
+  },
+  {
+   "jornada": 2,
+   "equipo": "CIUDAD DE ROMA-INTERSALA \"B\"",
+   "clave": "CIUDAD DE ROMA INTERSALA B"
+  },
+  {
+   "jornada": 3,
+   "equipo": "LA VILLA MÓSTOLES \"B\"",
+   "clave": "LA VILLA MOSTOLES B"
+  },
+  {
+   "jornada": 4,
+   "equipo": "MÓST.SUR FS-M. DELIBES \"A\"",
+   "clave": "MOST SUR FS M DELIBES A"
+  },
+  {
+   "jornada": 5,
+   "equipo": "INTER VILLA \"A\"",
+   "clave": "INTER VILLA A"
+  },
+  {
+   "jornada": 6,
+   "equipo": "CDE ANDRÉS SEGOVIA \"C\"",
+   "clave": "CDE ANDRES SEGOVIA C"
+  },
+  {
+   "jornada": 7,
+   "equipo": "CIUDAD DE ROMA-INTERSALA \"B\"",
+   "clave": "CIUDAD DE ROMA INTERSALA B"
+  },
+  {
+   "jornada": 8,
+   "equipo": "LA VILLA MÓSTOLES \"B\"",
+   "clave": "LA VILLA MOSTOLES B"
+  },
+  {
+   "jornada": 9,
+   "equipo": "MÓST.SUR FS-M. DELIBES \"A\"",
+   "clave": "MOST SUR FS M DELIBES A"
+  },
+  {
+   "jornada": 10,
+   "equipo": "INTER VILLA \"A\"",
+   "clave": "INTER VILLA A"
+  }
+ ],
+ "clasificaciones": {},
+ "jornada_clasificacion": null,
+ "documentos": [
+  {
+   "tipo": "CALENDARIO DE ENCUENTROS",
+   "url": "https://www.mostoles.es/MostolesDeporte/es/campeonatos-municipales-deporte-infantil/futbol-sala/calendario/calendario-serie-basica.ficheros/1499687-F%C3%9ATBOL%20SALA%20CALENDARIO%20DE%20LIGA%20BENJAMIN%201%C2%AA%20FASE%20GRUPO%201.pdf",
+   "hash": "c38756e06631e0ea42d144dcf58366bddbba49eb75b419201457f8ad808dba29",
+   "fecha_generacion": "2026-11-04T19:57:00",
+   "jornada": null,
+   "procesado": "2026-11-27T18:32:08+00:00"
+  }
+ ]
+}

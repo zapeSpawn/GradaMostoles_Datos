@@ -1,0 +1,261 @@
+{
+ "version": 1,
+ "id": "2026-2027_balonmano_1a-fase-de-liga_alevin-g2",
+ "deporte": "BALONMANO",
+ "fase": "1ª FASE DE LIGA",
+ "categoria": "ALEVIN",
+ "grupo": "2",
+ "temporada": "2026/2027",
+ "actualizado": "2026-11-27T18:32:08+00:00",
+ "equipos": [
+  {
+   "clave": "ANDRES TORREJON",
+   "nombre": "ANDRÉS TORREJÓN",
+   "topic": "eq-11e5932e7c1dbba29da2"
+  },
+  {
+   "clave": "LEONARDO DA VINCI",
+   "nombre": "LEONARDO DA VINCI",
+   "topic": "eq-1dbbd7e3f3491576152d"
+  },
+  {
+   "clave": "LEON FELIPE",
+   "nombre": "LEÓN FELIPE",
+   "topic": "eq-aadbbe4a6f50761fc486"
+  },
+  {
+   "clave": "MARUJA MALLO A",
+   "nombre": "MARUJA MALLO \"A\"",
+   "topic": "eq-d4340b1b7f2060d7d6b1"
+  },
+  {
+   "clave": "PRINCIPE DE ASTURIAS",
+   "nombre": "PRINCIPE DE ASTURIAS",
+   "topic": "eq-ae76a5e809688ef5cd30"
+  },
+  {
+   "clave": "ROSALIA DE CASTRO",
+   "nombre": "ROSALÍA DE CASTRO",
+   "topic": "eq-8b549f1ba1c67cd428bd"
+  }
+ ],
+ "partidos": [
+  {
+   "id": "j01-rosalia-de-castro-vs-leonardo-da-vinci",
+   "jornada": 1,
+   "orden": 1,
+   "local": "ROSALÍA DE CASTRO",
+   "visitante": "LEONARDO DA VINCI",
+   "local_clave": "ROSALIA DE CASTRO",
+   "visitante_clave": "LEONARDO DA VINCI",
+   "fecha": null,
+   "hora": null,
+   "instalacion": null,
+   "goles_local": 10,
+   "goles_visitante": 16,
+   "incomparecencia": null,
+   "estado": "jugado"
+  },
+  {
+   "id": "j01-maruja-mallo-a-vs-leon-felipe",
+   "jornada": 1,
+   "orden": 2,
+   "local": "MARUJA MALLO \"A\"",
+   "visitante": "LEÓN FELIPE",
+   "local_clave": "MARUJA MALLO A",
+   "visitante_clave": "LEON FELIPE",
+   "fecha": null,
+   "hora": null,
+   "instalacion": null,
+   "goles_local": 14,
+   "goles_visitante": 5,
+   "incomparecencia": null,
+   "estado": "jugado"
+  },
+  {
+   "id": "j01-andres-torrejon-vs-principe-de-asturias",
+   "jornada": 1,
+   "orden": 3,
+   "local": "ANDRÉS TORREJÓN",
+   "visitante": "PRINCIPE DE ASTURIAS",
+   "local_clave": "ANDRES TORREJON",
+   "visitante_clave": "PRINCIPE DE ASTURIAS",
+   "fecha": null,
+   "hora": null,
+   "instalacion": null,
+   "goles_local": 7,
+   "goles_visitante": 13,
+   "incomparecencia": null,
+   "estado": "jugado"
+  },
+  {
+   "id": "j02-leon-felipe-vs-andres-torrejon",
+   "jornada": 2,
+   "orden": 1,
+   "local": "LEÓN FELIPE",
+   "visitante": "ANDRÉS TORREJÓN",
+   "local_clave": "LEON FELIPE",
+   "visitante_clave": "ANDRES TORREJON",
+   "fecha": "2026-11-27",
+   "hora": null,
+   "instalacion": null,
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j02-leonardo-da-vinci-vs-principe-de-asturias",
+   "jornada": 2,
+   "orden": 2,
+   "local": "LEONARDO DA VINCI",
+   "visitante": "PRINCIPE DE ASTURIAS",
+   "local_clave": "LEONARDO DA VINCI",
+   "visitante_clave": "PRINCIPE DE ASTURIAS",
+   "fecha": "2026-11-27",
+   "hora": null,
+   "instalacion": null,
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j02-rosalia-de-castro-vs-maruja-mallo-a",
+   "jornada": 2,
+   "orden": 3,
+   "local": "ROSALÍA DE CASTRO",
+   "visitante": "MARUJA MALLO \"A\"",
+   "local_clave": "ROSALIA DE CASTRO",
+   "visitante_clave": "MARUJA MALLO A",
+   "fecha": "2026-11-27",
+   "hora": null,
+   "instalacion": null,
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  }
+ ],
+ "descansos": [],
+ "clasificaciones": {
+  "1": {
+   "fecha": "2026-11-20",
+   "filas": [
+    {
+     "posicion": 1,
+     "equipo": "MARUJA MALLO \"A\"",
+     "puntos": 3,
+     "jugados": 1,
+     "ganados": 1,
+     "empatados": 0,
+     "perdidos": 0,
+     "incomparecencias": 0,
+     "tantos_favor": 14,
+     "tantos_contra": 5,
+     "diferencia": 9,
+     "cociente": 2.8,
+     "sancion": 0,
+     "progresion": "+5",
+     "clave": "MARUJA MALLO A"
+    },
+    {
+     "posicion": 2,
+     "equipo": "LEONARDO DA VINCI",
+     "puntos": 3,
+     "jugados": 1,
+     "ganados": 1,
+     "empatados": 0,
+     "perdidos": 0,
+     "incomparecencias": 0,
+     "tantos_favor": 16,
+     "tantos_contra": 10,
+     "diferencia": 6,
+     "cociente": 1.6,
+     "sancion": 0,
+     "progresion": "+4",
+     "clave": "LEONARDO DA VINCI"
+    },
+    {
+     "posicion": 3,
+     "equipo": "PRINCIPE DE ASTURIAS",
+     "puntos": 3,
+     "jugados": 1,
+     "ganados": 1,
+     "empatados": 0,
+     "perdidos": 0,
+     "incomparecencias": 0,
+     "tantos_favor": 13,
+     "tantos_contra": 7,
+     "diferencia": 6,
+     "cociente": 1.86,
+     "sancion": 0,
+     "progresion": "+3",
+     "clave": "PRINCIPE DE ASTURIAS"
+    },
+    {
+     "posicion": 4,
+     "equipo": "ROSALÍA DE CASTRO",
+     "puntos": 1,
+     "jugados": 1,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 1,
+     "incomparecencias": 0,
+     "tantos_favor": 10,
+     "tantos_contra": 16,
+     "diferencia": -6,
+     "cociente": 0.63,
+     "sancion": 0,
+     "progresion": "+2",
+     "clave": "ROSALIA DE CASTRO"
+    },
+    {
+     "posicion": 5,
+     "equipo": "ANDRÉS TORREJÓN",
+     "puntos": 1,
+     "jugados": 1,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 1,
+     "incomparecencias": 0,
+     "tantos_favor": 7,
+     "tantos_contra": 13,
+     "diferencia": -6,
+     "cociente": 0.54,
+     "sancion": 0,
+     "progresion": "+1",
+     "clave": "ANDRES TORREJON"
+    },
+    {
+     "posicion": 6,
+     "equipo": "LEÓN FELIPE",
+     "puntos": 1,
+     "jugados": 1,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 1,
+     "incomparecencias": 0,
+     "tantos_favor": 5,
+     "tantos_contra": 14,
+     "diferencia": -9,
+     "cociente": 0.36,
+     "sancion": 0,
+     "progresion": "=",
+     "clave": "LEON FELIPE"
+    }
+   ]
+  }
+ },
+ "jornada_clasificacion": 1,
+ "documentos": [
+  {
+   "tipo": "CLASIFICACIONES",
+   "url": "https://www.mostoles.es/MostolesDeporte/es/campeonatos-municipales-deporte-infantil/balonmano/clasificaciones-resultados.ficheros/1504330-BALONMANO%20CAMPEONATO%20DE%20LIGA%20ALEVIN%20GRUPO%202.%20J.1.pdf",
+   "hash": "5cec191f32d73f1ca34f72677c6be294eb1cfbf3e09af18f3677897262872607",
+   "fecha_generacion": "2026-11-25T14:00:00",
+   "jornada": 1,
+   "procesado": "2026-11-27T18:32:08+00:00"
+  }
+ ]
+}

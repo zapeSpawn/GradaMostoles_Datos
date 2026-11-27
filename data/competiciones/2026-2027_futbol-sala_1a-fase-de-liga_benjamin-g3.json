@@ -1,0 +1,423 @@
+{
+ "version": 1,
+ "id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g3",
+ "deporte": "FÚTBOL SALA",
+ "fase": "1ª FASE DE LIGA",
+ "categoria": "BENJAMÍN",
+ "grupo": "3",
+ "temporada": "2026/2027",
+ "actualizado": "2026-11-27T18:32:08+00:00",
+ "equipos": [
+  {
+   "clave": "CIUDAD DE ROMA INTERSALA A",
+   "nombre": "CIUDAD DE ROMA-INTERSALA \"A\"",
+   "topic": "eq-3449a9abb8a54b4a5861"
+  },
+  {
+   "clave": "CONSTELACIONES MOSTOLES",
+   "nombre": "CONSTELACIONES MÓSTOLES",
+   "topic": "eq-58cfa85de6d8fbfdf387"
+  },
+  {
+   "clave": "FEDERICO GARCIA LORCA",
+   "nombre": "FEDERICO GARCÍA LORCA",
+   "topic": "eq-38efb82f0e961f54420d"
+  },
+  {
+   "clave": "LA VILLA MOSTOLES C",
+   "nombre": "LA VILLA MÓSTOLES \"C\"",
+   "topic": "eq-359204f549b00012556c"
+  },
+  {
+   "clave": "MOST SUR FS M DELIBES B",
+   "nombre": "MÓST.SUR FS-M. DELIBES \"B\"",
+   "topic": "eq-24b7022a88c3e78f271f"
+  }
+ ],
+ "partidos": [
+  {
+   "id": "j01-la-villa-mostoles-c-vs-constelaciones-mostoles",
+   "jornada": 1,
+   "orden": 1,
+   "local": "LA VILLA MÓSTOLES \"C\"",
+   "visitante": "CONSTELACIONES MÓSTOLES",
+   "local_clave": "LA VILLA MOSTOLES C",
+   "visitante_clave": "CONSTELACIONES MOSTOLES",
+   "fecha": "2026-11-07",
+   "hora": "12:00",
+   "instalacion": "PISTA DE LAS CUMBRES",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j01-ciudad-de-roma-intersala-a-vs-most-sur-fs-m-delibes-b",
+   "jornada": 1,
+   "orden": 2,
+   "local": "CIUDAD DE ROMA-INTERSALA \"A\"",
+   "visitante": "MÓST.SUR FS-M. DELIBES \"B\"",
+   "local_clave": "CIUDAD DE ROMA INTERSALA A",
+   "visitante_clave": "MOST SUR FS M DELIBES B",
+   "fecha": "2026-11-07",
+   "hora": "11:00",
+   "instalacion": "CIUDAD DE ROMA",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j02-federico-garcia-lorca-vs-ciudad-de-roma-intersala-a",
+   "jornada": 2,
+   "orden": 1,
+   "local": "FEDERICO GARCÍA LORCA",
+   "visitante": "CIUDAD DE ROMA-INTERSALA \"A\"",
+   "local_clave": "FEDERICO GARCIA LORCA",
+   "visitante_clave": "CIUDAD DE ROMA INTERSALA A",
+   "fecha": "2026-11-14",
+   "hora": "11:00",
+   "instalacion": "FEDERICO GARCIA LORCA",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j02-most-sur-fs-m-delibes-b-vs-la-villa-mostoles-c",
+   "jornada": 2,
+   "orden": 2,
+   "local": "MÓST.SUR FS-M. DELIBES \"B\"",
+   "visitante": "LA VILLA MÓSTOLES \"C\"",
+   "local_clave": "MOST SUR FS M DELIBES B",
+   "visitante_clave": "LA VILLA MOSTOLES C",
+   "fecha": "2026-11-14",
+   "hora": "10:00",
+   "instalacion": "MIGUEL DELIBES",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j03-constelaciones-mostoles-vs-most-sur-fs-m-delibes-b",
+   "jornada": 3,
+   "orden": 1,
+   "local": "CONSTELACIONES MÓSTOLES",
+   "visitante": "MÓST.SUR FS-M. DELIBES \"B\"",
+   "local_clave": "CONSTELACIONES MOSTOLES",
+   "visitante_clave": "MOST SUR FS M DELIBES B",
+   "fecha": "2026-11-21",
+   "hora": "10:00",
+   "instalacion": "VILLAFONTANA PISTA 2",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j03-la-villa-mostoles-c-vs-federico-garcia-lorca",
+   "jornada": 3,
+   "orden": 2,
+   "local": "LA VILLA MÓSTOLES \"C\"",
+   "visitante": "FEDERICO GARCÍA LORCA",
+   "local_clave": "LA VILLA MOSTOLES C",
+   "visitante_clave": "FEDERICO GARCIA LORCA",
+   "fecha": "2026-11-21",
+   "hora": "12:00",
+   "instalacion": "PISTA DE LAS CUMBRES",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j04-ciudad-de-roma-intersala-a-vs-la-villa-mostoles-c",
+   "jornada": 4,
+   "orden": 1,
+   "local": "CIUDAD DE ROMA-INTERSALA \"A\"",
+   "visitante": "LA VILLA MÓSTOLES \"C\"",
+   "local_clave": "CIUDAD DE ROMA INTERSALA A",
+   "visitante_clave": "LA VILLA MOSTOLES C",
+   "fecha": "2026-12-12",
+   "hora": "11:00",
+   "instalacion": "CIUDAD DE ROMA",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j04-federico-garcia-lorca-vs-constelaciones-mostoles",
+   "jornada": 4,
+   "orden": 2,
+   "local": "FEDERICO GARCÍA LORCA",
+   "visitante": "CONSTELACIONES MÓSTOLES",
+   "local_clave": "FEDERICO GARCIA LORCA",
+   "visitante_clave": "CONSTELACIONES MOSTOLES",
+   "fecha": "2026-12-12",
+   "hora": "11:00",
+   "instalacion": "FEDERICO GARCIA LORCA",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j05-most-sur-fs-m-delibes-b-vs-federico-garcia-lorca",
+   "jornada": 5,
+   "orden": 1,
+   "local": "MÓST.SUR FS-M. DELIBES \"B\"",
+   "visitante": "FEDERICO GARCÍA LORCA",
+   "local_clave": "MOST SUR FS M DELIBES B",
+   "visitante_clave": "FEDERICO GARCIA LORCA",
+   "fecha": "2026-12-19",
+   "hora": "10:00",
+   "instalacion": "MIGUEL DELIBES",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j05-constelaciones-mostoles-vs-ciudad-de-roma-intersala-a",
+   "jornada": 5,
+   "orden": 2,
+   "local": "CONSTELACIONES MÓSTOLES",
+   "visitante": "CIUDAD DE ROMA-INTERSALA \"A\"",
+   "local_clave": "CONSTELACIONES MOSTOLES",
+   "visitante_clave": "CIUDAD DE ROMA INTERSALA A",
+   "fecha": "2026-12-19",
+   "hora": "11:00",
+   "instalacion": "VILLAFONTANA PISTA 1",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j06-constelaciones-mostoles-vs-la-villa-mostoles-c",
+   "jornada": 6,
+   "orden": 1,
+   "local": "CONSTELACIONES MÓSTOLES",
+   "visitante": "LA VILLA MÓSTOLES \"C\"",
+   "local_clave": "CONSTELACIONES MOSTOLES",
+   "visitante_clave": "LA VILLA MOSTOLES C",
+   "fecha": "2027-01-09",
+   "hora": "11:00",
+   "instalacion": "VILLAFONTANA PISTA 1",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j06-most-sur-fs-m-delibes-b-vs-ciudad-de-roma-intersala-a",
+   "jornada": 6,
+   "orden": 2,
+   "local": "MÓST.SUR FS-M. DELIBES \"B\"",
+   "visitante": "CIUDAD DE ROMA-INTERSALA \"A\"",
+   "local_clave": "MOST SUR FS M DELIBES B",
+   "visitante_clave": "CIUDAD DE ROMA INTERSALA A",
+   "fecha": "2027-01-09",
+   "hora": "10:00",
+   "instalacion": "MIGUEL DELIBES",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j07-ciudad-de-roma-intersala-a-vs-federico-garcia-lorca",
+   "jornada": 7,
+   "orden": 1,
+   "local": "CIUDAD DE ROMA-INTERSALA \"A\"",
+   "visitante": "FEDERICO GARCÍA LORCA",
+   "local_clave": "CIUDAD DE ROMA INTERSALA A",
+   "visitante_clave": "FEDERICO GARCIA LORCA",
+   "fecha": "2027-01-16",
+   "hora": "11:00",
+   "instalacion": "CIUDAD DE ROMA",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j07-la-villa-mostoles-c-vs-most-sur-fs-m-delibes-b",
+   "jornada": 7,
+   "orden": 2,
+   "local": "LA VILLA MÓSTOLES \"C\"",
+   "visitante": "MÓST.SUR FS-M. DELIBES \"B\"",
+   "local_clave": "LA VILLA MOSTOLES C",
+   "visitante_clave": "MOST SUR FS M DELIBES B",
+   "fecha": "2027-01-16",
+   "hora": "12:00",
+   "instalacion": "PISTA DE LAS CUMBRES",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j08-most-sur-fs-m-delibes-b-vs-constelaciones-mostoles",
+   "jornada": 8,
+   "orden": 1,
+   "local": "MÓST.SUR FS-M. DELIBES \"B\"",
+   "visitante": "CONSTELACIONES MÓSTOLES",
+   "local_clave": "MOST SUR FS M DELIBES B",
+   "visitante_clave": "CONSTELACIONES MOSTOLES",
+   "fecha": "2027-01-23",
+   "hora": "10:00",
+   "instalacion": "MIGUEL DELIBES",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j08-federico-garcia-lorca-vs-la-villa-mostoles-c",
+   "jornada": 8,
+   "orden": 2,
+   "local": "FEDERICO GARCÍA LORCA",
+   "visitante": "LA VILLA MÓSTOLES \"C\"",
+   "local_clave": "FEDERICO GARCIA LORCA",
+   "visitante_clave": "LA VILLA MOSTOLES C",
+   "fecha": "2027-01-23",
+   "hora": "11:00",
+   "instalacion": "FEDERICO GARCIA LORCA",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j09-la-villa-mostoles-c-vs-ciudad-de-roma-intersala-a",
+   "jornada": 9,
+   "orden": 1,
+   "local": "LA VILLA MÓSTOLES \"C\"",
+   "visitante": "CIUDAD DE ROMA-INTERSALA \"A\"",
+   "local_clave": "LA VILLA MOSTOLES C",
+   "visitante_clave": "CIUDAD DE ROMA INTERSALA A",
+   "fecha": "2027-01-30",
+   "hora": "12:00",
+   "instalacion": "PISTA DE LAS CUMBRES",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j09-constelaciones-mostoles-vs-federico-garcia-lorca",
+   "jornada": 9,
+   "orden": 2,
+   "local": "CONSTELACIONES MÓSTOLES",
+   "visitante": "FEDERICO GARCÍA LORCA",
+   "local_clave": "CONSTELACIONES MOSTOLES",
+   "visitante_clave": "FEDERICO GARCIA LORCA",
+   "fecha": "2027-01-30",
+   "hora": "10:00",
+   "instalacion": "VILLAFONTANA PISTA 2",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j10-federico-garcia-lorca-vs-most-sur-fs-m-delibes-b",
+   "jornada": 10,
+   "orden": 1,
+   "local": "FEDERICO GARCÍA LORCA",
+   "visitante": "MÓST.SUR FS-M. DELIBES \"B\"",
+   "local_clave": "FEDERICO GARCIA LORCA",
+   "visitante_clave": "MOST SUR FS M DELIBES B",
+   "fecha": "2027-02-06",
+   "hora": "11:00",
+   "instalacion": "FEDERICO GARCIA LORCA",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j10-ciudad-de-roma-intersala-a-vs-constelaciones-mostoles",
+   "jornada": 10,
+   "orden": 2,
+   "local": "CIUDAD DE ROMA-INTERSALA \"A\"",
+   "visitante": "CONSTELACIONES MÓSTOLES",
+   "local_clave": "CIUDAD DE ROMA INTERSALA A",
+   "visitante_clave": "CONSTELACIONES MOSTOLES",
+   "fecha": "2027-02-06",
+   "hora": "11:00",
+   "instalacion": "CIUDAD DE ROMA",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  }
+ ],
+ "descansos": [
+  {
+   "jornada": 1,
+   "equipo": "FEDERICO GARCÍA LORCA",
+   "clave": "FEDERICO GARCIA LORCA"
+  },
+  {
+   "jornada": 2,
+   "equipo": "CONSTELACIONES MÓSTOLES",
+   "clave": "CONSTELACIONES MOSTOLES"
+  },
+  {
+   "jornada": 3,
+   "equipo": "CIUDAD DE ROMA-INTERSALA \"A\"",
+   "clave": "CIUDAD DE ROMA INTERSALA A"
+  },
+  {
+   "jornada": 4,
+   "equipo": "MÓST.SUR FS-M. DELIBES \"B\"",
+   "clave": "MOST SUR FS M DELIBES B"
+  },
+  {
+   "jornada": 5,
+   "equipo": "LA VILLA MÓSTOLES \"C\"",
+   "clave": "LA VILLA MOSTOLES C"
+  },
+  {
+   "jornada": 6,
+   "equipo": "FEDERICO GARCÍA LORCA",
+   "clave": "FEDERICO GARCIA LORCA"
+  },
+  {
+   "jornada": 7,
+   "equipo": "CONSTELACIONES MÓSTOLES",
+   "clave": "CONSTELACIONES MOSTOLES"
+  },
+  {
+   "jornada": 8,
+   "equipo": "CIUDAD DE ROMA-INTERSALA \"A\"",
+   "clave": "CIUDAD DE ROMA INTERSALA A"
+  },
+  {
+   "jornada": 9,
+   "equipo": "MÓST.SUR FS-M. DELIBES \"B\"",
+   "clave": "MOST SUR FS M DELIBES B"
+  },
+  {
+   "jornada": 10,
+   "equipo": "LA VILLA MÓSTOLES \"C\"",
+   "clave": "LA VILLA MOSTOLES C"
+  }
+ ],
+ "clasificaciones": {},
+ "jornada_clasificacion": null,
+ "documentos": [
+  {
+   "tipo": "CALENDARIO DE ENCUENTROS",
+   "url": "https://www.mostoles.es/MostolesDeporte/es/campeonatos-municipales-deporte-infantil/futbol-sala/calendario/calendario-serie-basica.ficheros/1499689-F%C3%9ATBOL%20SALA%20CALENDARIO%20DE%20LIGA%20BENJAMIN%201%C2%AA%20FASE%20GRUPO%203.pdf",
+   "hash": "9f22f011234f028f16ac46134c65b67d78b87a3b7141310816bcb09cbebe79fb",
+   "fecha_generacion": "2026-11-04T19:58:00",
+   "jornada": null,
+   "procesado": "2026-11-27T18:32:08+00:00"
+  }
+ ]
+}

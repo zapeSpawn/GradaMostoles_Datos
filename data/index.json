@@ -1,0 +1,3339 @@
+{
+ "version": 1,
+ "fuente": {
+  "origen": "Ayuntamiento de Móstoles - Móstoles Deporte",
+  "url": "https://www.mostoles.es/MostolesDeporte/es/campeonatos-municipales-deporte-infantil",
+  "aviso": "Servicio no oficial, sin relación con el Ayuntamiento de Móstoles. Los resultados y clasificaciones están condicionados a los comités de competición y apelación; la información oficial es la publicada por el Ayuntamiento."
+ },
+ "actualizado": "2026-11-27T18:32:08+00:00",
+ "temporada_actual": "2026/2027",
+ "temporadas": [
+  "2026/2027",
+  "2025/2026",
+  "2024/2025"
+ ],
+ "competiciones": [
+  {
+   "id": "2024-2025_balonmano_campeonato-de-liga_alevin-g1",
+   "deporte": "BALONMANO",
+   "fase": "CAMPEONATO DE LIGA",
+   "categoria": "ALEVÍN",
+   "grupo": "1",
+   "temporada": "2024/2025",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 11,
+   "partidos_jugados": 0,
+   "partidos_total": 55,
+   "archivo": "competiciones/2024-2025_balonmano_campeonato-de-liga_alevin-g1.json"
+  },
+  {
+   "id": "2024-2025_balonmano_campeonato-de-liga_benjamin-g1",
+   "deporte": "BALONMANO",
+   "fase": "CAMPEONATO DE LIGA",
+   "categoria": "BENJAMÍN",
+   "grupo": "1",
+   "temporada": "2024/2025",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 12,
+   "partidos_jugados": 0,
+   "partidos_total": 66,
+   "archivo": "competiciones/2024-2025_balonmano_campeonato-de-liga_benjamin-g1.json"
+  },
+  {
+   "id": "2025-2026_futbol-7_campeonato-de-liga_alevin-g1",
+   "deporte": "FÚTBOL 7",
+   "fase": "CAMPEONATO DE LIGA",
+   "categoria": "ALEVÍN",
+   "grupo": "1",
+   "temporada": "2025/2026",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 13,
+   "partidos_jugados": 0,
+   "partidos_total": 78,
+   "archivo": "competiciones/2025-2026_futbol-7_campeonato-de-liga_alevin-g1.json"
+  },
+  {
+   "id": "2025-2026_futbol-7_campeonato-de-liga_benjamin-g1",
+   "deporte": "FÚTBOL 7",
+   "fase": "CAMPEONATO DE LIGA",
+   "categoria": "BENJAMÍN",
+   "grupo": "1",
+   "temporada": "2025/2026",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 12,
+   "partidos_jugados": 0,
+   "partidos_total": 66,
+   "archivo": "competiciones/2025-2026_futbol-7_campeonato-de-liga_benjamin-g1.json"
+  },
+  {
+   "id": "2025-2026_futbol-7_campeonato-de-liga_infantil-g1",
+   "deporte": "FÚTBOL 7",
+   "fase": "CAMPEONATO DE LIGA",
+   "categoria": "INFANTIL",
+   "grupo": "1",
+   "temporada": "2025/2026",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 13,
+   "partidos_jugados": 0,
+   "partidos_total": 78,
+   "archivo": "competiciones/2025-2026_futbol-7_campeonato-de-liga_infantil-g1.json"
+  },
+  {
+   "id": "2025-2026_futbol-7_campeonato-de-liga_prebenjamin-g1",
+   "deporte": "FÚTBOL 7",
+   "fase": "CAMPEONATO DE LIGA",
+   "categoria": "PREBENJAMIN",
+   "grupo": "1",
+   "temporada": "2025/2026",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 4,
+   "partidos_jugados": 0,
+   "partidos_total": 30,
+   "archivo": "competiciones/2025-2026_futbol-7_campeonato-de-liga_prebenjamin-g1.json"
+  },
+  {
+   "id": "2026-2027_baloncesto_1a-fase-de-liga_alevin-g1",
+   "deporte": "BALONCESTO",
+   "fase": "1ª FASE DE LIGA",
+   "categoria": "ALEVÍN",
+   "grupo": "1",
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 11,
+   "partidos_jugados": 0,
+   "partidos_total": 55,
+   "archivo": "competiciones/2026-2027_baloncesto_1a-fase-de-liga_alevin-g1.json"
+  },
+  {
+   "id": "2026-2027_baloncesto_1a-fase-de-liga_alevin",
+   "deporte": "BALONCESTO",
+   "fase": "1ª FASE DE LIGA",
+   "categoria": "ALEVIN",
+   "grupo": null,
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 11,
+   "partidos_jugados": 5,
+   "partidos_total": 10,
+   "archivo": "competiciones/2026-2027_baloncesto_1a-fase-de-liga_alevin.json"
+  },
+  {
+   "id": "2026-2027_baloncesto_1a-fase-de-liga_infantil-g1",
+   "deporte": "BALONCESTO",
+   "fase": "1ª FASE DE LIGA",
+   "categoria": "INFANTIL",
+   "grupo": "1",
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 7,
+   "partidos_jugados": 0,
+   "partidos_total": 21,
+   "archivo": "competiciones/2026-2027_baloncesto_1a-fase-de-liga_infantil-g1.json"
+  },
+  {
+   "id": "2026-2027_baloncesto_1a-fase-de-liga_infantil",
+   "deporte": "BALONCESTO",
+   "fase": "1ª FASE DE LIGA",
+   "categoria": "INFANTIL",
+   "grupo": null,
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 7,
+   "partidos_jugados": 2,
+   "partidos_total": 6,
+   "archivo": "competiciones/2026-2027_baloncesto_1a-fase-de-liga_infantil.json"
+  },
+  {
+   "id": "2026-2027_baloncesto_1a-fase-de-liga_preb-benj",
+   "deporte": "BALONCESTO",
+   "fase": "1ª FASE DE LIGA",
+   "categoria": "PREB-BENJ",
+   "grupo": null,
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 10,
+   "partidos_jugados": 5,
+   "partidos_total": 10,
+   "archivo": "competiciones/2026-2027_baloncesto_1a-fase-de-liga_preb-benj.json"
+  },
+  {
+   "id": "2026-2027_baloncesto_1a-fase-de-liga_prebenjamin-benjamin-g1",
+   "deporte": "BALONCESTO",
+   "fase": "1ª FASE DE LIGA",
+   "categoria": "PREBENJAMIN/BENJAMÍN",
+   "grupo": "1",
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 10,
+   "partidos_jugados": 0,
+   "partidos_total": 90,
+   "archivo": "competiciones/2026-2027_baloncesto_1a-fase-de-liga_prebenjamin-benjamin-g1.json"
+  },
+  {
+   "id": "2026-2027_balonmano_1a-fase-de-liga_alevin-g2",
+   "deporte": "BALONMANO",
+   "fase": "1ª FASE DE LIGA",
+   "categoria": "ALEVIN",
+   "grupo": "2",
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 6,
+   "partidos_jugados": 3,
+   "partidos_total": 6,
+   "archivo": "competiciones/2026-2027_balonmano_1a-fase-de-liga_alevin-g2.json"
+  },
+  {
+   "id": "2026-2027_balonmano_campeonato-de-liga_benjamin",
+   "deporte": "BALONMANO",
+   "fase": "CAMPEONATO DE LIGA",
+   "categoria": "BENJAMÍN",
+   "grupo": null,
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 8,
+   "partidos_jugados": 4,
+   "partidos_total": 8,
+   "archivo": "competiciones/2026-2027_balonmano_campeonato-de-liga_benjamin.json"
+  },
+  {
+   "id": "2026-2027_futbol-7_1a-fase-de-liga_alevin-g1",
+   "deporte": "FÚTBOL 7",
+   "fase": "1ª FASE DE LIGA",
+   "categoria": "ALEVÍN",
+   "grupo": "1",
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 14,
+   "partidos_jugados": 0,
+   "partidos_total": 91,
+   "archivo": "competiciones/2026-2027_futbol-7_1a-fase-de-liga_alevin-g1.json"
+  },
+  {
+   "id": "2026-2027_futbol-7_1a-fase-de-liga_alevin",
+   "deporte": "FÚTBOL 7",
+   "fase": "1ª FASE DE LIGA",
+   "categoria": "ALEVIN",
+   "grupo": null,
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 14,
+   "partidos_jugados": 7,
+   "partidos_total": 14,
+   "archivo": "competiciones/2026-2027_futbol-7_1a-fase-de-liga_alevin.json"
+  },
+  {
+   "id": "2026-2027_futbol-7_1a-fase-de-liga_benjamin-g1",
+   "deporte": "FÚTBOL 7",
+   "fase": "1ª FASE DE LIGA",
+   "categoria": "BENJAMÍN",
+   "grupo": "1",
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 6,
+   "partidos_jugados": 2,
+   "partidos_total": 30,
+   "archivo": "competiciones/2026-2027_futbol-7_1a-fase-de-liga_benjamin-g1.json"
+  },
+  {
+   "id": "2026-2027_futbol-7_1a-fase-de-liga_benjamin-g2",
+   "deporte": "FÚTBOL 7",
+   "fase": "1ª FASE DE LIGA",
+   "categoria": "BENJAMÍN",
+   "grupo": "2",
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 5,
+   "partidos_jugados": 2,
+   "partidos_total": 20,
+   "archivo": "competiciones/2026-2027_futbol-7_1a-fase-de-liga_benjamin-g2.json"
+  },
+  {
+   "id": "2026-2027_futbol-7_1a-fase-de-liga_benjamin-g3",
+   "deporte": "FÚTBOL 7",
+   "fase": "1ª FASE DE LIGA",
+   "categoria": "BENJAMÍN",
+   "grupo": "3",
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 5,
+   "partidos_jugados": 0,
+   "partidos_total": 20,
+   "archivo": "competiciones/2026-2027_futbol-7_1a-fase-de-liga_benjamin-g3.json"
+  },
+  {
+   "id": "2026-2027_futbol-7_1a-fase-de-liga_infantil-g1",
+   "deporte": "FÚTBOL 7",
+   "fase": "1ª FASE DE LIGA",
+   "categoria": "INFANTIL",
+   "grupo": "1",
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 11,
+   "partidos_jugados": 0,
+   "partidos_total": 55,
+   "archivo": "competiciones/2026-2027_futbol-7_1a-fase-de-liga_infantil-g1.json"
+  },
+  {
+   "id": "2026-2027_futbol-7_1a-fase-de-liga_infantil",
+   "deporte": "FÚTBOL 7",
+   "fase": "1ª FASE DE LIGA",
+   "categoria": "INFANTIL",
+   "grupo": null,
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 11,
+   "partidos_jugados": 5,
+   "partidos_total": 10,
+   "archivo": "competiciones/2026-2027_futbol-7_1a-fase-de-liga_infantil.json"
+  },
+  {
+   "id": "2026-2027_futbol-7_1a-fase-de-liga_prebenjamin-g1",
+   "deporte": "FÚTBOL 7",
+   "fase": "1ª FASE DE LIGA",
+   "categoria": "PREBENJAMIN",
+   "grupo": "1",
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 3,
+   "partidos_jugados": 0,
+   "partidos_total": 18,
+   "archivo": "competiciones/2026-2027_futbol-7_1a-fase-de-liga_prebenjamin-g1.json"
+  },
+  {
+   "id": "2026-2027_futbol-sala_1a-fase-de-liga_alevin-g1",
+   "deporte": "FÚTBOL SALA",
+   "fase": "1ª FASE DE LIGA",
+   "categoria": "ALEVÍN",
+   "grupo": "1",
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 6,
+   "partidos_jugados": 3,
+   "partidos_total": 30,
+   "archivo": "competiciones/2026-2027_futbol-sala_1a-fase-de-liga_alevin-g1.json"
+  },
+  {
+   "id": "2026-2027_futbol-sala_1a-fase-de-liga_alevin-g2",
+   "deporte": "FÚTBOL SALA",
+   "fase": "1ª FASE DE LIGA",
+   "categoria": "ALEVÍN",
+   "grupo": "2",
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 6,
+   "partidos_jugados": 1,
+   "partidos_total": 30,
+   "archivo": "competiciones/2026-2027_futbol-sala_1a-fase-de-liga_alevin-g2.json"
+  },
+  {
+   "id": "2026-2027_futbol-sala_1a-fase-de-liga_alevin-g3",
+   "deporte": "FÚTBOL SALA",
+   "fase": "1ª FASE DE LIGA",
+   "categoria": "ALEVÍN",
+   "grupo": "3",
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 6,
+   "partidos_jugados": 2,
+   "partidos_total": 30,
+   "archivo": "competiciones/2026-2027_futbol-sala_1a-fase-de-liga_alevin-g3.json"
+  },
+  {
+   "id": "2026-2027_futbol-sala_1a-fase-de-liga_alevin-g4",
+   "deporte": "FÚTBOL SALA",
+   "fase": "1ª FASE DE LIGA",
+   "categoria": "ALEVÍN",
+   "grupo": "4",
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 5,
+   "partidos_jugados": 1,
+   "partidos_total": 20,
+   "archivo": "competiciones/2026-2027_futbol-sala_1a-fase-de-liga_alevin-g4.json"
+  },
+  {
+   "id": "2026-2027_futbol-sala_1a-fase-de-liga_alevin-g5",
+   "deporte": "FÚTBOL SALA",
+   "fase": "1ª FASE DE LIGA",
+   "categoria": "ALEVÍN",
+   "grupo": "5",
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 5,
+   "partidos_jugados": 0,
+   "partidos_total": 20,
+   "archivo": "competiciones/2026-2027_futbol-sala_1a-fase-de-liga_alevin-g5.json"
+  },
+  {
+   "id": "2026-2027_futbol-sala_1a-fase-de-liga_alevin-g6",
+   "deporte": "FÚTBOL SALA",
+   "fase": "1ª FASE DE LIGA",
+   "categoria": "ALEVÍN",
+   "grupo": "6",
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 5,
+   "partidos_jugados": 1,
+   "partidos_total": 20,
+   "archivo": "competiciones/2026-2027_futbol-sala_1a-fase-de-liga_alevin-g6.json"
+  },
+  {
+   "id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g1",
+   "deporte": "FÚTBOL SALA",
+   "fase": "1ª FASE DE LIGA",
+   "categoria": "BENJAMÍN",
+   "grupo": "1",
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 5,
+   "partidos_jugados": 0,
+   "partidos_total": 20,
+   "archivo": "competiciones/2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g1.json"
+  },
+  {
+   "id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g2",
+   "deporte": "FÚTBOL SALA",
+   "fase": "1ª FASE DE LIGA",
+   "categoria": "BENJAMÍN",
+   "grupo": "2",
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 5,
+   "partidos_jugados": 0,
+   "partidos_total": 20,
+   "archivo": "competiciones/2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g2.json"
+  },
+  {
+   "id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g3",
+   "deporte": "FÚTBOL SALA",
+   "fase": "1ª FASE DE LIGA",
+   "categoria": "BENJAMÍN",
+   "grupo": "3",
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 5,
+   "partidos_jugados": 0,
+   "partidos_total": 20,
+   "archivo": "competiciones/2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g3.json"
+  },
+  {
+   "id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g4",
+   "deporte": "FÚTBOL SALA",
+   "fase": "1ª FASE DE LIGA",
+   "categoria": "BENJAMÍN",
+   "grupo": "4",
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 5,
+   "partidos_jugados": 1,
+   "partidos_total": 20,
+   "archivo": "competiciones/2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g4.json"
+  },
+  {
+   "id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g5",
+   "deporte": "FÚTBOL SALA",
+   "fase": "1ª FASE DE LIGA",
+   "categoria": "BENJAMÍN",
+   "grupo": "5",
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 6,
+   "partidos_jugados": 2,
+   "partidos_total": 30,
+   "archivo": "competiciones/2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g5.json"
+  },
+  {
+   "id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g6",
+   "deporte": "FÚTBOL SALA",
+   "fase": "1ª FASE DE LIGA",
+   "categoria": "BENJAMÍN",
+   "grupo": "6",
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 5,
+   "partidos_jugados": 1,
+   "partidos_total": 20,
+   "archivo": "competiciones/2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g6.json"
+  },
+  {
+   "id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g7",
+   "deporte": "FÚTBOL SALA",
+   "fase": "1ª FASE DE LIGA",
+   "categoria": "BENJAMÍN",
+   "grupo": "7",
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 6,
+   "partidos_jugados": 0,
+   "partidos_total": 30,
+   "archivo": "competiciones/2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g7.json"
+  },
+  {
+   "id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g8",
+   "deporte": "FÚTBOL SALA",
+   "fase": "1ª FASE DE LIGA",
+   "categoria": "BENJAMÍN",
+   "grupo": "8",
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 6,
+   "partidos_jugados": 0,
+   "partidos_total": 30,
+   "archivo": "competiciones/2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g8.json"
+  },
+  {
+   "id": "2026-2027_futbol-sala_1a-fase-de-liga_cadete-g1",
+   "deporte": "FÚTBOL SALA",
+   "fase": "1ª FASE DE LIGA",
+   "categoria": "CADETE",
+   "grupo": "1",
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 11,
+   "partidos_jugados": 0,
+   "partidos_total": 55,
+   "archivo": "competiciones/2026-2027_futbol-sala_1a-fase-de-liga_cadete-g1.json"
+  },
+  {
+   "id": "2026-2027_futbol-sala_1a-fase-de-liga_infantil-g1",
+   "deporte": "FÚTBOL SALA",
+   "fase": "1ª FASE DE LIGA",
+   "categoria": "INFANTIL",
+   "grupo": "1",
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 10,
+   "partidos_jugados": 0,
+   "partidos_total": 45,
+   "archivo": "competiciones/2026-2027_futbol-sala_1a-fase-de-liga_infantil-g1.json"
+  },
+  {
+   "id": "2026-2027_futbol-sala_1a-fase-de-liga_infantil-g2",
+   "deporte": "FÚTBOL SALA",
+   "fase": "1ª FASE DE LIGA",
+   "categoria": "INFANTIL",
+   "grupo": "2",
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 9,
+   "partidos_jugados": 0,
+   "partidos_total": 36,
+   "archivo": "competiciones/2026-2027_futbol-sala_1a-fase-de-liga_infantil-g2.json"
+  },
+  {
+   "id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g1",
+   "deporte": "FÚTBOL SALA",
+   "fase": "1ª FASE DE LIGA",
+   "categoria": "PREBENJAMIN",
+   "grupo": "1",
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 6,
+   "partidos_jugados": 2,
+   "partidos_total": 30,
+   "archivo": "competiciones/2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g1.json"
+  },
+  {
+   "id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g10",
+   "deporte": "FÚTBOL SALA",
+   "fase": "1ª FASE DE LIGA",
+   "categoria": "PREBENJAMIN",
+   "grupo": "10",
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 6,
+   "partidos_jugados": 0,
+   "partidos_total": 30,
+   "archivo": "competiciones/2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g10.json"
+  },
+  {
+   "id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g2",
+   "deporte": "FÚTBOL SALA",
+   "fase": "1ª FASE DE LIGA",
+   "categoria": "PREBENJAMIN",
+   "grupo": "2",
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 6,
+   "partidos_jugados": 2,
+   "partidos_total": 30,
+   "archivo": "competiciones/2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g2.json"
+  },
+  {
+   "id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g3",
+   "deporte": "FÚTBOL SALA",
+   "fase": "1ª FASE DE LIGA",
+   "categoria": "PREBENJAMIN",
+   "grupo": "3",
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 6,
+   "partidos_jugados": 0,
+   "partidos_total": 30,
+   "archivo": "competiciones/2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g3.json"
+  },
+  {
+   "id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g4",
+   "deporte": "FÚTBOL SALA",
+   "fase": "1ª FASE DE LIGA",
+   "categoria": "PREBENJAMIN",
+   "grupo": "4",
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 6,
+   "partidos_jugados": 2,
+   "partidos_total": 30,
+   "archivo": "competiciones/2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g4.json"
+  },
+  {
+   "id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g5",
+   "deporte": "FÚTBOL SALA",
+   "fase": "1ª FASE DE LIGA",
+   "categoria": "PREBENJAMIN",
+   "grupo": "5",
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 6,
+   "partidos_jugados": 1,
+   "partidos_total": 6,
+   "archivo": "competiciones/2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g5.json"
+  },
+  {
+   "id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g9",
+   "deporte": "FÚTBOL SALA",
+   "fase": "1ª FASE DE LIGA",
+   "categoria": "PREBENJAMIN",
+   "grupo": "9",
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 6,
+   "partidos_jugados": 0,
+   "partidos_total": 30,
+   "archivo": "competiciones/2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g9.json"
+  },
+  {
+   "id": "2026-2027_futbol-sala_campeonato-de-liga_juvenil-g1",
+   "deporte": "FÚTBOL SALA",
+   "fase": "CAMPEONATO DE LIGA",
+   "categoria": "JUVENIL",
+   "grupo": "1",
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 9,
+   "partidos_jugados": 0,
+   "partidos_total": 72,
+   "archivo": "competiciones/2026-2027_futbol-sala_campeonato-de-liga_juvenil-g1.json"
+  },
+  {
+   "id": "2026-2027_voleibol_1a-division_senior-g3",
+   "deporte": "VOLEIBOL",
+   "fase": "1ª DIVISIÓN",
+   "categoria": "SENIOR",
+   "grupo": "3",
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 9,
+   "partidos_jugados": 0,
+   "partidos_total": 72,
+   "archivo": "competiciones/2026-2027_voleibol_1a-division_senior-g3.json"
+  },
+  {
+   "id": "2026-2027_voleibol_1a-fase-de-liga_alevin-g1",
+   "deporte": "VOLEIBOL",
+   "fase": "1ª FASE DE LIGA",
+   "categoria": "ALEVÍN",
+   "grupo": "1",
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 9,
+   "partidos_jugados": 0,
+   "partidos_total": 36,
+   "archivo": "competiciones/2026-2027_voleibol_1a-fase-de-liga_alevin-g1.json"
+  },
+  {
+   "id": "2026-2027_voleibol_1a-fase-de-liga_alevin-g2",
+   "deporte": "VOLEIBOL",
+   "fase": "1ª FASE DE LIGA",
+   "categoria": "ALEVÍN",
+   "grupo": "2",
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 10,
+   "partidos_jugados": 0,
+   "partidos_total": 45,
+   "archivo": "competiciones/2026-2027_voleibol_1a-fase-de-liga_alevin-g2.json"
+  },
+  {
+   "id": "2026-2027_voleibol_1a-fase-de-liga_cadete-g1",
+   "deporte": "VOLEIBOL",
+   "fase": "1ª FASE DE LIGA",
+   "categoria": "CADETE",
+   "grupo": "1",
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 8,
+   "partidos_jugados": 0,
+   "partidos_total": 28,
+   "archivo": "competiciones/2026-2027_voleibol_1a-fase-de-liga_cadete-g1.json"
+  },
+  {
+   "id": "2026-2027_voleibol_1a-fase-de-liga_cadete-g2",
+   "deporte": "VOLEIBOL",
+   "fase": "1ª FASE DE LIGA",
+   "categoria": "CADETE",
+   "grupo": "2",
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 7,
+   "partidos_jugados": 0,
+   "partidos_total": 21,
+   "archivo": "competiciones/2026-2027_voleibol_1a-fase-de-liga_cadete-g2.json"
+  },
+  {
+   "id": "2026-2027_voleibol_1a-fase-de-liga_infantil-g1",
+   "deporte": "VOLEIBOL",
+   "fase": "1ª FASE DE LIGA",
+   "categoria": "INFANTIL",
+   "grupo": "1",
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 6,
+   "partidos_jugados": 0,
+   "partidos_total": 30,
+   "archivo": "competiciones/2026-2027_voleibol_1a-fase-de-liga_infantil-g1.json"
+  },
+  {
+   "id": "2026-2027_voleibol_1a-fase-de-liga_infantil-g2",
+   "deporte": "VOLEIBOL",
+   "fase": "1ª FASE DE LIGA",
+   "categoria": "INFANTIL",
+   "grupo": "2",
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 7,
+   "partidos_jugados": 0,
+   "partidos_total": 21,
+   "archivo": "competiciones/2026-2027_voleibol_1a-fase-de-liga_infantil-g2.json"
+  },
+  {
+   "id": "2026-2027_voleibol_1a-fase-de-liga_juvenil-g1",
+   "deporte": "VOLEIBOL",
+   "fase": "1ª FASE DE LIGA",
+   "categoria": "JUVENIL",
+   "grupo": "1",
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 6,
+   "partidos_jugados": 0,
+   "partidos_total": 30,
+   "archivo": "competiciones/2026-2027_voleibol_1a-fase-de-liga_juvenil-g1.json"
+  },
+  {
+   "id": "2026-2027_voleibol_2a-division_senior-g4",
+   "deporte": "VOLEIBOL",
+   "fase": "2ª DIVISIÓN",
+   "categoria": "SENIOR",
+   "grupo": "4",
+   "temporada": "2026/2027",
+   "actualizado": "2026-11-27T18:32:08+00:00",
+   "num_equipos": 9,
+   "partidos_jugados": 0,
+   "partidos_total": 72,
+   "archivo": "competiciones/2026-2027_voleibol_2a-division_senior-g4.json"
+  }
+ ],
+ "equipos": [
+  {
+   "clave": "ABV BOADILLA VERDE FEM",
+   "nombre": "ABV BOADILLA VERDE (FEM)",
+   "topic": "eq-7adac1c6f4af2c8351f8",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_juvenil-g1"
+  },
+  {
+   "clave": "ABV BOADILLA VOLEIBOL AZUL",
+   "nombre": "ABV BOADILLA VOLEIBOL AZUL",
+   "topic": "eq-d142afc0e8e2824a8946",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_alevin-g1"
+  },
+  {
+   "clave": "ABV BOADILLA VOLEIBOL MARRON",
+   "nombre": "ABV BOADILLA VOLEIBOL MARRÓN",
+   "topic": "eq-9568865de1bf4c6a605c",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_cadete-g2"
+  },
+  {
+   "clave": "ABV BOADILLA VOLEIBOL NARANJA",
+   "nombre": "ABV BOADILLA VOLEIBOL NARANJA",
+   "topic": "eq-e42945851934f2f57d80",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_infantil-g2"
+  },
+  {
+   "clave": "ABV BOADILLA VOLEIBOL VERDE",
+   "nombre": "ABV BOADILLA VOLEIBOL VERDE",
+   "topic": "eq-d6e0c6c27ad0118f4576",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_cadete-g2"
+  },
+  {
+   "clave": "ACD ENTIERGAL",
+   "nombre": "ACD ENTIERGAL",
+   "topic": "eq-f489ca1b49342d9b4560",
+   "competicion_id": "2025-2026_futbol-7_campeonato-de-liga_prebenjamin-g1"
+  },
+  {
+   "clave": "ACD MIRAFLOR",
+   "nombre": "ACD MIRAFLOR",
+   "topic": "eq-acb98589e8735c3b24f2",
+   "competicion_id": "2025-2026_futbol-7_campeonato-de-liga_infantil-g1"
+  },
+  {
+   "clave": "AGUILA COJA",
+   "nombre": "AGUILA COJA",
+   "topic": "eq-0d03703bf0bb1149f65c",
+   "competicion_id": "2026-2027_voleibol_1a-division_senior-g3"
+  },
+  {
+   "clave": "ALFONSO RODRIGUEZ CASTELAO",
+   "nombre": "ALFONSO RODRÍGUEZ CASTELAO",
+   "topic": "eq-f6cbe46e86fe7166b127",
+   "competicion_id": "2026-2027_balonmano_campeonato-de-liga_benjamin"
+  },
+  {
+   "clave": "ANDRES TORREJON",
+   "nombre": "ANDRÉS TORREJÓN",
+   "topic": "eq-24f13d06d7f673bd6469",
+   "competicion_id": "2024-2025_balonmano_campeonato-de-liga_alevin-g1"
+  },
+  {
+   "clave": "ANDRES TORREJON",
+   "nombre": "ANDRÉS TORREJÓN",
+   "topic": "eq-9e9695991ca4627bc0ff",
+   "competicion_id": "2024-2025_balonmano_campeonato-de-liga_benjamin-g1"
+  },
+  {
+   "clave": "ANDRES TORREJON",
+   "nombre": "ANDRÉS TORREJÓN",
+   "topic": "eq-11e5932e7c1dbba29da2",
+   "competicion_id": "2026-2027_balonmano_1a-fase-de-liga_alevin-g2"
+  },
+  {
+   "clave": "ANTONIO HERNANDEZ",
+   "nombre": "ANTONIO HERNANDEZ",
+   "topic": "eq-9f4864cfe112bcdab6d1",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_alevin-g3"
+  },
+  {
+   "clave": "ANTONIO HERNANDEZ",
+   "nombre": "ANTONIO HERNÁNDEZ",
+   "topic": "eq-be480b2abaf30147be2b",
+   "competicion_id": "2024-2025_balonmano_campeonato-de-liga_alevin-g1"
+  },
+  {
+   "clave": "ANTONIO HERNANDEZ",
+   "nombre": "ANTONIO HERNÁNDEZ",
+   "topic": "eq-a21eb6e5fc418c2bf0cc",
+   "competicion_id": "2024-2025_balonmano_campeonato-de-liga_benjamin-g1"
+  },
+  {
+   "clave": "ANTONIO HERNANDEZ",
+   "nombre": "ANTONIO HERNÁNDEZ",
+   "topic": "eq-d9aecd91ec176d84f3c1",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g10"
+  },
+  {
+   "clave": "ANTUSANA",
+   "nombre": "ANTUSANA",
+   "topic": "eq-ed1ae3e3992d568a79fd",
+   "competicion_id": "2024-2025_balonmano_campeonato-de-liga_alevin-g1"
+  },
+  {
+   "clave": "ANTUSANA",
+   "nombre": "ANTUSANA",
+   "topic": "eq-974a2b17dcc24587b7c9",
+   "competicion_id": "2024-2025_balonmano_campeonato-de-liga_benjamin-g1"
+  },
+  {
+   "clave": "ANTUSANA",
+   "nombre": "ANTUSANA",
+   "topic": "eq-c8b0937e7087e620204a",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g7"
+  },
+  {
+   "clave": "ARROYO VOLEI",
+   "nombre": "ARROYO VOLEI",
+   "topic": "eq-d11bd31ca707d00d485e",
+   "competicion_id": "2026-2027_voleibol_2a-division_senior-g4"
+  },
+  {
+   "clave": "ASD MOSTOLES CAPITAL",
+   "nombre": "ASD MÓSTOLES CAPITAL",
+   "topic": "eq-aa1e691c33f9483fdf82",
+   "competicion_id": "2025-2026_futbol-7_campeonato-de-liga_prebenjamin-g1"
+  },
+  {
+   "clave": "ASD MOSTOLES CAPITAL",
+   "nombre": "ASD MÓSTOLES CAPITAL",
+   "topic": "eq-c82d82f992c9b085e8c7",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_prebenjamin-g1"
+  },
+  {
+   "clave": "ASD MOSTOLES DENTAL FERSO",
+   "nombre": "ASD MÓSTOLES DENTAL FERSO",
+   "topic": "eq-70a74652e75968ab5919",
+   "competicion_id": "2025-2026_futbol-7_campeonato-de-liga_benjamin-g1"
+  },
+  {
+   "clave": "ASD MOSTOLES EUROVAN 2000",
+   "nombre": "ASD MÓSTOLES EUROVAN 2000",
+   "topic": "eq-f78cd61f4545760e7dfc",
+   "competicion_id": "2025-2026_futbol-7_campeonato-de-liga_infantil-g1"
+  },
+  {
+   "clave": "ASD MOSTOLES EUROVAN 2000",
+   "nombre": "ASD MÓSTOLES EUROVAN 2000",
+   "topic": "eq-97f342bd7b945284ce4e",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_benjamin-g3"
+  },
+  {
+   "clave": "ASD MOSTOLES GOMARCAR",
+   "nombre": "ASD MÓSTOLES GOMARCAR",
+   "topic": "eq-514e25c2da27af9c277d",
+   "competicion_id": "2025-2026_futbol-7_campeonato-de-liga_infantil-g1"
+  },
+  {
+   "clave": "ASD MOSTOLES GOMARCAR",
+   "nombre": "ASD MÓSTOLES GOMARCAR",
+   "topic": "eq-0d909f46f6fea9abe64c",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_infantil"
+  },
+  {
+   "clave": "ASD MOSTOLES GOMARCAR",
+   "nombre": "ASD MÓSTOLES GOMARCAR",
+   "topic": "eq-b7385a2b2a5c214d1578",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_infantil-g1"
+  },
+  {
+   "clave": "ASD MOSTOLES MARTIN VECINO",
+   "nombre": "ASD MÓSTOLES MARTÍN VECINO",
+   "topic": "eq-29c55b7b4b66330e02b3",
+   "competicion_id": "2025-2026_futbol-7_campeonato-de-liga_benjamin-g1"
+  },
+  {
+   "clave": "ASD MOSTOLES MARTIN VECINO",
+   "nombre": "ASD MÓSTOLES MARTÍN VECINO",
+   "topic": "eq-c49809fd22a458da466c",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_alevin"
+  },
+  {
+   "clave": "ASD MOSTOLES MARTIN VECINO",
+   "nombre": "ASD MÓSTOLES MARTÍN VECINO",
+   "topic": "eq-2c05b0ebc35ddb583bed",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_alevin-g1"
+  },
+  {
+   "clave": "ASD MOSTOLES NICE ESPANA",
+   "nombre": "ASD MÓSTOLES NICE ESPAÑA",
+   "topic": "eq-5be4b59b6eada756448f",
+   "competicion_id": "2025-2026_futbol-7_campeonato-de-liga_alevin-g1"
+  },
+  {
+   "clave": "ASD MOSTOLES NICE FOR YOU",
+   "nombre": "ASD MÓSTOLES NICE FOR YOU",
+   "topic": "eq-be24ee5bc118f5be6c84",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_benjamin-g1"
+  },
+  {
+   "clave": "ASD MOSTOLES VAES",
+   "nombre": "ASD MÓSTOLES VAES",
+   "topic": "eq-49c7f060280e090fafd1",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_alevin"
+  },
+  {
+   "clave": "ASD MOSTOLES VAES",
+   "nombre": "ASD MÓSTOLES VAES",
+   "topic": "eq-889305e9447eb4c32551",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_alevin-g1"
+  },
+  {
+   "clave": "ATHLETIC MOSTOLES",
+   "nombre": "ATHLETIC MÓSTOLES",
+   "topic": "eq-ee6154ea93fdb3d96f23",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_benjamin-g1"
+  },
+  {
+   "clave": "AVENGERS",
+   "nombre": "AVENGERS",
+   "topic": "eq-4fcbef0e4ec70507656d",
+   "competicion_id": "2026-2027_voleibol_2a-division_senior-g4"
+  },
+  {
+   "clave": "ANOVER DE TAJO",
+   "nombre": "AÑOVER DE TAJO",
+   "topic": "eq-c6f7411123426d2f2d8f",
+   "competicion_id": "2026-2027_voleibol_1a-division_senior-g3"
+  },
+  {
+   "clave": "BEATO SIMON DE ROJAS",
+   "nombre": "BEATO SIMÓN DE ROJAS",
+   "topic": "eq-9963cdc4248517243575",
+   "competicion_id": "2024-2025_balonmano_campeonato-de-liga_alevin-g1"
+  },
+  {
+   "clave": "BEATO SIMON DE ROJAS",
+   "nombre": "BEATO SIMÓN DE ROJAS",
+   "topic": "eq-90502a00c5040027f156",
+   "competicion_id": "2024-2025_balonmano_campeonato-de-liga_benjamin-g1"
+  },
+  {
+   "clave": "BENITO PEREZ GALDOS",
+   "nombre": "BENITO PÉREZ GALDÓS",
+   "topic": "eq-0d5660353d41d12d0970",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g8"
+  },
+  {
+   "clave": "BENITO PEREZ GALDOS",
+   "nombre": "BENITO PÉREZ GALDÓS",
+   "topic": "eq-7a4bd8da57285e36765a",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g2"
+  },
+  {
+   "clave": "BENITO PEREZ GALDOS",
+   "nombre": "BENITO PÉREZ GALDÓS",
+   "topic": "eq-4e367160d2095ceddc38",
+   "competicion_id": "2026-2027_futbol-sala_campeonato-de-liga_juvenil-g1"
+  },
+  {
+   "clave": "BENITO PEREZ GALDOS A",
+   "nombre": "BENITO PÉREZ GALDÓS \"A\"",
+   "topic": "eq-470656d952a389f97e22",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_alevin-g1"
+  },
+  {
+   "clave": "BENITO PEREZ GALDOS B",
+   "nombre": "BENITO PÉREZ GALDÓS \"B\"",
+   "topic": "eq-ef43acdc2abb30806475",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_alevin-g2"
+  },
+  {
+   "clave": "BOADILLA AZUL",
+   "nombre": "BOADILLA AZUL",
+   "topic": "eq-b1a8f1361ad2a99a21e5",
+   "competicion_id": "2026-2027_voleibol_2a-division_senior-g4"
+  },
+  {
+   "clave": "BUEN ROLLITO",
+   "nombre": "BUEN ROLLITO",
+   "topic": "eq-50d83c7727bfd75a0f8e",
+   "competicion_id": "2026-2027_voleibol_1a-division_senior-g3"
+  },
+  {
+   "clave": "CAMPANEROS",
+   "nombre": "CAMPANEROS",
+   "topic": "eq-3aea75186be84eb38396",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_alevin"
+  },
+  {
+   "clave": "CAMPANEROS",
+   "nombre": "CAMPANEROS",
+   "topic": "eq-f47b38517b4de1d32677",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_alevin-g1"
+  },
+  {
+   "clave": "CAMPANEROS",
+   "nombre": "CAMPANEROS",
+   "topic": "eq-e9aa0c26b1385449af88",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_preb-benj"
+  },
+  {
+   "clave": "CAMPANEROS",
+   "nombre": "CAMPANEROS",
+   "topic": "eq-243b9ef419e56bb3a38a",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_prebenjamin-benjamin-g1"
+  },
+  {
+   "clave": "CB CIUDAD MOSTOLES MIRABAL",
+   "nombre": "CB CIUDAD MÓSTOLES- MIRABAL",
+   "topic": "eq-03f8c4b3f854f20efc32",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_preb-benj"
+  },
+  {
+   "clave": "CB CIUDAD MOSTOLES MIRABAL",
+   "nombre": "CB CIUDAD MÓSTOLES- MIRABAL",
+   "topic": "eq-74c2e457ccb67a1b1b79",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_prebenjamin-benjamin-g1"
+  },
+  {
+   "clave": "CB EL ALAMO",
+   "nombre": "CB EL ÁLAMO",
+   "topic": "eq-6608f38b2e000a758cd6",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_alevin"
+  },
+  {
+   "clave": "CB EL ALAMO",
+   "nombre": "CB EL ÁLAMO",
+   "topic": "eq-eeaf2c8d6ac3327e5f44",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_alevin-g1"
+  },
+  {
+   "clave": "CB FEMENINO ALCORCON",
+   "nombre": "CB FEMENINO ALCORCÓN",
+   "topic": "eq-4c8b15bc8feead05759d",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_infantil"
+  },
+  {
+   "clave": "CB FEMENINO ALCORCON",
+   "nombre": "CB FEMENINO ALCORCÓN",
+   "topic": "eq-75a22e3608224a53b1b4",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_infantil-g1"
+  },
+  {
+   "clave": "CCD IVIASA",
+   "nombre": "CCD IVIASA",
+   "topic": "eq-cc04531574928a4014f2",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_alevin-g4"
+  },
+  {
+   "clave": "CCD IVIASA",
+   "nombre": "CCD IVIASA",
+   "topic": "eq-b57ecd248e347f17a427",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g5"
+  },
+  {
+   "clave": "CCD IVIASA",
+   "nombre": "CCD IVIASA",
+   "topic": "eq-d36e75666d59834cd5fc",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_infantil-g2"
+  },
+  {
+   "clave": "CCD IVIASA",
+   "nombre": "CCD IVIASA",
+   "topic": "eq-cb35f3db28b3986cd10c",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g1"
+  },
+  {
+   "clave": "CD ESTORIL II",
+   "nombre": "CD ESTORIL II",
+   "topic": "eq-f9f0e597e0df5223e44a",
+   "competicion_id": "2025-2026_futbol-7_campeonato-de-liga_prebenjamin-g1"
+  },
+  {
+   "clave": "CD ESTORIL II A",
+   "nombre": "CD ESTORIL II \"A\"",
+   "topic": "eq-5d754c415524268ee5f0",
+   "competicion_id": "2025-2026_futbol-7_campeonato-de-liga_alevin-g1"
+  },
+  {
+   "clave": "CD ESTORIL II A",
+   "nombre": "CD ESTORIL II \"A\"",
+   "topic": "eq-8e6ef39d7f01fbb643a2",
+   "competicion_id": "2025-2026_futbol-7_campeonato-de-liga_benjamin-g1"
+  },
+  {
+   "clave": "CD ESTORIL II A",
+   "nombre": "CD ESTORIL II \"A\"",
+   "topic": "eq-00f09b1ab1d6c45422ce",
+   "competicion_id": "2025-2026_futbol-7_campeonato-de-liga_infantil-g1"
+  },
+  {
+   "clave": "CD ESTORIL II A",
+   "nombre": "CD ESTORIL II \"A\"",
+   "topic": "eq-5de6f224c508410e4f96",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_alevin"
+  },
+  {
+   "clave": "CD ESTORIL II A",
+   "nombre": "CD ESTORIL II \"A\"",
+   "topic": "eq-847a2df4dda952219b3d",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_alevin-g1"
+  },
+  {
+   "clave": "CD ESTORIL II A",
+   "nombre": "CD ESTORIL II \"A\"",
+   "topic": "eq-be75c5dbde275c253ddd",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_benjamin-g2"
+  },
+  {
+   "clave": "CD ESTORIL II A",
+   "nombre": "CD ESTORIL II \"A\"",
+   "topic": "eq-94c704e283d1cefbbab5",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_infantil"
+  },
+  {
+   "clave": "CD ESTORIL II A",
+   "nombre": "CD ESTORIL II \"A\"",
+   "topic": "eq-331c67d5db921adfbe3b",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_infantil-g1"
+  },
+  {
+   "clave": "CD ESTORIL II A",
+   "nombre": "CD ESTORIL II \"A\"",
+   "topic": "eq-70d42eed7e0638cfbe24",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_prebenjamin-g1"
+  },
+  {
+   "clave": "CD ESTORIL II B",
+   "nombre": "CD ESTORIL II \"B\"",
+   "topic": "eq-b9b64cb76c518e0f7013",
+   "competicion_id": "2025-2026_futbol-7_campeonato-de-liga_alevin-g1"
+  },
+  {
+   "clave": "CD ESTORIL II B",
+   "nombre": "CD ESTORIL II \"B\"",
+   "topic": "eq-9ef57d4c22471a22ea0f",
+   "competicion_id": "2025-2026_futbol-7_campeonato-de-liga_benjamin-g1"
+  },
+  {
+   "clave": "CD ESTORIL II B",
+   "nombre": "CD ESTORIL II \"B\"",
+   "topic": "eq-7898129dfb12dabd8854",
+   "competicion_id": "2025-2026_futbol-7_campeonato-de-liga_infantil-g1"
+  },
+  {
+   "clave": "CD ESTORIL II B",
+   "nombre": "CD ESTORIL II \"B\"",
+   "topic": "eq-7b06bc7e9026a05450d7",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_alevin"
+  },
+  {
+   "clave": "CD ESTORIL II B",
+   "nombre": "CD ESTORIL II \"B\"",
+   "topic": "eq-386e76cb3d65108eac2f",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_alevin-g1"
+  },
+  {
+   "clave": "CD ESTORIL II B",
+   "nombre": "CD ESTORIL II \"B\"",
+   "topic": "eq-9d64a6f2d880998eb845",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_benjamin-g1"
+  },
+  {
+   "clave": "CD ESTORIL II B",
+   "nombre": "CD ESTORIL II \"B\"",
+   "topic": "eq-09292ca25e67f9333e04",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_infantil"
+  },
+  {
+   "clave": "CD ESTORIL II B",
+   "nombre": "CD ESTORIL II \"B\"",
+   "topic": "eq-42d76f4fbd45169662e4",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_infantil-g1"
+  },
+  {
+   "clave": "CD ESTORIL II B",
+   "nombre": "CD ESTORIL II \"B\"",
+   "topic": "eq-3b9cf4f6f4e7fea3e755",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_prebenjamin-g1"
+  },
+  {
+   "clave": "CD ESTORIL II C",
+   "nombre": "CD ESTORIL II \"C\"",
+   "topic": "eq-62973c67dad06cbc8b3a",
+   "competicion_id": "2025-2026_futbol-7_campeonato-de-liga_alevin-g1"
+  },
+  {
+   "clave": "CD ESTORIL II C",
+   "nombre": "CD ESTORIL II \"C\"",
+   "topic": "eq-651291bbb23b5191b58e",
+   "competicion_id": "2025-2026_futbol-7_campeonato-de-liga_benjamin-g1"
+  },
+  {
+   "clave": "CD ESTORIL II C",
+   "nombre": "CD ESTORIL II \"C\"",
+   "topic": "eq-88050e801be28e451955",
+   "competicion_id": "2025-2026_futbol-7_campeonato-de-liga_infantil-g1"
+  },
+  {
+   "clave": "CD ESTORIL II C",
+   "nombre": "CD ESTORIL II \"C\"",
+   "topic": "eq-866a28cc00dab9d8b391",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_alevin"
+  },
+  {
+   "clave": "CD ESTORIL II C",
+   "nombre": "CD ESTORIL II \"C\"",
+   "topic": "eq-df092db83af31ee3ea03",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_alevin-g1"
+  },
+  {
+   "clave": "CD ESTORIL II C",
+   "nombre": "CD ESTORIL II \"C\"",
+   "topic": "eq-8eed847e4fee720e6a5e",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_benjamin-g3"
+  },
+  {
+   "clave": "CD ESTORIL II C",
+   "nombre": "CD ESTORIL II \"C\"",
+   "topic": "eq-cef6ef8ad6ae53601df0",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_infantil"
+  },
+  {
+   "clave": "CD ESTORIL II C",
+   "nombre": "CD ESTORIL II \"C\"",
+   "topic": "eq-b23f0dd255fcf4afb3ab",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_infantil-g1"
+  },
+  {
+   "clave": "CD ESTORIL II D",
+   "nombre": "CD ESTORIL II \"D\"",
+   "topic": "eq-e688bf4f3a7ba4908b25",
+   "competicion_id": "2025-2026_futbol-7_campeonato-de-liga_alevin-g1"
+  },
+  {
+   "clave": "CD ESTORIL II D",
+   "nombre": "CD ESTORIL II \"D\"",
+   "topic": "eq-1b147d7e436f77ab8c45",
+   "competicion_id": "2025-2026_futbol-7_campeonato-de-liga_infantil-g1"
+  },
+  {
+   "clave": "CD ESTORIL II D",
+   "nombre": "CD ESTORIL II \"D\"",
+   "topic": "eq-093bb4355424a5a86cf9",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_alevin"
+  },
+  {
+   "clave": "CD ESTORIL II D",
+   "nombre": "CD ESTORIL II \"D\"",
+   "topic": "eq-9f0d690b09512d7ca0a4",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_alevin-g1"
+  },
+  {
+   "clave": "CD ESTORIL II D",
+   "nombre": "CD ESTORIL II \"D\"",
+   "topic": "eq-055cea4d80d054aea2fe",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_infantil"
+  },
+  {
+   "clave": "CD ESTORIL II D",
+   "nombre": "CD ESTORIL II \"D\"",
+   "topic": "eq-f8eb24d8857b7a95a915",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_infantil-g1"
+  },
+  {
+   "clave": "CD FUTSI ATLETICO NAVALCARNERO",
+   "nombre": "CD FUTSI ATLÉTICO NAVALCARNERO",
+   "topic": "eq-d955a63a834980f7d607",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g2"
+  },
+  {
+   "clave": "CD INTER PUMAS",
+   "nombre": "CD INTER PUMAS",
+   "topic": "eq-04cbb00aefc3dc9b9332",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_alevin"
+  },
+  {
+   "clave": "CD INTER PUMAS",
+   "nombre": "CD INTER PUMAS",
+   "topic": "eq-f2a833ec967949520058",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_alevin-g1"
+  },
+  {
+   "clave": "CD MOSTOLES",
+   "nombre": "CD MÓSTOLES",
+   "topic": "eq-747d82bef7b73763406f",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_alevin"
+  },
+  {
+   "clave": "CD MOSTOLES",
+   "nombre": "CD MÓSTOLES",
+   "topic": "eq-6b8fd4675c33e09b2047",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_alevin-g1"
+  },
+  {
+   "clave": "CD MOSTOLES",
+   "nombre": "CD MÓSTOLES",
+   "topic": "eq-384241c427561c75257b",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_benjamin-g2"
+  },
+  {
+   "clave": "CD MOSTOLES CF",
+   "nombre": "CD MÓSTOLES CF",
+   "topic": "eq-efc229005a87e01104f6",
+   "competicion_id": "2025-2026_futbol-7_campeonato-de-liga_alevin-g1"
+  },
+  {
+   "clave": "CD MOSTOLES CF",
+   "nombre": "CD MÓSTOLES CF",
+   "topic": "eq-e4dd9e5b5a06bfe8a22d",
+   "competicion_id": "2025-2026_futbol-7_campeonato-de-liga_benjamin-g1"
+  },
+  {
+   "clave": "CD MOSTOLES URJC",
+   "nombre": "CD MÓSTOLES URJC",
+   "topic": "eq-6301bd572c05ff5755ee",
+   "competicion_id": "2025-2026_futbol-7_campeonato-de-liga_alevin-g1"
+  },
+  {
+   "clave": "CD MOSTOLES URJC",
+   "nombre": "CD MÓSTOLES URJC",
+   "topic": "eq-1b78c8fba01ccb845653",
+   "competicion_id": "2025-2026_futbol-7_campeonato-de-liga_benjamin-g1"
+  },
+  {
+   "clave": "CD MOSTOLES URJC",
+   "nombre": "CD MÓSTOLES URJC",
+   "topic": "eq-920fbbaeb4e1949ddb56",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_alevin"
+  },
+  {
+   "clave": "CD MOSTOLES URJC",
+   "nombre": "CD MÓSTOLES URJC",
+   "topic": "eq-17e6c58c7012b6154660",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_alevin-g1"
+  },
+  {
+   "clave": "CD MOSTOLES URJC",
+   "nombre": "CD MÓSTOLES URJC",
+   "topic": "eq-8a1000bbd22f4047b2f1",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_benjamin-g3"
+  },
+  {
+   "clave": "CD TECHNITEAM MOSTOLES A",
+   "nombre": "CD TECHNITEAM MÓSTOLES \"A\"",
+   "topic": "eq-4703db7f4ebab14f6192",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_benjamin-g2"
+  },
+  {
+   "clave": "CDE ANDRES SEGOVIA",
+   "nombre": "CDE ANDRÉS SEGOVIA",
+   "topic": "eq-6e1288172de4ddcdea00",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_alevin-g5"
+  },
+  {
+   "clave": "CDE ANDRES SEGOVIA",
+   "nombre": "CDE ANDRÉS SEGOVIA",
+   "topic": "eq-3f4978807cab5e5f7678",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_infantil-g2"
+  },
+  {
+   "clave": "CDE ANDRES SEGOVIA A",
+   "nombre": "CDE ANDRÉS SEGOVIA \"A\"",
+   "topic": "eq-4bc67b79d11d4a3025f3",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g2"
+  },
+  {
+   "clave": "CDE ANDRES SEGOVIA A",
+   "nombre": "CDE ANDRÉS SEGOVIA \"A\"",
+   "topic": "eq-859443f99605af667572",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g4"
+  },
+  {
+   "clave": "CDE ANDRES SEGOVIA B",
+   "nombre": "CDE ANDRÉS SEGOVIA \"B\"",
+   "topic": "eq-60332a96dda8f11abb56",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g6"
+  },
+  {
+   "clave": "CDE ANDRES SEGOVIA B",
+   "nombre": "CDE ANDRÉS SEGOVIA \"B\"",
+   "topic": "eq-3157d8bcadbf5f823dea",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g2"
+  },
+  {
+   "clave": "CDE ANDRES SEGOVIA C",
+   "nombre": "CDE ANDRÉS SEGOVIA \"C\"",
+   "topic": "eq-33d4354a32581cad4ecc",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g1"
+  },
+  {
+   "clave": "CDE FORUSIA",
+   "nombre": "CDE FORUSIA",
+   "topic": "eq-69113de033d82ae6df31",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g2"
+  },
+  {
+   "clave": "CDE FORUSIA",
+   "nombre": "CDE FORUSIA",
+   "topic": "eq-212463e3653e90ee4f86",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g5"
+  },
+  {
+   "clave": "CDE FORUSIA",
+   "nombre": "CDE FORUSIA",
+   "topic": "eq-527bee7b69555aa4b670",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g9"
+  },
+  {
+   "clave": "CDE FORUSIA",
+   "nombre": "CDE FORUSIA",
+   "topic": "eq-c0e6d7825ceb3a5d2c71",
+   "competicion_id": "2026-2027_futbol-sala_campeonato-de-liga_juvenil-g1"
+  },
+  {
+   "clave": "CDE SEVILLA LA NUEVA SPORT",
+   "nombre": "CDE SEVILLA LA NUEVA SPORT",
+   "topic": "eq-9afc5604499c9243d7c8",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_alevin"
+  },
+  {
+   "clave": "CDE SEVILLA LA NUEVA SPORT",
+   "nombre": "CDE SEVILLA LA NUEVA SPORT",
+   "topic": "eq-4d7f771e56ec1ab599f4",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_alevin-g1"
+  },
+  {
+   "clave": "CDE SEVILLA LA NUEVA SPORT",
+   "nombre": "CDE SEVILLA LA NUEVA SPORT",
+   "topic": "eq-80dd06699da65b841f12",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_infantil"
+  },
+  {
+   "clave": "CDE SEVILLA LA NUEVA SPORT",
+   "nombre": "CDE SEVILLA LA NUEVA SPORT",
+   "topic": "eq-51ab6d3c199b7e7f5499",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_infantil-g1"
+  },
+  {
+   "clave": "CDE TECHNITEAM A",
+   "nombre": "CDE TECHNITEAM \"A\"",
+   "topic": "eq-64c76df5c39b0182da19",
+   "competicion_id": "2025-2026_futbol-7_campeonato-de-liga_alevin-g1"
+  },
+  {
+   "clave": "CDE TECHNITEAM A",
+   "nombre": "CDE TECHNITEAM \"A\"",
+   "topic": "eq-ac5f3a9fb9a53cccb2b7",
+   "competicion_id": "2025-2026_futbol-7_campeonato-de-liga_infantil-g1"
+  },
+  {
+   "clave": "CDE TECHNITEAM B",
+   "nombre": "CDE TECHNITEAM \"B\"",
+   "topic": "eq-26a05a6262a51e189919",
+   "competicion_id": "2025-2026_futbol-7_campeonato-de-liga_alevin-g1"
+  },
+  {
+   "clave": "CDE TECHNITEAM B",
+   "nombre": "CDE TECHNITEAM \"B\"",
+   "topic": "eq-c692dd5423ab6e3f2a69",
+   "competicion_id": "2025-2026_futbol-7_campeonato-de-liga_infantil-g1"
+  },
+  {
+   "clave": "CDE TECHNITEAM B",
+   "nombre": "CDE TECHNITEAM \"B\"",
+   "topic": "eq-b8f75fbf59d79004b6da",
+   "competicion_id": "2025-2026_futbol-7_campeonato-de-liga_prebenjamin-g1"
+  },
+  {
+   "clave": "CDE TECHNITEAM C",
+   "nombre": "CDE TECHNITEAM \"C\"",
+   "topic": "eq-60f08aec6b75c357a8b2",
+   "competicion_id": "2025-2026_futbol-7_campeonato-de-liga_alevin-g1"
+  },
+  {
+   "clave": "CDE TECHNITEAM C",
+   "nombre": "CDE TECHNITEAM \"C\"",
+   "topic": "eq-cf10855e1fbab2ded92f",
+   "competicion_id": "2025-2026_futbol-7_campeonato-de-liga_benjamin-g1"
+  },
+  {
+   "clave": "CDE TECHNITEAM C",
+   "nombre": "CDE TECHNITEAM \"C\"",
+   "topic": "eq-f901f554ced67fb8553b",
+   "competicion_id": "2025-2026_futbol-7_campeonato-de-liga_infantil-g1"
+  },
+  {
+   "clave": "CDE TECHNITEAM D",
+   "nombre": "CDE TECHNITEAM \"D\"",
+   "topic": "eq-ca71e6de1497a21234dd",
+   "competicion_id": "2025-2026_futbol-7_campeonato-de-liga_alevin-g1"
+  },
+  {
+   "clave": "CDE TECHNITEAM MOSTOLES A",
+   "nombre": "CDE TECHNITEAM MÓSTOLES \"A\"",
+   "topic": "eq-fec51c2ef148bc381e67",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_alevin"
+  },
+  {
+   "clave": "CDE TECHNITEAM MOSTOLES A",
+   "nombre": "CDE TECHNITEAM MÓSTOLES \"A\"",
+   "topic": "eq-1e91d271e2d4b7657d8a",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_alevin-g1"
+  },
+  {
+   "clave": "CDE TECHNITEAM MOSTOLES A",
+   "nombre": "CDE TECHNITEAM MÓSTOLES \"A\"",
+   "topic": "eq-ff0517424b7150f5f2df",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_infantil"
+  },
+  {
+   "clave": "CDE TECHNITEAM MOSTOLES A",
+   "nombre": "CDE TECHNITEAM MÓSTOLES \"A\"",
+   "topic": "eq-f70d6ec4da6d32b9a741",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_infantil-g1"
+  },
+  {
+   "clave": "CDE TECHNITEAM MOSTOLES B",
+   "nombre": "CDE TECHNITEAM MÓSTOLES \"B\"",
+   "topic": "eq-215d4e2300832753f129",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_alevin"
+  },
+  {
+   "clave": "CDE TECHNITEAM MOSTOLES B",
+   "nombre": "CDE TECHNITEAM MÓSTOLES \"B\"",
+   "topic": "eq-d5690a4f2f591fd80872",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_alevin-g1"
+  },
+  {
+   "clave": "CDE TECHNITEAM MOSTOLES B",
+   "nombre": "CDE TECHNITEAM MÓSTOLES \"B\"",
+   "topic": "eq-44a2487328feb03ad6c3",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_benjamin-g3"
+  },
+  {
+   "clave": "CDE TECHNITEAM MOSTOLES B",
+   "nombre": "CDE TECHNITEAM MÓSTOLES \"B\"",
+   "topic": "eq-4ed6a59f8616055dec3c",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_infantil"
+  },
+  {
+   "clave": "CDE TECHNITEAM MOSTOLES B",
+   "nombre": "CDE TECHNITEAM MÓSTOLES \"B\"",
+   "topic": "eq-d9bdf7e7aee876fe3355",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_infantil-g1"
+  },
+  {
+   "clave": "CDE TECHNITEAM MOSTOLES C",
+   "nombre": "CDE TECHNITEAM MÓSTOLES \"C\"",
+   "topic": "eq-e1234a1ab182c87a4f84",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_alevin"
+  },
+  {
+   "clave": "CDE TECHNITEAM MOSTOLES C",
+   "nombre": "CDE TECHNITEAM MÓSTOLES \"C\"",
+   "topic": "eq-c2831d9f3cfac057a294",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_alevin-g1"
+  },
+  {
+   "clave": "CDE UNION BASKET CUBAS",
+   "nombre": "CDE UNIÓN BASKET CUBAS",
+   "topic": "eq-73184308101dcacc2a0d",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_alevin"
+  },
+  {
+   "clave": "CDE UNION BASKET CUBAS",
+   "nombre": "CDE UNIÓN BASKET CUBAS",
+   "topic": "eq-6f10f29999e8688af5ab",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_alevin-g1"
+  },
+  {
+   "clave": "CDE UNION BASKET CUBAS",
+   "nombre": "CDE UNIÓN BASKET CUBAS",
+   "topic": "eq-d083c0b4e82020c3efb9",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_infantil"
+  },
+  {
+   "clave": "CDE UNION BASKET CUBAS",
+   "nombre": "CDE UNIÓN BASKET CUBAS",
+   "topic": "eq-634d209d728a525dcb7a",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_infantil-g1"
+  },
+  {
+   "clave": "CDE UNION EL ALAMO BLANCO",
+   "nombre": "CDE UNIÓN EL ÁLAMO BLANCO",
+   "topic": "eq-db6ea4a96febc00c9092",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_alevin-g1"
+  },
+  {
+   "clave": "CDE UNION EL ALAMO VERDE",
+   "nombre": "CDE UNIÓN EL ÁLAMO VERDE",
+   "topic": "eq-2d728ee04a7980a1c70c",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_alevin-g2"
+  },
+  {
+   "clave": "CDE UNION VOLEIBOL EL ALAMO",
+   "nombre": "CDE UNIÓN VOLEIBOL EL ÁLAMO",
+   "topic": "eq-898e232c6b39be94aebe",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_cadete-g1"
+  },
+  {
+   "clave": "CDE UNION VOLEIBOL EL ALAMO",
+   "nombre": "CDE UNIÓN VOLEIBOL EL ÁLAMO",
+   "topic": "eq-0575437f60a93b177145",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_cadete-g2"
+  },
+  {
+   "clave": "CDE UNION VOLEIBOL EL ALAMO",
+   "nombre": "CDE UNIÓN VOLEIBOL EL ÁLAMO",
+   "topic": "eq-9e1c65b28d11569e5a42",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_infantil-g1"
+  },
+  {
+   "clave": "CDE UNION VOLEIBOL EL ALAMO",
+   "nombre": "CDE UNIÓN VOLEIBOL EL ÁLAMO",
+   "topic": "eq-f04113600f8f73d798b1",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_infantil-g2"
+  },
+  {
+   "clave": "CDE UNION VOLEIBOL EL ALAMO",
+   "nombre": "CDE UNIÓN VOLEIBOL EL ÁLAMO",
+   "topic": "eq-667e7f74d50bacc03259",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_juvenil-g1"
+  },
+  {
+   "clave": "CDE UNION VOLEIBOL EL ALAMO",
+   "nombre": "CDE UNIÓN VOLEIBOL EL ÁLAMO",
+   "topic": "eq-2d308bb4b7fc31676871",
+   "competicion_id": "2026-2027_voleibol_2a-division_senior-g4"
+  },
+  {
+   "clave": "CIUDAD DE ROMA",
+   "nombre": "CIUDAD DE ROMA",
+   "topic": "eq-0f8916c83f1dd4e83b7f",
+   "competicion_id": "2024-2025_balonmano_campeonato-de-liga_alevin-g1"
+  },
+  {
+   "clave": "CIUDAD DE ROMA",
+   "nombre": "CIUDAD DE ROMA",
+   "topic": "eq-c56e2b2a80446933923d",
+   "competicion_id": "2024-2025_balonmano_campeonato-de-liga_benjamin-g1"
+  },
+  {
+   "clave": "CIUDAD DE ROMA GABRIEL CELAYA",
+   "nombre": "CIUDAD DE ROMA-GABRIEL CELAYA",
+   "topic": "eq-6df94d52f8d8be6a031c",
+   "competicion_id": "2026-2027_balonmano_campeonato-de-liga_benjamin"
+  },
+  {
+   "clave": "CIUDAD DE ROMA INTERSALA",
+   "nombre": "CIUDAD DE ROMA-INTERSALA",
+   "topic": "eq-6e9cf634c4d536e0a491",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_alevin-g2"
+  },
+  {
+   "clave": "CIUDAD DE ROMA INTERSALA A",
+   "nombre": "CIUDAD DE ROMA-INTERSALA \"A\"",
+   "topic": "eq-3449a9abb8a54b4a5861",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g3"
+  },
+  {
+   "clave": "CIUDAD DE ROMA INTERSALA B",
+   "nombre": "CIUDAD DE ROMA-INTERSALA \"B\"",
+   "topic": "eq-f06be521eb593e8b7b38",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g1"
+  },
+  {
+   "clave": "CLUB INTER VILLA",
+   "nombre": "CLUB INTER VILLA",
+   "topic": "eq-21626e0536236fcd1e03",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_infantil-g2"
+  },
+  {
+   "clave": "COLEGIO ANDEL A",
+   "nombre": "COLEGIO ANDEL \"A\"",
+   "topic": "eq-6865709d2d7744d066e8",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g5"
+  },
+  {
+   "clave": "COLEGIO ANDEL A",
+   "nombre": "COLEGIO ANDEL \"A\"",
+   "topic": "eq-15174179015f9845a7ae",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g5"
+  },
+  {
+   "clave": "COLEGIO ANDEL A",
+   "nombre": "COLEGIO ANDEL \"A\"",
+   "topic": "eq-389f94dade225b41f025",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g9"
+  },
+  {
+   "clave": "COLEGIO ANDEL C",
+   "nombre": "COLEGIO ANDEL \"C\"",
+   "topic": "eq-595a1a71d6e4c9a1613a",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g2"
+  },
+  {
+   "clave": "COLEGIO ANDEL D",
+   "nombre": "COLEGIO ANDEL \"D\"",
+   "topic": "eq-2e0e4d1edcd2a113e7e8",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g4"
+  },
+  {
+   "clave": "COLEGIO ANDEL E",
+   "nombre": "COLEGIO ANDEL \"E\"",
+   "topic": "eq-150e14936fe1f0669152",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g1"
+  },
+  {
+   "clave": "CONSTELACIONES INM HOM BEE A",
+   "nombre": "CONSTELACIONES INM.HOM-BEE \"A\"",
+   "topic": "eq-6d9484d82a558e9941f7",
+   "competicion_id": "2025-2026_futbol-7_campeonato-de-liga_infantil-g1"
+  },
+  {
+   "clave": "CONSTELACIONES INM HOM BEE B",
+   "nombre": "CONSTELACIONES INM.HOM-BEE \"B\"",
+   "topic": "eq-61ae2784e74f46708a95",
+   "competicion_id": "2025-2026_futbol-7_campeonato-de-liga_infantil-g1"
+  },
+  {
+   "clave": "CONSTELACIONES INMOB HOM BEE",
+   "nombre": "CONSTELACIONES INMOB. HOM-BEE",
+   "topic": "eq-b59bd082d8b2af3ddf17",
+   "competicion_id": "2025-2026_futbol-7_campeonato-de-liga_alevin-g1"
+  },
+  {
+   "clave": "CONSTELACIONES INMOB HOM BEE",
+   "nombre": "CONSTELACIONES INMOB. HOM-BEE",
+   "topic": "eq-7b93768d19844469c3ef",
+   "competicion_id": "2025-2026_futbol-7_campeonato-de-liga_benjamin-g1"
+  },
+  {
+   "clave": "CONSTELACIONES MOSTOLES",
+   "nombre": "CONSTELACIONES MÓSTOLES",
+   "topic": "eq-737cd57fec09c5b614b7",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_alevin"
+  },
+  {
+   "clave": "CONSTELACIONES MOSTOLES",
+   "nombre": "CONSTELACIONES MÓSTOLES",
+   "topic": "eq-ef4f6e95dd876000876c",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_alevin-g1"
+  },
+  {
+   "clave": "CONSTELACIONES MOSTOLES",
+   "nombre": "CONSTELACIONES MÓSTOLES",
+   "topic": "eq-325bcbffc7dc204e8f3f",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_alevin-g2"
+  },
+  {
+   "clave": "CONSTELACIONES MOSTOLES",
+   "nombre": "CONSTELACIONES MÓSTOLES",
+   "topic": "eq-58cfa85de6d8fbfdf387",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g3"
+  },
+  {
+   "clave": "CONSTELACIONES MOSTOLES",
+   "nombre": "CONSTELACIONES MÓSTOLES",
+   "topic": "eq-3e5dffeda4fd33a6bf01",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_cadete-g1"
+  },
+  {
+   "clave": "CONSTELACIONES MOSTOLES",
+   "nombre": "CONSTELACIONES MÓSTOLES",
+   "topic": "eq-86f29337a1e3762297de",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g5"
+  },
+  {
+   "clave": "CONSTELACIONES MOSTOLES",
+   "nombre": "CONSTELACIONES MÓSTOLES",
+   "topic": "eq-ed912c8f20095ce7b13a",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g9"
+  },
+  {
+   "clave": "CONSTELACIONES MOSTOLES A",
+   "nombre": "CONSTELACIONES MÓSTOLES \"A\"",
+   "topic": "eq-16b541a0fbb9630f88c2",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_benjamin-g2"
+  },
+  {
+   "clave": "CONSTELACIONES MOSTOLES A",
+   "nombre": "CONSTELACIONES MÓSTOLES \"A\"",
+   "topic": "eq-32bee6a5c5dd9f6009df",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_infantil"
+  },
+  {
+   "clave": "CONSTELACIONES MOSTOLES A",
+   "nombre": "CONSTELACIONES MÓSTOLES \"A\"",
+   "topic": "eq-c73927f8fa5bbf011e3b",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_infantil-g1"
+  },
+  {
+   "clave": "CONSTELACIONES MOSTOLES A",
+   "nombre": "CONSTELACIONES MÓSTOLES \"A\"",
+   "topic": "eq-41b70e6571309abb8af1",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_infantil-g1"
+  },
+  {
+   "clave": "CONSTELACIONES MOSTOLES B",
+   "nombre": "CONSTELACIONES MÓSTOLES \"B\"",
+   "topic": "eq-d70b809c7721a684793a",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_benjamin-g3"
+  },
+  {
+   "clave": "CONSTELACIONES MOSTOLES B",
+   "nombre": "CONSTELACIONES MÓSTOLES \"B\"",
+   "topic": "eq-703fd67703b51ed1f8ce",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_infantil"
+  },
+  {
+   "clave": "CONSTELACIONES MOSTOLES B",
+   "nombre": "CONSTELACIONES MÓSTOLES \"B\"",
+   "topic": "eq-d8f68d11059b16204eef",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_infantil-g1"
+  },
+  {
+   "clave": "CONSTELACIONES MOSTOLES B",
+   "nombre": "CONSTELACIONES MÓSTOLES \"B\"",
+   "topic": "eq-6cf0b5a9ef66fa6b5d41",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_infantil-g1"
+  },
+  {
+   "clave": "CONSTELACIONES MOSTOLES C",
+   "nombre": "CONSTELACIONES MÓSTOLES \"C\"",
+   "topic": "eq-b67cf0f2ca06a4dfecd5",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_infantil"
+  },
+  {
+   "clave": "CONSTELACIONES MOSTOLES C",
+   "nombre": "CONSTELACIONES MÓSTOLES \"C\"",
+   "topic": "eq-8c3073ec9d764b73a10c",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_infantil-g1"
+  },
+  {
+   "clave": "CONSTITUCION CF",
+   "nombre": "CONSTITUCIÓN CF",
+   "topic": "eq-b93fb7382f0cbb95152d",
+   "competicion_id": "2026-2027_futbol-sala_campeonato-de-liga_juvenil-g1"
+  },
+  {
+   "clave": "CUBAS NEGRO",
+   "nombre": "CUBAS NEGRO",
+   "topic": "eq-e274f7bf675bb4cacb94",
+   "competicion_id": "2026-2027_voleibol_2a-division_senior-g4"
+  },
+  {
+   "clave": "CUBAS ORO",
+   "nombre": "CUBAS ORO",
+   "topic": "eq-75aaf572c3b3ba5dd6d4",
+   "competicion_id": "2026-2027_voleibol_1a-division_senior-g3"
+  },
+  {
+   "clave": "CUVA ALCORCON",
+   "nombre": "CUVA ALCORCÓN",
+   "topic": "eq-74925bd7a835609470f3",
+   "competicion_id": "2026-2027_voleibol_2a-division_senior-g4"
+  },
+  {
+   "clave": "CV CIEMPOZUELOS",
+   "nombre": "CV CIEMPOZUELOS",
+   "topic": "eq-ee008d77184d3ee22a8e",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_infantil-g1"
+  },
+  {
+   "clave": "CV ESTHER GONZALEZ SLN",
+   "nombre": "CV ESTHER GONZALEZ SLN",
+   "topic": "eq-e1c0171c3be9701af480",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_alevin-g2"
+  },
+  {
+   "clave": "CV ESTHER GONZALEZ SLN",
+   "nombre": "CV ESTHER GONZALEZ SLN",
+   "topic": "eq-922481d1d0f30d609000",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_cadete-g1"
+  },
+  {
+   "clave": "CV ESTHER GONZALEZ SLN",
+   "nombre": "CV ESTHER GONZALEZ SLN",
+   "topic": "eq-7d29f724dd228feea3e1",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_infantil-g2"
+  },
+  {
+   "clave": "CV INTER VILLA A",
+   "nombre": "CV INTER VILLA \"A\"",
+   "topic": "eq-1f3445a4db4a66c59535",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_alevin-g2"
+  },
+  {
+   "clave": "CV INTER VILLA B",
+   "nombre": "CV INTER VILLA \"B\"",
+   "topic": "eq-323cc118e1af52712368",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_alevin-g1"
+  },
+  {
+   "clave": "CV INTER VILLA C",
+   "nombre": "CV INTER VILLA \"C\"",
+   "topic": "eq-a0a6ae37d10d5c3dedd0",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_alevin-g1"
+  },
+  {
+   "clave": "CV INTER VILLA D",
+   "nombre": "CV INTER VILLA \"D\"",
+   "topic": "eq-c081bd2e7dd056e11b35",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_alevin-g2"
+  },
+  {
+   "clave": "CV INTERVILLA",
+   "nombre": "CV INTERVILLA",
+   "topic": "eq-aba2d2e5652a87162fe6",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_juvenil-g1"
+  },
+  {
+   "clave": "CV INTERVILLA A",
+   "nombre": "CV INTERVILLA \"A\"",
+   "topic": "eq-873c8f7f5c08ec32d6de",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_cadete-g2"
+  },
+  {
+   "clave": "CV INTERVILLA B",
+   "nombre": "CV INTERVILLA \"B\"",
+   "topic": "eq-419c2a1364dbb1bb05f5",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_cadete-g2"
+  },
+  {
+   "clave": "CV INTERVILLA C",
+   "nombre": "CV INTERVILLA \"C\"",
+   "topic": "eq-2c0cb5017b715cb9d445",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_cadete-g1"
+  },
+  {
+   "clave": "CV MOSTOLES",
+   "nombre": "CV MÓSTOLES",
+   "topic": "eq-922d940bee41109fecb9",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_juvenil-g1"
+  },
+  {
+   "clave": "CV MOSTOLES AMARILLO",
+   "nombre": "CV MÓSTOLES AMARILLO",
+   "topic": "eq-5a36a054bbe0d1cf0e19",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_alevin-g2"
+  },
+  {
+   "clave": "CV MOSTOLES AMARILLO",
+   "nombre": "CV MÓSTOLES AMARILLO",
+   "topic": "eq-2e91a8fdae5de7ab1b96",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_cadete-g1"
+  },
+  {
+   "clave": "CV MOSTOLES AMARILLO",
+   "nombre": "CV MÓSTOLES AMARILLO",
+   "topic": "eq-9753c92846423994ce67",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_infantil-g2"
+  },
+  {
+   "clave": "CV MOSTOLES AZUL",
+   "nombre": "CV MÓSTOLES AZUL",
+   "topic": "eq-b3435acd8dd9d1fc8bf3",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_alevin-g1"
+  },
+  {
+   "clave": "CV MOSTOLES AZUL",
+   "nombre": "CV MÓSTOLES AZUL",
+   "topic": "eq-d5463d14a9762c841edc",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_cadete-g2"
+  },
+  {
+   "clave": "CV MOSTOLES AZUL",
+   "nombre": "CV MÓSTOLES AZUL",
+   "topic": "eq-df80f7da2c9242d0b2dd",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_infantil-g1"
+  },
+  {
+   "clave": "CV MOSTOLES BLANCO",
+   "nombre": "CV MÓSTOLES BLANCO",
+   "topic": "eq-622da4c4f129fd5d3528",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_cadete-g1"
+  },
+  {
+   "clave": "DESCANSA",
+   "nombre": "DESCANSA",
+   "topic": "eq-4acab7905e49fe78d84f",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g3"
+  },
+  {
+   "clave": "DESCANSA",
+   "nombre": "DESCANSA",
+   "topic": "eq-f8e8d38ca360b71f7060",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_alevin-g2"
+  },
+  {
+   "clave": "DRAGON BALL M",
+   "nombre": "DRAGON BALL-M",
+   "topic": "eq-67caa56a9fe155ebc013",
+   "competicion_id": "2026-2027_voleibol_2a-division_senior-g4"
+  },
+  {
+   "clave": "EDM ARROYOMOLINOS",
+   "nombre": "EDM ARROYOMOLINOS",
+   "topic": "eq-6b5e208d0d63738e6f1c",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g3"
+  },
+  {
+   "clave": "EDM ARROYOMOLINOS A",
+   "nombre": "EDM ARROYOMOLINOS \"A\"",
+   "topic": "eq-1f707d61821594860c90",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_alevin-g2"
+  },
+  {
+   "clave": "EDM ARROYOMOLINOS A",
+   "nombre": "EDM ARROYOMOLINOS \"A\"",
+   "topic": "eq-9ec6d029a9e86b2c4714",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g7"
+  },
+  {
+   "clave": "EDM ARROYOMOLINOS B",
+   "nombre": "EDM ARROYOMOLINOS \"B\"",
+   "topic": "eq-206d406737f226155db7",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_alevin-g3"
+  },
+  {
+   "clave": "EDM ARROYOMOLINOS B",
+   "nombre": "EDM ARROYOMOLINOS \"B\"",
+   "topic": "eq-b48bf83c28e7f4e03211",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g8"
+  },
+  {
+   "clave": "EFS LAS CUMBRES",
+   "nombre": "EFS LAS CUMBRES",
+   "topic": "eq-be68e1b1e26a301b360b",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_alevin-g6"
+  },
+  {
+   "clave": "EFS LAS CUMBRES",
+   "nombre": "EFS LAS CUMBRES",
+   "topic": "eq-ab32c0c8a64119391470",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g6"
+  },
+  {
+   "clave": "EFS LAS CUMBRES",
+   "nombre": "EFS LAS CUMBRES",
+   "topic": "eq-251e5b17c44c414895c5",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g1"
+  },
+  {
+   "clave": "ESCUELA MUNICIPAL PAU 4",
+   "nombre": "ESCUELA MUNICIPAL PAU 4",
+   "topic": "eq-4c3cf22a8472d3fbb548",
+   "competicion_id": "2026-2027_balonmano_campeonato-de-liga_benjamin"
+  },
+  {
+   "clave": "ESTHER GONZALEZ SLN",
+   "nombre": "ESTHER GONZALEZ SLN",
+   "topic": "eq-a39013bcade02c472994",
+   "competicion_id": "2026-2027_voleibol_2a-division_senior-g4"
+  },
+  {
+   "clave": "EUROCOLEGIO CASVI BOADILLA",
+   "nombre": "EUROCOLEGIO CASVI BOADILLA",
+   "topic": "eq-2e3f5337596dfa1dc5a5",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_alevin"
+  },
+  {
+   "clave": "EUROCOLEGIO CASVI BOADILLA",
+   "nombre": "EUROCOLEGIO CASVI BOADILLA",
+   "topic": "eq-21e1a89e86015e2fd8b5",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_alevin-g1"
+  },
+  {
+   "clave": "EUROCOLEGIO CASVI BOADILLA",
+   "nombre": "EUROCOLEGIO CASVI BOADILLA",
+   "topic": "eq-ecfea6fc237053a76106",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_preb-benj"
+  },
+  {
+   "clave": "EUROCOLEGIO CASVI BOADILLA",
+   "nombre": "EUROCOLEGIO CASVI BOADILLA",
+   "topic": "eq-393485d37feb4f14c033",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_prebenjamin-benjamin-g1"
+  },
+  {
+   "clave": "EUROCOLEGIO CASVI VILLAVICIOSA",
+   "nombre": "EUROCOLEGIO CASVI VILLAVICIOSA",
+   "topic": "eq-d7e60f24fec3e78081df",
+   "competicion_id": "2025-2026_futbol-7_campeonato-de-liga_infantil-g1"
+  },
+  {
+   "clave": "EUROCOLEGIO CASVI VILLAVICIOSA",
+   "nombre": "EUROCOLEGIO CASVI VILLAVICIOSA",
+   "topic": "eq-03ddb315658bb630ab3b",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_alevin"
+  },
+  {
+   "clave": "EUROCOLEGIO CASVI VILLAVICIOSA",
+   "nombre": "EUROCOLEGIO CASVI VILLAVICIOSA",
+   "topic": "eq-66740ddd4958f9f34c5f",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_alevin-g1"
+  },
+  {
+   "clave": "FEDERICO GARCIA LORCA",
+   "nombre": "FEDERICO GARCÍA LORCA",
+   "topic": "eq-38efb82f0e961f54420d",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g3"
+  },
+  {
+   "clave": "FRONTINOS",
+   "nombre": "FRONTINOS",
+   "topic": "eq-dcdd336e506eaafe6d41",
+   "competicion_id": "2026-2027_voleibol_1a-division_senior-g3"
+  },
+  {
+   "clave": "GABRIEL CELAYA",
+   "nombre": "GABRIEL CELAYA",
+   "topic": "eq-067ab659c588438ad00f",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_alevin-g1"
+  },
+  {
+   "clave": "GABRIEL CELAYA",
+   "nombre": "GABRIEL CELAYA",
+   "topic": "eq-6f68b7f19a616b438cc9",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g4"
+  },
+  {
+   "clave": "GOLDEN PARK CF",
+   "nombre": "GOLDEN PARK CF",
+   "topic": "eq-96b5b4276123a01977bb",
+   "competicion_id": "2026-2027_futbol-sala_campeonato-de-liga_juvenil-g1"
+  },
+  {
+   "clave": "GORDIS FUTSAL",
+   "nombre": "GORDIS FUTSAL",
+   "topic": "eq-1c3d87c9ed066c34b5b7",
+   "competicion_id": "2026-2027_futbol-sala_campeonato-de-liga_juvenil-g1"
+  },
+  {
+   "clave": "HUEVOS MASACRADORES",
+   "nombre": "HUEVOS MASACRADORES",
+   "topic": "eq-420cfb3a8021a3a09b23",
+   "competicion_id": "2026-2027_voleibol_1a-division_senior-g3"
+  },
+  {
+   "clave": "IES CLARA CAMPOAMOR",
+   "nombre": "IES CLARA CAMPOAMOR",
+   "topic": "eq-7f7184dfb167953a2ac1",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_cadete-g1"
+  },
+  {
+   "clave": "IES CLARA CAMPOAMOR",
+   "nombre": "IES CLARA CAMPOAMOR",
+   "topic": "eq-53f1683669eca479cc88",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_infantil-g1"
+  },
+  {
+   "clave": "IES CLARA CAMPOAMOR",
+   "nombre": "IES CLARA CAMPOAMOR",
+   "topic": "eq-44992e7adb751d587c64",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_cadete-g1"
+  },
+  {
+   "clave": "IES CLARA CAMPOAMOR",
+   "nombre": "IES CLARA CAMPOAMOR",
+   "topic": "eq-77d8f71dd8b1ddab28fa",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_infantil-g2"
+  },
+  {
+   "clave": "IES JUAN GRIS",
+   "nombre": "IES JUAN GRIS",
+   "topic": "eq-0a1f94535ac1433913b1",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_cadete-g1"
+  },
+  {
+   "clave": "IES JUAN GRIS",
+   "nombre": "IES JUAN GRIS",
+   "topic": "eq-0abbaee0c70cc53e803b",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_cadete-g1"
+  },
+  {
+   "clave": "IES MIGUEL DE CERVANTES",
+   "nombre": "IES MIGUEL DE CERVANTES",
+   "topic": "eq-9002abf84dbf4b10ec42",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_cadete-g2"
+  },
+  {
+   "clave": "IES MIGUEL HERNANDEZ",
+   "nombre": "IES MIGUEL HERNANDEZ",
+   "topic": "eq-b7dda5be8469b86284d9",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_cadete-g1"
+  },
+  {
+   "clave": "IES MIGUEL HERNANDEZ",
+   "nombre": "IES MIGUEL HERNANDEZ",
+   "topic": "eq-8519d9cb1887d0970f93",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_infantil-g1"
+  },
+  {
+   "clave": "IES RAYUELA",
+   "nombre": "IES RAYUELA",
+   "topic": "eq-06cc103df74e6db65a5c",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_infantil-g1"
+  },
+  {
+   "clave": "IES RAYUELA",
+   "nombre": "IES RAYUELA",
+   "topic": "eq-963baf1a4d22937533f0",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_infantil-g2"
+  },
+  {
+   "clave": "IES VELAZQUEZ",
+   "nombre": "IES VELAZQUEZ",
+   "topic": "eq-aa372edabf5f49d9b002",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_infantil"
+  },
+  {
+   "clave": "IES VELAZQUEZ",
+   "nombre": "IES VELAZQUEZ",
+   "topic": "eq-d93a555c82a962df78de",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_infantil-g1"
+  },
+  {
+   "clave": "IES VELAZQUEZ",
+   "nombre": "IES VELAZQUEZ",
+   "topic": "eq-61fcc49b6a5e03105611",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_infantil-g1"
+  },
+  {
+   "clave": "IES VELAZQUEZ AZUL",
+   "nombre": "IES VELAZQUEZ AZUL",
+   "topic": "eq-3f4fc5da421bf9a10498",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_infantil-g1"
+  },
+  {
+   "clave": "IES VELAZQUEZ ROJO",
+   "nombre": "IES VELAZQUEZ ROJO",
+   "topic": "eq-9bd75f5a32e5118dd990",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_infantil-g1"
+  },
+  {
+   "clave": "INTER 7",
+   "nombre": "INTER 7",
+   "topic": "eq-6177c198fc8f9d3f9bbf",
+   "competicion_id": "2025-2026_futbol-7_campeonato-de-liga_alevin-g1"
+  },
+  {
+   "clave": "INTER 7",
+   "nombre": "INTER 7",
+   "topic": "eq-d83ce4dee83eb5e541ba",
+   "competicion_id": "2025-2026_futbol-7_campeonato-de-liga_benjamin-g1"
+  },
+  {
+   "clave": "INTER 7 BS",
+   "nombre": "INTER 7 BS",
+   "topic": "eq-6690d89346fb85652a20",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_benjamin-g1"
+  },
+  {
+   "clave": "INTER 7 BS",
+   "nombre": "INTER 7 BS",
+   "topic": "eq-566f38959407d9a206eb",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_infantil"
+  },
+  {
+   "clave": "INTER 7 BS",
+   "nombre": "INTER 7 BS",
+   "topic": "eq-834f904d0c9b3738240d",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_infantil-g1"
+  },
+  {
+   "clave": "INTER 7 VR",
+   "nombre": "INTER 7 VR",
+   "topic": "eq-9885575e2d8392d75fe7",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_benjamin-g1"
+  },
+  {
+   "clave": "INTER VILLA",
+   "nombre": "INTER VILLA",
+   "topic": "eq-5c910128b22503fd7fbf",
+   "competicion_id": "2026-2027_futbol-sala_campeonato-de-liga_juvenil-g1"
+  },
+  {
+   "clave": "INTER VILLA A",
+   "nombre": "INTER VILLA \"A\"",
+   "topic": "eq-2feea0b13edbb68e2f24",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_alevin-g4"
+  },
+  {
+   "clave": "INTER VILLA A",
+   "nombre": "INTER VILLA \"A\"",
+   "topic": "eq-f2eb1156327752a7485d",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g1"
+  },
+  {
+   "clave": "INTER VILLA A",
+   "nombre": "INTER VILLA \"A\"",
+   "topic": "eq-872673eae7b14efed822",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_cadete-g1"
+  },
+  {
+   "clave": "INTER VILLA A",
+   "nombre": "INTER VILLA \"A\"",
+   "topic": "eq-c39a851e013099f343f3",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g4"
+  },
+  {
+   "clave": "INTER VILLA B",
+   "nombre": "INTER VILLA \"B\"",
+   "topic": "eq-94c2365ba8a17dafdd53",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_alevin-g6"
+  },
+  {
+   "clave": "INTER VILLA B",
+   "nombre": "INTER VILLA \"B\"",
+   "topic": "eq-1b2f79bf703f4e791c67",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g5"
+  },
+  {
+   "clave": "INTER VILLA B",
+   "nombre": "INTER VILLA \"B\"",
+   "topic": "eq-6fbff23a0e90bdb6e2eb",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_cadete-g1"
+  },
+  {
+   "clave": "INTER VILLA B",
+   "nombre": "INTER VILLA \"B\"",
+   "topic": "eq-bae5986d816bd8f98753",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g10"
+  },
+  {
+   "clave": "INTER VILLA C",
+   "nombre": "INTER VILLA \"C\"",
+   "topic": "eq-0818657b4b2a2d4a8247",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_alevin-g5"
+  },
+  {
+   "clave": "INTER VILLA C",
+   "nombre": "INTER VILLA \"C\"",
+   "topic": "eq-73ef5b2898694b2ad51f",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g6"
+  },
+  {
+   "clave": "INTER VILLA C",
+   "nombre": "INTER VILLA \"C\"",
+   "topic": "eq-fd90f804e5a0617bd6ca",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g3"
+  },
+  {
+   "clave": "INTER VILLA D",
+   "nombre": "INTER VILLA \"D\"",
+   "topic": "eq-50e1acf0da0facf718c6",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g5"
+  },
+  {
+   "clave": "INTER VILLA D",
+   "nombre": "INTER VILLA \"D\"",
+   "topic": "eq-a968f95fe7cf079657ef",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g9"
+  },
+  {
+   "clave": "INTER VILLA DE MOSTOLES",
+   "nombre": "INTER VILLA DE MÓSTOLES",
+   "topic": "eq-14699ec45caa89c06652",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_infantil"
+  },
+  {
+   "clave": "INTER VILLA DE MOSTOLES",
+   "nombre": "INTER VILLA DE MÓSTOLES",
+   "topic": "eq-493d01248217bb4840c9",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_infantil-g1"
+  },
+  {
+   "clave": "INTER VILLA MOSTOLES",
+   "nombre": "INTER VILLA MÓSTOLES",
+   "topic": "eq-ed4d41a4b787a51b4783",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_infantil-g2"
+  },
+  {
+   "clave": "INTERSALA MOSTOLES A",
+   "nombre": "INTERSALA MÓSTOLES \"A\"",
+   "topic": "eq-056a27acbc7f5b87c667",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_infantil-g1"
+  },
+  {
+   "clave": "INTERSALA MOSTOLES B",
+   "nombre": "INTERSALA MÓSTOLES \"B\"",
+   "topic": "eq-66a1a65e5beb7649d180",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_infantil-g2"
+  },
+  {
+   "clave": "INTERSALA MOSTOLES FS",
+   "nombre": "INTERSALA MÓSTOLES FS",
+   "topic": "eq-592ddc631359e4214771",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_cadete-g1"
+  },
+  {
+   "clave": "J BESTEIRO INTERSALA B",
+   "nombre": "J. BESTEIRO -INTERSALA \"B\"",
+   "topic": "eq-65442c68ceacac311741",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g2"
+  },
+  {
+   "clave": "J BESTEIRO INTERSALA A",
+   "nombre": "J. BESTEIRO-INTERSALA \"A\"",
+   "topic": "eq-ddd1aa246f339d371403",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g1"
+  },
+  {
+   "clave": "J BESTEIRO INTERSALA B",
+   "nombre": "J. BESTEIRO-INTERSALA \"B\"",
+   "topic": "eq-0db8d5fdfebdd0f6ed54",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_alevin-g1"
+  },
+  {
+   "clave": "J BESTEIRO INTERSALA A",
+   "nombre": "J.BESTEIRO-INTERSALA \"A\"",
+   "topic": "eq-526c8d4349d527dbb692",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_alevin-g4"
+  },
+  {
+   "clave": "J BESTEIRO INTERSALA A",
+   "nombre": "J.BESTEIRO-INTERSALA \"A\"",
+   "topic": "eq-f3d0ec889178af7b2a1d",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g4"
+  },
+  {
+   "clave": "J BESTEIRO INTERSALA B",
+   "nombre": "J.BESTEIRO-INTERSALA \"B\"",
+   "topic": "eq-da1007cacc8a151c88e7",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g7"
+  },
+  {
+   "clave": "JUAN DE OCANA",
+   "nombre": "JUAN DE OCAÑA",
+   "topic": "eq-a8435e1039229f495aa6",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_alevin-g1"
+  },
+  {
+   "clave": "JYA FOTOV VB NAVALCARNERO I",
+   "nombre": "JYA FOTOV. VB NAVALCARNERO I",
+   "topic": "eq-96039735f600c07fdb39",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_alevin-g1"
+  },
+  {
+   "clave": "JYA FOTOV VB NAVALCARNERO II",
+   "nombre": "JYA FOTOV. VB NAVALCARNERO II",
+   "topic": "eq-5c10243d09f0260afe73",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_alevin-g2"
+  },
+  {
+   "clave": "JYA FOTOVOLTAICA NAVALCA I",
+   "nombre": "JYA FOTOVOLTAICA NAVALCA. I",
+   "topic": "eq-6bc75e21775561d27637",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_juvenil-g1"
+  },
+  {
+   "clave": "JYA FOTOVOLTAICA NAVALCA II",
+   "nombre": "JYA FOTOVOLTAICA NAVALCA. II",
+   "topic": "eq-65050f8a9e25aee26972",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_juvenil-g1"
+  },
+  {
+   "clave": "JYA FOTOVOLTAICA VB NAVALCARNE",
+   "nombre": "JYA FOTOVOLTAICA VB NAVALCARNE",
+   "topic": "eq-309c19befe8d636d2018",
+   "competicion_id": "2026-2027_voleibol_1a-division_senior-g3"
+  },
+  {
+   "clave": "JYA FOTOVOLTAICA VB NAVALCARNE",
+   "nombre": "JYA FOTOVOLTAICA VB NAVALCARNE",
+   "topic": "eq-a47741f24d23c7e3cda4",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_cadete-g1"
+  },
+  {
+   "clave": "JYA FOTOVOLTAICA VB NAVALCARNE",
+   "nombre": "JYA FOTOVOLTAICA VB NAVALCARNE",
+   "topic": "eq-e85110ba4b4dddad5c2c",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_infantil-g1"
+  },
+  {
+   "clave": "LA PLAZA",
+   "nombre": "LA PLAZA",
+   "topic": "eq-467ed4a3e5cc2913b967",
+   "competicion_id": "2026-2027_voleibol_1a-division_senior-g3"
+  },
+  {
+   "clave": "LA VILLA MOSTOLES",
+   "nombre": "LA VILLA MÓSTOLES",
+   "topic": "eq-9184407abf3d05a99089",
+   "competicion_id": "2026-2027_futbol-sala_campeonato-de-liga_juvenil-g1"
+  },
+  {
+   "clave": "LA VILLA MOSTOLES A",
+   "nombre": "LA VILLA MÓSTOLES \"A\"",
+   "topic": "eq-64256da2bb7bf2a0db23",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g2"
+  },
+  {
+   "clave": "LA VILLA MOSTOLES A",
+   "nombre": "LA VILLA MÓSTOLES \"A\"",
+   "topic": "eq-f2cb43857693b04aae6b",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g3"
+  },
+  {
+   "clave": "LA VILLA MOSTOLES B",
+   "nombre": "LA VILLA MÓSTOLES \"B\"",
+   "topic": "eq-b04f17de45eb5b5b8128",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g1"
+  },
+  {
+   "clave": "LA VILLA MOSTOLES B",
+   "nombre": "LA VILLA MÓSTOLES \"B\"",
+   "topic": "eq-19dfa61d2d3b862b10e4",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_infantil-g2"
+  },
+  {
+   "clave": "LA VILLA MOSTOLES B",
+   "nombre": "LA VILLA MÓSTOLES \"B\"",
+   "topic": "eq-e8aad573d86023f29ccc",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g5"
+  },
+  {
+   "clave": "LA VILLA MOSTOLES B",
+   "nombre": "LA VILLA MÓSTOLES \"B\"",
+   "topic": "eq-aa999f8f275569eb54dc",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g9"
+  },
+  {
+   "clave": "LA VILLA MOSTOLES C",
+   "nombre": "LA VILLA MÓSTOLES \"C\"",
+   "topic": "eq-bfcac966e3c960653960",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_alevin-g1"
+  },
+  {
+   "clave": "LA VILLA MOSTOLES C",
+   "nombre": "LA VILLA MÓSTOLES \"C\"",
+   "topic": "eq-359204f549b00012556c",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g3"
+  },
+  {
+   "clave": "LA VILLA MOSTOLES C",
+   "nombre": "LA VILLA MÓSTOLES \"C\"",
+   "topic": "eq-0cfd3aaf99d4772530df",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_infantil-g1"
+  },
+  {
+   "clave": "LA VILLA MOSTOLES C",
+   "nombre": "LA VILLA MÓSTOLES \"C\"",
+   "topic": "eq-f3b3e81de244e582c286",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g4"
+  },
+  {
+   "clave": "LA VILLA MOSTOLES D",
+   "nombre": "LA VILLA MÓSTOLES \"D\"",
+   "topic": "eq-04eae12b2cae9b7545ba",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_alevin-g3"
+  },
+  {
+   "clave": "LA VILLA MOSTOLES D",
+   "nombre": "LA VILLA MÓSTOLES \"D\"",
+   "topic": "eq-8709a0cb3da3d464e78f",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g6"
+  },
+  {
+   "clave": "LA VILLA MOSTOLES D",
+   "nombre": "LA VILLA MÓSTOLES \"D\"",
+   "topic": "eq-9ad888f790df0b0d454a",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_cadete-g1"
+  },
+  {
+   "clave": "LA VILLA MOSTOLES D",
+   "nombre": "LA VILLA MÓSTOLES \"D\"",
+   "topic": "eq-d8c62aa161c74875f7e4",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_infantil-g2"
+  },
+  {
+   "clave": "LA VILLA MOSTOLES E",
+   "nombre": "LA VILLA MÓSTOLES \"E\"",
+   "topic": "eq-438e0e44d9fd0716cf9e",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_alevin-g5"
+  },
+  {
+   "clave": "LA VILLA MOSTOLES E",
+   "nombre": "LA VILLA MÓSTOLES \"E\"",
+   "topic": "eq-362dbc139b8b360b701c",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g5"
+  },
+  {
+   "clave": "LA VILLA MOSTOLES E",
+   "nombre": "LA VILLA MÓSTOLES \"E\"",
+   "topic": "eq-bfb0b44a7848f528bd41",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_cadete-g1"
+  },
+  {
+   "clave": "LA VILLA MOSTOLES E",
+   "nombre": "LA VILLA MÓSTOLES \"E\"",
+   "topic": "eq-6e2cb901de6796b52b6a",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_infantil-g1"
+  },
+  {
+   "clave": "LEONARDO DA VINCI",
+   "nombre": "LEONARDO DA VINCI",
+   "topic": "eq-b3457802cb1bde4eceb5",
+   "competicion_id": "2024-2025_balonmano_campeonato-de-liga_benjamin-g1"
+  },
+  {
+   "clave": "LEONARDO DA VINCI",
+   "nombre": "LEONARDO DA VINCI",
+   "topic": "eq-1dbbd7e3f3491576152d",
+   "competicion_id": "2026-2027_balonmano_1a-fase-de-liga_alevin-g2"
+  },
+  {
+   "clave": "LEON FELIPE",
+   "nombre": "LEÓN FELIPE",
+   "topic": "eq-ca07a61eba815fd2c73c",
+   "competicion_id": "2024-2025_balonmano_campeonato-de-liga_alevin-g1"
+  },
+  {
+   "clave": "LEON FELIPE",
+   "nombre": "LEÓN FELIPE",
+   "topic": "eq-568af0be7250bf053a02",
+   "competicion_id": "2024-2025_balonmano_campeonato-de-liga_benjamin-g1"
+  },
+  {
+   "clave": "LEON FELIPE",
+   "nombre": "LEÓN FELIPE",
+   "topic": "eq-aadbbe4a6f50761fc486",
+   "competicion_id": "2026-2027_balonmano_1a-fase-de-liga_alevin-g2"
+  },
+  {
+   "clave": "LEON FELIPE",
+   "nombre": "LEÓN FELIPE",
+   "topic": "eq-96917887c704a5aa242b",
+   "competicion_id": "2026-2027_balonmano_campeonato-de-liga_benjamin"
+  },
+  {
+   "clave": "LICEO VILLAFONTANA",
+   "nombre": "LICEO VILLAFONTANA",
+   "topic": "eq-c9514fe7825b83df5ed2",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_alevin-g3"
+  },
+  {
+   "clave": "LICEO VILLAFONTANA",
+   "nombre": "LICEO VILLAFONTANA",
+   "topic": "eq-c2e12fc96aead8fb9f4d",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g4"
+  },
+  {
+   "clave": "MADERA 360 TORA BASKET",
+   "nombre": "MADERA 360 TORÁ BASKET",
+   "topic": "eq-4809c7dd84d37db7c18b",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_alevin"
+  },
+  {
+   "clave": "MADERA 360 TORA BASKET",
+   "nombre": "MADERA 360 TORÁ BASKET",
+   "topic": "eq-0814365fa87fc6f94122",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_alevin-g1"
+  },
+  {
+   "clave": "MARIA MONTESSORI A",
+   "nombre": "MARIA MONTESSORI \"A\"",
+   "topic": "eq-36e06252f36ec32bc146",
+   "competicion_id": "2024-2025_balonmano_campeonato-de-liga_alevin-g1"
+  },
+  {
+   "clave": "MARIA MONTESSORI B",
+   "nombre": "MARIA MONTESSORI \"B\"",
+   "topic": "eq-c598bc3828210c664d06",
+   "competicion_id": "2024-2025_balonmano_campeonato-de-liga_alevin-g1"
+  },
+  {
+   "clave": "MARUJA MALLO",
+   "nombre": "MARUJA MALLO",
+   "topic": "eq-1d2b52cc671ceaa90d37",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_alevin"
+  },
+  {
+   "clave": "MARUJA MALLO",
+   "nombre": "MARUJA MALLO",
+   "topic": "eq-0e879e029536a2c47913",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_alevin-g1"
+  },
+  {
+   "clave": "MARUJA MALLO",
+   "nombre": "MARUJA MALLO",
+   "topic": "eq-43adc2d5502885ea3910",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_alevin-g6"
+  },
+  {
+   "clave": "MARUJA MALLO",
+   "nombre": "MARUJA MALLO",
+   "topic": "eq-f876d6a0ee3fa5a66235",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g7"
+  },
+  {
+   "clave": "MARUJA MALLO A",
+   "nombre": "MARUJA MALLO \"A\"",
+   "topic": "eq-0fe986c3d9b8c6a6fbb6",
+   "competicion_id": "2024-2025_balonmano_campeonato-de-liga_benjamin-g1"
+  },
+  {
+   "clave": "MARUJA MALLO A",
+   "nombre": "MARUJA MALLO \"A\"",
+   "topic": "eq-f94f2bdad78d2a320243",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_preb-benj"
+  },
+  {
+   "clave": "MARUJA MALLO A",
+   "nombre": "MARUJA MALLO \"A\"",
+   "topic": "eq-f1e9666d157cf81fba05",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_prebenjamin-benjamin-g1"
+  },
+  {
+   "clave": "MARUJA MALLO A",
+   "nombre": "MARUJA MALLO \"A\"",
+   "topic": "eq-d4340b1b7f2060d7d6b1",
+   "competicion_id": "2026-2027_balonmano_1a-fase-de-liga_alevin-g2"
+  },
+  {
+   "clave": "MARUJA MALLO A",
+   "nombre": "MARUJA MALLO \"A\"",
+   "topic": "eq-4534d96c46d771468172",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g1"
+  },
+  {
+   "clave": "MARUJA MALLO A",
+   "nombre": "MARUJA MALLO \"A\"",
+   "topic": "eq-537076184904ae7fe2d4",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_alevin-g2"
+  },
+  {
+   "clave": "MARUJA MALLO B",
+   "nombre": "MARUJA MALLO \"B\"",
+   "topic": "eq-bbbd3a1a729b77e9b31b",
+   "competicion_id": "2024-2025_balonmano_campeonato-de-liga_benjamin-g1"
+  },
+  {
+   "clave": "MARUJA MALLO B",
+   "nombre": "MARUJA MALLO \"B\"",
+   "topic": "eq-b512f7817744feef6d90",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_preb-benj"
+  },
+  {
+   "clave": "MARUJA MALLO B",
+   "nombre": "MARUJA MALLO \"B\"",
+   "topic": "eq-ea1afc723080621193d8",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_prebenjamin-benjamin-g1"
+  },
+  {
+   "clave": "MARUJA MALLO B",
+   "nombre": "MARUJA MALLO \"B\"",
+   "topic": "eq-67b1b878fa01eb074a6b",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g10"
+  },
+  {
+   "clave": "MARUJA MALLO B",
+   "nombre": "MARUJA MALLO \"B\"",
+   "topic": "eq-a9505a96fa641a56e995",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_alevin-g1"
+  },
+  {
+   "clave": "MIGUEL DELIBES",
+   "nombre": "MIGUEL DELIBES",
+   "topic": "eq-2fa382d0567b26f227e4",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_alevin-g1"
+  },
+  {
+   "clave": "MOST BASKET AMERICAN ROYAL FEM",
+   "nombre": "MOST.BASKET AMERICAN ROYAL FEM",
+   "topic": "eq-27a47f26fc49d5e5ab9a",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_preb-benj"
+  },
+  {
+   "clave": "MOST BASKET AMERICAN ROYAL FEM",
+   "nombre": "MOST.BASKET AMERICAN ROYAL FEM",
+   "topic": "eq-30d925eb782e70479406",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_prebenjamin-benjamin-g1"
+  },
+  {
+   "clave": "MOST BASKET AMERICAN ROYAL MAS",
+   "nombre": "MOST.BASKET AMERICAN ROYAL MAS",
+   "topic": "eq-7441cabcc0b2eea6656f",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_preb-benj"
+  },
+  {
+   "clave": "MOST BASKET AMERICAN ROYAL MAS",
+   "nombre": "MOST.BASKET AMERICAN ROYAL MAS",
+   "topic": "eq-8989262e1c5025e76ea4",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_prebenjamin-benjamin-g1"
+  },
+  {
+   "clave": "MRB FS MOSTOLES A",
+   "nombre": "MRB FS MÓSTOLES \"A\"",
+   "topic": "eq-7ee44e232e6df955bc7d",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g2"
+  },
+  {
+   "clave": "MRB FS MOSTOLES A",
+   "nombre": "MRB FS MÓSTOLES \"A\"",
+   "topic": "eq-4d4287ff6b1abab0aafa",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_cadete-g1"
+  },
+  {
+   "clave": "MRB FS MOSTOLES B",
+   "nombre": "MRB FS MÓSTOLES \"B\"",
+   "topic": "eq-50dbfa05db1257f4b0c4",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g4"
+  },
+  {
+   "clave": "MRB FS MOSTOLES B",
+   "nombre": "MRB FS MÓSTOLES \"B\"",
+   "topic": "eq-a712ce61e60985b3b23f",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_cadete-g1"
+  },
+  {
+   "clave": "MRB MOSTOLES FS",
+   "nombre": "MRB MÓSTOLES FS",
+   "topic": "eq-e62f7b9b3107cebd9cff",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_alevin-g4"
+  },
+  {
+   "clave": "MRB MOSTOLES FS A",
+   "nombre": "MRB MÓSTOLES FS \"A\"",
+   "topic": "eq-73133536127afec84e3b",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g2"
+  },
+  {
+   "clave": "MRB MOSTOLES FS B",
+   "nombre": "MRB MÓSTOLES FS \"B\"",
+   "topic": "eq-ddb3a63dcb359fb60381",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g4"
+  },
+  {
+   "clave": "MOST SUR LEON FELIPE",
+   "nombre": "MÓST. SUR-LEÓN FELIPE",
+   "topic": "eq-a9f69f839a6339d061dd",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_alevin-g4"
+  },
+  {
+   "clave": "MOST SUR M DELIBES",
+   "nombre": "MÓST. SUR-M. DELIBES",
+   "topic": "eq-cc3b571119ca7e63bbb3",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_alevin-g6"
+  },
+  {
+   "clave": "MOST SUR M DELIBES",
+   "nombre": "MÓST. SUR-M. DELIBES",
+   "topic": "eq-e6b265f044db82266e18",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g3"
+  },
+  {
+   "clave": "MOST SUR M DELIBES A",
+   "nombre": "MÓST. SUR-M. DELIBES \"A\"",
+   "topic": "eq-0479864563a7e4d26d48",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_infantil-g2"
+  },
+  {
+   "clave": "MOST SUR M DELIBES B",
+   "nombre": "MÓST. SUR-M. DELIBES \"B\"",
+   "topic": "eq-9a00c14db7b1d5033d13",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_infantil-g1"
+  },
+  {
+   "clave": "MOST SUR M DELIBES C",
+   "nombre": "MÓST. SUR-M. DELIBES \"C\"",
+   "topic": "eq-33e4b7d63c66e7e40096",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_infantil-g2"
+  },
+  {
+   "clave": "MOST SUR FS M DELIBES A",
+   "nombre": "MÓST.SUR FS-M. DELIBES \"A\"",
+   "topic": "eq-c5588c572eb7371973bd",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g1"
+  },
+  {
+   "clave": "MOST SUR FS M DELIBES B",
+   "nombre": "MÓST.SUR FS-M. DELIBES \"B\"",
+   "topic": "eq-24b7022a88c3e78f271f",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g3"
+  },
+  {
+   "clave": "MOSTOLES SUR LEON FELIPE",
+   "nombre": "MÓSTOLES SUR-LEÓN FELIPE",
+   "topic": "eq-cdb8214fd1e5c1cdbb59",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g10"
+  },
+  {
+   "clave": "PABLO SARASATE",
+   "nombre": "PABLO SARASATE",
+   "topic": "eq-944625b9659fa4cd9288",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_infantil"
+  },
+  {
+   "clave": "PABLO SARASATE",
+   "nombre": "PABLO SARASATE",
+   "topic": "eq-05505086094621470506",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_infantil-g1"
+  },
+  {
+   "clave": "PABLO SARASATE",
+   "nombre": "PABLO SARASATE",
+   "topic": "eq-f86e549a5fcc87fd6290",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_preb-benj"
+  },
+  {
+   "clave": "PABLO SARASATE",
+   "nombre": "PABLO SARASATE",
+   "topic": "eq-9faa7dbaf90cffc25174",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_prebenjamin-benjamin-g1"
+  },
+  {
+   "clave": "PABLO SARASATE BLANCO",
+   "nombre": "PABLO SARASATE BLANCO",
+   "topic": "eq-e8d3687a79df1a725de5",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_alevin"
+  },
+  {
+   "clave": "PABLO SARASATE BLANCO",
+   "nombre": "PABLO SARASATE BLANCO",
+   "topic": "eq-719af936fc88bd409239",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_alevin-g1"
+  },
+  {
+   "clave": "PABLO SARASATE ROJO",
+   "nombre": "PABLO SARASATE ROJO",
+   "topic": "eq-aec99edb783c60782f58",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_alevin"
+  },
+  {
+   "clave": "PABLO SARASATE ROJO",
+   "nombre": "PABLO SARASATE ROJO",
+   "topic": "eq-96f0731f66a912683b61",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_alevin-g1"
+  },
+  {
+   "clave": "PABLO SARASATE INTERSALA",
+   "nombre": "PABLO SARASATE-INTERSALA",
+   "topic": "eq-c1dd1f6d8a044fae677b",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_alevin-g3"
+  },
+  {
+   "clave": "PABLO SARASATE INTERSALA",
+   "nombre": "PABLO SARASATE-INTERSALA",
+   "topic": "eq-c5c15d04cfe8900b9896",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g8"
+  },
+  {
+   "clave": "PABLO SOROZABAL",
+   "nombre": "PABLO SOROZABAL",
+   "topic": "eq-835d7bac921f00962faf",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_alevin-g5"
+  },
+  {
+   "clave": "PABLO SOROZABAL",
+   "nombre": "PABLO SOROZABAL",
+   "topic": "eq-59914776efeb7aa6129b",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g7"
+  },
+  {
+   "clave": "PADA FORMACION JOAN MIRO",
+   "nombre": "PADA FORMACIÓN JOAN MIRÓ",
+   "topic": "eq-6f749e5c82b163fb7872",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g4"
+  },
+  {
+   "clave": "PADA FORMACION JOAN MIRO",
+   "nombre": "PADA FORMACIÓN JOAN MIRÓ",
+   "topic": "eq-9e6f680049867b1d556f",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g10"
+  },
+  {
+   "clave": "PADA FORMACION JUAN DE OCANA",
+   "nombre": "PADA FORMACIÓN JUAN DE OCAÑA",
+   "topic": "eq-24a868c4db82dfad6e17",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g8"
+  },
+  {
+   "clave": "PADA FORMACION CASTELAO",
+   "nombre": "PADA FORMACIÓN-CASTELAO",
+   "topic": "eq-5ad775bdcb7d6f450428",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g8"
+  },
+  {
+   "clave": "PADA FORMACION J MIRO",
+   "nombre": "PADA FORMACIÓN-J. MIRÓ",
+   "topic": "eq-820554559be6a69bb7bc",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_alevin-g2"
+  },
+  {
+   "clave": "PADA FORMACION JUAN DE OCANA",
+   "nombre": "PADA FORMACIÓN-JUAN DE OCAÑA",
+   "topic": "eq-9a4b58c025c6a8e5fa4e",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_alevin-g1"
+  },
+  {
+   "clave": "PAU 4 A",
+   "nombre": "PAU 4 A",
+   "topic": "eq-719930ab6ab7d843a32f",
+   "competicion_id": "2024-2025_balonmano_campeonato-de-liga_benjamin-g1"
+  },
+  {
+   "clave": "PAU 4 B",
+   "nombre": "PAU 4 B",
+   "topic": "eq-0f7056e356eb4efea9d7",
+   "competicion_id": "2024-2025_balonmano_campeonato-de-liga_benjamin-g1"
+  },
+  {
+   "clave": "PAU 4 FEMENINO",
+   "nombre": "PAU 4 FEMENINO",
+   "topic": "eq-a3794f371c5d51262220",
+   "competicion_id": "2024-2025_balonmano_campeonato-de-liga_alevin-g1"
+  },
+  {
+   "clave": "PAU 4 MASCULINO",
+   "nombre": "PAU 4 MASCULINO",
+   "topic": "eq-b990dfb2305ceebf3cf2",
+   "competicion_id": "2024-2025_balonmano_campeonato-de-liga_alevin-g1"
+  },
+  {
+   "clave": "PIRATAS",
+   "nombre": "PIRATAS",
+   "topic": "eq-a21d6701658c439c61c1",
+   "competicion_id": "2026-2027_voleibol_2a-division_senior-g4"
+  },
+  {
+   "clave": "PISHITAS FC",
+   "nombre": "PISHITAS FC",
+   "topic": "eq-83cf8f5cdd6b4767a3f1",
+   "competicion_id": "2026-2027_futbol-sala_campeonato-de-liga_juvenil-g1"
+  },
+  {
+   "clave": "PRINCIPE DE ASTURIAS",
+   "nombre": "PRINCIPE DE ASTURIAS",
+   "topic": "eq-ae76a5e809688ef5cd30",
+   "competicion_id": "2026-2027_balonmano_1a-fase-de-liga_alevin-g2"
+  },
+  {
+   "clave": "PRINCIPE DE ASTURIAS",
+   "nombre": "PRINCIPE DE ASTURIAS",
+   "topic": "eq-5b5b2821f35b54e9118a",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g10"
+  },
+  {
+   "clave": "PRINCIPE DE ASTURIAS",
+   "nombre": "PRÍNCIPE DE ASTURIAS",
+   "topic": "eq-5f646cf9b225df13f66b",
+   "competicion_id": "2024-2025_balonmano_campeonato-de-liga_benjamin-g1"
+  },
+  {
+   "clave": "PRINCIPE DE ASTURIAS",
+   "nombre": "PRÍNCIPE DE ASTURIAS",
+   "topic": "eq-189ee4f4dce2905edbbf",
+   "competicion_id": "2026-2027_balonmano_campeonato-de-liga_benjamin"
+  },
+  {
+   "clave": "PRINCIPE DE ASTURIAS",
+   "nombre": "PRÍNCIPE DE ASTURIAS",
+   "topic": "eq-8d8d7314f437faa785ec",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_alevin-g2"
+  },
+  {
+   "clave": "RAFAEL ALBERTI",
+   "nombre": "RAFAEL ALBERTI",
+   "topic": "eq-59aad3ad79489026e387",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_alevin-g5"
+  },
+  {
+   "clave": "RAFAEL ALBERTI",
+   "nombre": "RAFAEL ALBERTI",
+   "topic": "eq-6e4732361f5e2f16e3fa",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g5"
+  },
+  {
+   "clave": "RAFAEL ALBERTI",
+   "nombre": "RAFAEL ALBERTI",
+   "topic": "eq-80f77978222774bbd26c",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g2"
+  },
+  {
+   "clave": "RAFAEL ALBERTI",
+   "nombre": "RAFAEL ALBERTI",
+   "topic": "eq-c0f3ef17672283f72303",
+   "competicion_id": "2026-2027_voleibol_1a-fase-de-liga_alevin-g2"
+  },
+  {
+   "clave": "RAFAEL ALBERTI A",
+   "nombre": "RAFAEL ALBERTI \"A\"",
+   "topic": "eq-1d85ecbf61b2043d8fde",
+   "competicion_id": "2026-2027_balonmano_campeonato-de-liga_benjamin"
+  },
+  {
+   "clave": "RAFAEL ALBERTI B",
+   "nombre": "RAFAEL ALBERTI \"B\"",
+   "topic": "eq-5fadf8541877bd81d0e6",
+   "competicion_id": "2026-2027_balonmano_campeonato-de-liga_benjamin"
+  },
+  {
+   "clave": "RAICES CELSO EMILIO FERREIRO",
+   "nombre": "RAICES-CELSO EMILIO FERREIRO",
+   "topic": "eq-f9974200c85fdc7fd895",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_preb-benj"
+  },
+  {
+   "clave": "RAICES CELSO EMILIO FERREIRO",
+   "nombre": "RAICES-CELSO EMILIO FERREIRO",
+   "topic": "eq-8831f864475435968dc8",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_prebenjamin-benjamin-g1"
+  },
+  {
+   "clave": "RAICES LEONARDO DA VINCI",
+   "nombre": "RAICES-LEONARDO DA VINCI",
+   "topic": "eq-edeb4f00fd5f8f773543",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_alevin"
+  },
+  {
+   "clave": "RAICES LEONARDO DA VINCI",
+   "nombre": "RAICES-LEONARDO DA VINCI",
+   "topic": "eq-7c79de6af8fed7963e29",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_alevin-g1"
+  },
+  {
+   "clave": "RECREO FC",
+   "nombre": "RECREO FC",
+   "topic": "eq-35ad20e1323f4998b0b0",
+   "competicion_id": "2026-2027_futbol-sala_campeonato-de-liga_juvenil-g1"
+  },
+  {
+   "clave": "ROSALIA DE CASTRO B",
+   "nombre": "ROSALIA DE CASTRO \"B\"",
+   "topic": "eq-b8307928b63c62afc2db",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_alevin-g1"
+  },
+  {
+   "clave": "ROSALIA DE CASTRO",
+   "nombre": "ROSALÍA DE CASTRO",
+   "topic": "eq-8b549f1ba1c67cd428bd",
+   "competicion_id": "2026-2027_balonmano_1a-fase-de-liga_alevin-g2"
+  },
+  {
+   "clave": "ROSALIA DE CASTRO",
+   "nombre": "ROSALÍA DE CASTRO",
+   "topic": "eq-078b4367a72d2740500e",
+   "competicion_id": "2026-2027_balonmano_campeonato-de-liga_benjamin"
+  },
+  {
+   "clave": "ROSALIA DE CASTRO",
+   "nombre": "ROSALÍA DE CASTRO",
+   "topic": "eq-e935a9a6afd377e5218f",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_infantil-g2"
+  },
+  {
+   "clave": "ROSALIA DE CASTRO",
+   "nombre": "ROSALÍA DE CASTRO",
+   "topic": "eq-2e614bdde6d86275a8c7",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g3"
+  },
+  {
+   "clave": "ROSALIA DE CASTRO A",
+   "nombre": "ROSALÍA DE CASTRO \"A\"",
+   "topic": "eq-25aefc2e486d6a5840df",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_alevin-g3"
+  },
+  {
+   "clave": "ROSALIA DE CASTRO A",
+   "nombre": "ROSALÍA DE CASTRO \"A\"",
+   "topic": "eq-165fd5c39d7d3d33ec92",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g7"
+  },
+  {
+   "clave": "ROSALIA DE CASTRO B",
+   "nombre": "ROSALÍA DE CASTRO \"B\"",
+   "topic": "eq-22299bb9b1742bf767fa",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g6"
+  },
+  {
+   "clave": "SALZILLO VALLE INCLAN",
+   "nombre": "SALZILLO VALLE INCLÁN",
+   "topic": "eq-1d5b6fc5af5da0d523e7",
+   "competicion_id": "2024-2025_balonmano_campeonato-de-liga_alevin-g1"
+  },
+  {
+   "clave": "UB TORA BASKET",
+   "nombre": "UB TORÁ BASKET",
+   "topic": "eq-4535dacad40544d38821",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_infantil"
+  },
+  {
+   "clave": "UB TORA BASKET",
+   "nombre": "UB TORÁ BASKET",
+   "topic": "eq-61ef97b39603e47d0f6d",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_infantil-g1"
+  },
+  {
+   "clave": "UB TORA BASKET",
+   "nombre": "UB TORÁ BASKET",
+   "topic": "eq-1825f71c125271993499",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_preb-benj"
+  },
+  {
+   "clave": "UB TORA BASKET",
+   "nombre": "UB TORÁ BASKET",
+   "topic": "eq-ca2c12948787ca0241a8",
+   "competicion_id": "2026-2027_baloncesto_1a-fase-de-liga_prebenjamin-benjamin-g1"
+  },
+  {
+   "clave": "UD MOSTOLES BALOMPIE",
+   "nombre": "UD MÓSTOLES BALOMPIE",
+   "topic": "eq-ef5822bb531488e7cced",
+   "competicion_id": "2025-2026_futbol-7_campeonato-de-liga_benjamin-g1"
+  },
+  {
+   "clave": "UD MOSTOLES BALOMPIE",
+   "nombre": "UD MÓSTOLES BALOMPIE",
+   "topic": "eq-0205c1f487abbd76b501",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_alevin"
+  },
+  {
+   "clave": "UD MOSTOLES BALOMPIE",
+   "nombre": "UD MÓSTOLES BALOMPIE",
+   "topic": "eq-8117683aff72e0c3a152",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_alevin-g1"
+  },
+  {
+   "clave": "UD MOSTOLES BALOMPIE C",
+   "nombre": "UD MÓSTOLES BALOMPIE \"C\"",
+   "topic": "eq-142ebdcc2919ad99b13e",
+   "competicion_id": "2025-2026_futbol-7_campeonato-de-liga_benjamin-g1"
+  },
+  {
+   "clave": "UD MOSTOLES BALOMPIE C",
+   "nombre": "UD MÓSTOLES BALOMPIE \"C\"",
+   "topic": "eq-b0ef9e135d8d66cb4cf6",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_benjamin-g2"
+  },
+  {
+   "clave": "UD MOSTOLES BALOMPIE D",
+   "nombre": "UD MÓSTOLES BALOMPIE \"D\"",
+   "topic": "eq-9bba34b3f52408c6ea5e",
+   "competicion_id": "2026-2027_futbol-7_1a-fase-de-liga_benjamin-g1"
+  },
+  {
+   "clave": "VFV",
+   "nombre": "VFV",
+   "topic": "eq-80ba94a1e9fd8f3e003b",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_alevin-g6"
+  },
+  {
+   "clave": "VICENTE ALEIXANDRE INTERS B",
+   "nombre": "VICENTE ALEIXANDRE-INTERS. \"B\"",
+   "topic": "eq-63d35d69211aaece49cc",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g8"
+  },
+  {
+   "clave": "VICENTE ALEIXANDRE INTERS A",
+   "nombre": "VICENTE ALEIXANDRE-INTERS.\"A\"",
+   "topic": "eq-b2af07abb1bc2676dc36",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g5"
+  },
+  {
+   "clave": "VICENTE ALEIXANDRE INTERSALA",
+   "nombre": "VICENTE ALEIXANDRE-INTERSALA",
+   "topic": "eq-e67827dc5ff157a25383",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_alevin-g2"
+  },
+  {
+   "clave": "VICENTE ALEIXANDRE INTERSALA",
+   "nombre": "VICENTE ALEIXANDRE-INTERSALA",
+   "topic": "eq-a40820b85ccad56c68fd",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g4"
+  },
+  {
+   "clave": "VIEIRINHOS UNICORNS",
+   "nombre": "VIEIRINHOS UNICORNS",
+   "topic": "eq-9c90817bcd009aedd1d8",
+   "competicion_id": "2026-2027_voleibol_1a-division_senior-g3"
+  },
+  {
+   "clave": "VILLAEUROPA A",
+   "nombre": "VILLAEUROPA \"A\"",
+   "topic": "eq-5aa740665d19d52fa835",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g1"
+  },
+  {
+   "clave": "VILLAEUROPA B",
+   "nombre": "VILLAEUROPA \"B\"",
+   "topic": "eq-ec41f856793fe638c6f8",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g5"
+  },
+  {
+   "clave": "VILLAEUROPA B",
+   "nombre": "VILLAEUROPA \"B\"",
+   "topic": "eq-1e3bd85d46c2bfd89626",
+   "competicion_id": "2026-2027_futbol-sala_1a-fase-de-liga_prebenjamin-g9"
+  }
+ ]
+}

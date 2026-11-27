@@ -1,0 +1,421 @@
+{
+ "version": 1,
+ "id": "2026-2027_futbol-7_1a-fase-de-liga_prebenjamin-g1",
+ "deporte": "FÚTBOL 7",
+ "fase": "1ª FASE DE LIGA",
+ "categoria": "PREBENJAMIN",
+ "grupo": "1",
+ "temporada": "2026/2027",
+ "actualizado": "2026-11-27T18:32:08+00:00",
+ "equipos": [
+  {
+   "clave": "ASD MOSTOLES CAPITAL",
+   "nombre": "ASD MÓSTOLES CAPITAL",
+   "topic": "eq-c82d82f992c9b085e8c7"
+  },
+  {
+   "clave": "CD ESTORIL II A",
+   "nombre": "CD ESTORIL II \"A\"",
+   "topic": "eq-70d42eed7e0638cfbe24"
+  },
+  {
+   "clave": "CD ESTORIL II B",
+   "nombre": "CD ESTORIL II \"B\"",
+   "topic": "eq-3b9cf4f6f4e7fea3e755"
+  }
+ ],
+ "partidos": [
+  {
+   "id": "j01-cd-estoril-ii-b-vs-cd-estoril-ii-a",
+   "jornada": 1,
+   "orden": 1,
+   "local": "CD ESTORIL II \"B\"",
+   "visitante": "CD ESTORIL II \"A\"",
+   "local_clave": "CD ESTORIL II B",
+   "visitante_clave": "CD ESTORIL II A",
+   "fecha": "2026-11-14",
+   "hora": "10:00",
+   "instalacion": "IKER CAMPO 1 ZONA \"A\"",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j02-asd-mostoles-capital-vs-cd-estoril-ii-b",
+   "jornada": 2,
+   "orden": 1,
+   "local": "ASD MÓSTOLES CAPITAL",
+   "visitante": "CD ESTORIL II \"B\"",
+   "local_clave": "ASD MOSTOLES CAPITAL",
+   "visitante_clave": "CD ESTORIL II B",
+   "fecha": "2026-11-21",
+   "hora": "10:00",
+   "instalacion": "IKER CAMPO 1 ZONA \"A\"",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j03-cd-estoril-ii-a-vs-asd-mostoles-capital",
+   "jornada": 3,
+   "orden": 1,
+   "local": "CD ESTORIL II \"A\"",
+   "visitante": "ASD MÓSTOLES CAPITAL",
+   "local_clave": "CD ESTORIL II A",
+   "visitante_clave": "ASD MOSTOLES CAPITAL",
+   "fecha": "2026-12-12",
+   "hora": "10:00",
+   "instalacion": "IKER CAMPO 1 ZONA \"A\"",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j04-cd-estoril-ii-a-vs-cd-estoril-ii-b",
+   "jornada": 4,
+   "orden": 1,
+   "local": "CD ESTORIL II \"A\"",
+   "visitante": "CD ESTORIL II \"B\"",
+   "local_clave": "CD ESTORIL II A",
+   "visitante_clave": "CD ESTORIL II B",
+   "fecha": "2027-01-16",
+   "hora": "10:00",
+   "instalacion": "IKER CAMPO 1 ZONA \"A\"",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j05-cd-estoril-ii-b-vs-asd-mostoles-capital",
+   "jornada": 5,
+   "orden": 1,
+   "local": "CD ESTORIL II \"B\"",
+   "visitante": "ASD MÓSTOLES CAPITAL",
+   "local_clave": "CD ESTORIL II B",
+   "visitante_clave": "ASD MOSTOLES CAPITAL",
+   "fecha": "2027-01-23",
+   "hora": "10:00",
+   "instalacion": "IKER CAMPO 1 ZONA \"A\"",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j06-asd-mostoles-capital-vs-cd-estoril-ii-a",
+   "jornada": 6,
+   "orden": 1,
+   "local": "ASD MÓSTOLES CAPITAL",
+   "visitante": "CD ESTORIL II \"A\"",
+   "local_clave": "ASD MOSTOLES CAPITAL",
+   "visitante_clave": "CD ESTORIL II A",
+   "fecha": "2027-01-30",
+   "hora": "10:00",
+   "instalacion": "IKER CAMPO 1 ZONA \"A\"",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j07-cd-estoril-ii-b-vs-cd-estoril-ii-a",
+   "jornada": 7,
+   "orden": 1,
+   "local": "CD ESTORIL II \"B\"",
+   "visitante": "CD ESTORIL II \"A\"",
+   "local_clave": "CD ESTORIL II B",
+   "visitante_clave": "CD ESTORIL II A",
+   "fecha": "2027-02-06",
+   "hora": "10:00",
+   "instalacion": "IKER CAMPO 1 ZONA \"A\"",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j08-asd-mostoles-capital-vs-cd-estoril-ii-b",
+   "jornada": 8,
+   "orden": 1,
+   "local": "ASD MÓSTOLES CAPITAL",
+   "visitante": "CD ESTORIL II \"B\"",
+   "local_clave": "ASD MOSTOLES CAPITAL",
+   "visitante_clave": "CD ESTORIL II B",
+   "fecha": "2027-02-13",
+   "hora": "10:00",
+   "instalacion": "IKER CAMPO 1 ZONA \"A\"",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j09-cd-estoril-ii-a-vs-asd-mostoles-capital",
+   "jornada": 9,
+   "orden": 1,
+   "local": "CD ESTORIL II \"A\"",
+   "visitante": "ASD MÓSTOLES CAPITAL",
+   "local_clave": "CD ESTORIL II A",
+   "visitante_clave": "ASD MOSTOLES CAPITAL",
+   "fecha": "2027-02-20",
+   "hora": "10:00",
+   "instalacion": "IKER CAMPO 1 ZONA \"A\"",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j10-cd-estoril-ii-a-vs-cd-estoril-ii-b",
+   "jornada": 10,
+   "orden": 1,
+   "local": "CD ESTORIL II \"A\"",
+   "visitante": "CD ESTORIL II \"B\"",
+   "local_clave": "CD ESTORIL II A",
+   "visitante_clave": "CD ESTORIL II B",
+   "fecha": "2027-02-27",
+   "hora": "10:00",
+   "instalacion": "IKER CAMPO 1 ZONA \"A\"",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j11-cd-estoril-ii-b-vs-asd-mostoles-capital",
+   "jornada": 11,
+   "orden": 1,
+   "local": "CD ESTORIL II \"B\"",
+   "visitante": "ASD MÓSTOLES CAPITAL",
+   "local_clave": "CD ESTORIL II B",
+   "visitante_clave": "ASD MOSTOLES CAPITAL",
+   "fecha": "2027-03-06",
+   "hora": "10:00",
+   "instalacion": "IKER CAMPO 1 ZONA \"A\"",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j12-asd-mostoles-capital-vs-cd-estoril-ii-a",
+   "jornada": 12,
+   "orden": 1,
+   "local": "ASD MÓSTOLES CAPITAL",
+   "visitante": "CD ESTORIL II \"A\"",
+   "local_clave": "ASD MOSTOLES CAPITAL",
+   "visitante_clave": "CD ESTORIL II A",
+   "fecha": "2027-03-13",
+   "hora": "10:00",
+   "instalacion": "IKER CAMPO 1 ZONA \"A\"",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j13-cd-estoril-ii-b-vs-cd-estoril-ii-a",
+   "jornada": 13,
+   "orden": 1,
+   "local": "CD ESTORIL II \"B\"",
+   "visitante": "CD ESTORIL II \"A\"",
+   "local_clave": "CD ESTORIL II B",
+   "visitante_clave": "CD ESTORIL II A",
+   "fecha": "2027-04-03",
+   "hora": "10:00",
+   "instalacion": "IKER CAMPO 1 ZONA \"A\"",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j14-asd-mostoles-capital-vs-cd-estoril-ii-b",
+   "jornada": 14,
+   "orden": 1,
+   "local": "ASD MÓSTOLES CAPITAL",
+   "visitante": "CD ESTORIL II \"B\"",
+   "local_clave": "ASD MOSTOLES CAPITAL",
+   "visitante_clave": "CD ESTORIL II B",
+   "fecha": "2027-04-10",
+   "hora": "10:00",
+   "instalacion": "IKER CAMPO 1 ZONA \"A\"",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j15-cd-estoril-ii-a-vs-asd-mostoles-capital",
+   "jornada": 15,
+   "orden": 1,
+   "local": "CD ESTORIL II \"A\"",
+   "visitante": "ASD MÓSTOLES CAPITAL",
+   "local_clave": "CD ESTORIL II A",
+   "visitante_clave": "ASD MOSTOLES CAPITAL",
+   "fecha": "2027-04-17",
+   "hora": "10:00",
+   "instalacion": "IKER CAMPO 1 ZONA \"A\"",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j16-cd-estoril-ii-a-vs-cd-estoril-ii-b",
+   "jornada": 16,
+   "orden": 1,
+   "local": "CD ESTORIL II \"A\"",
+   "visitante": "CD ESTORIL II \"B\"",
+   "local_clave": "CD ESTORIL II A",
+   "visitante_clave": "CD ESTORIL II B",
+   "fecha": "2027-04-24",
+   "hora": "10:00",
+   "instalacion": "IKER CAMPO 1 ZONA \"A\"",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j17-cd-estoril-ii-b-vs-asd-mostoles-capital",
+   "jornada": 17,
+   "orden": 1,
+   "local": "CD ESTORIL II \"B\"",
+   "visitante": "ASD MÓSTOLES CAPITAL",
+   "local_clave": "CD ESTORIL II B",
+   "visitante_clave": "ASD MOSTOLES CAPITAL",
+   "fecha": "2027-05-08",
+   "hora": "10:00",
+   "instalacion": "IKER CAMPO 1 ZONA \"A\"",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j18-asd-mostoles-capital-vs-cd-estoril-ii-a",
+   "jornada": 18,
+   "orden": 1,
+   "local": "ASD MÓSTOLES CAPITAL",
+   "visitante": "CD ESTORIL II \"A\"",
+   "local_clave": "ASD MOSTOLES CAPITAL",
+   "visitante_clave": "CD ESTORIL II A",
+   "fecha": "2027-05-22",
+   "hora": "10:00",
+   "instalacion": "IKER CAMPO 1 ZONA \"A\"",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  }
+ ],
+ "descansos": [
+  {
+   "jornada": 1,
+   "equipo": "ASD MÓSTOLES CAPITAL",
+   "clave": "ASD MOSTOLES CAPITAL"
+  },
+  {
+   "jornada": 2,
+   "equipo": "CD ESTORIL II \"A\"",
+   "clave": "CD ESTORIL II A"
+  },
+  {
+   "jornada": 3,
+   "equipo": "CD ESTORIL II \"B\"",
+   "clave": "CD ESTORIL II B"
+  },
+  {
+   "jornada": 4,
+   "equipo": "ASD MÓSTOLES CAPITAL",
+   "clave": "ASD MOSTOLES CAPITAL"
+  },
+  {
+   "jornada": 5,
+   "equipo": "CD ESTORIL II \"A\"",
+   "clave": "CD ESTORIL II A"
+  },
+  {
+   "jornada": 6,
+   "equipo": "CD ESTORIL II \"B\"",
+   "clave": "CD ESTORIL II B"
+  },
+  {
+   "jornada": 7,
+   "equipo": "ASD MÓSTOLES CAPITAL",
+   "clave": "ASD MOSTOLES CAPITAL"
+  },
+  {
+   "jornada": 8,
+   "equipo": "CD ESTORIL II \"A\"",
+   "clave": "CD ESTORIL II A"
+  },
+  {
+   "jornada": 9,
+   "equipo": "CD ESTORIL II \"B\"",
+   "clave": "CD ESTORIL II B"
+  },
+  {
+   "jornada": 10,
+   "equipo": "ASD MÓSTOLES CAPITAL",
+   "clave": "ASD MOSTOLES CAPITAL"
+  },
+  {
+   "jornada": 11,
+   "equipo": "CD ESTORIL II \"A\"",
+   "clave": "CD ESTORIL II A"
+  },
+  {
+   "jornada": 12,
+   "equipo": "CD ESTORIL II \"B\"",
+   "clave": "CD ESTORIL II B"
+  },
+  {
+   "jornada": 13,
+   "equipo": "ASD MÓSTOLES CAPITAL",
+   "clave": "ASD MOSTOLES CAPITAL"
+  },
+  {
+   "jornada": 14,
+   "equipo": "CD ESTORIL II \"A\"",
+   "clave": "CD ESTORIL II A"
+  },
+  {
+   "jornada": 15,
+   "equipo": "CD ESTORIL II \"B\"",
+   "clave": "CD ESTORIL II B"
+  },
+  {
+   "jornada": 16,
+   "equipo": "ASD MÓSTOLES CAPITAL",
+   "clave": "ASD MOSTOLES CAPITAL"
+  },
+  {
+   "jornada": 17,
+   "equipo": "CD ESTORIL II \"A\"",
+   "clave": "CD ESTORIL II A"
+  },
+  {
+   "jornada": 18,
+   "equipo": "CD ESTORIL II \"B\"",
+   "clave": "CD ESTORIL II B"
+  }
+ ],
+ "clasificaciones": {},
+ "jornada_clasificacion": null,
+ "documentos": [
+  {
+   "tipo": "CALENDARIO DE ENCUENTROS",
+   "url": "https://www.mostoles.es/MostolesDeporte/es/campeonatos-municipales-deporte-infantil/futbol-7/calendario.ficheros/1499705-CALENDARIO%201%C2%AA%20FASE%20F%C3%9ATBOL%207%20PREBENJAMIN.%2026-27.pdf",
+   "hash": "0e148015758bc87d7e176ceb2b156faa13f0314a8578e91a73c7d03855606889",
+   "fecha_generacion": "2026-11-05T14:46:00",
+   "jornada": null,
+   "procesado": "2026-11-27T18:32:08+00:00"
+  }
+ ]
+}

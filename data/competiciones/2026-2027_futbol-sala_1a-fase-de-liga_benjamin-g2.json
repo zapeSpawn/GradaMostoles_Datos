@@ -1,0 +1,423 @@
+{
+ "version": 1,
+ "id": "2026-2027_futbol-sala_1a-fase-de-liga_benjamin-g2",
+ "deporte": "FÚTBOL SALA",
+ "fase": "1ª FASE DE LIGA",
+ "categoria": "BENJAMÍN",
+ "grupo": "2",
+ "temporada": "2026/2027",
+ "actualizado": "2026-11-27T18:32:08+00:00",
+ "equipos": [
+  {
+   "clave": "CDE ANDRES SEGOVIA A",
+   "nombre": "CDE ANDRÉS SEGOVIA \"A\"",
+   "topic": "eq-4bc67b79d11d4a3025f3"
+  },
+  {
+   "clave": "CDE FORUSIA",
+   "nombre": "CDE FORUSIA",
+   "topic": "eq-69113de033d82ae6df31"
+  },
+  {
+   "clave": "COLEGIO ANDEL C",
+   "nombre": "COLEGIO ANDEL \"C\"",
+   "topic": "eq-595a1a71d6e4c9a1613a"
+  },
+  {
+   "clave": "LA VILLA MOSTOLES A",
+   "nombre": "LA VILLA MÓSTOLES \"A\"",
+   "topic": "eq-64256da2bb7bf2a0db23"
+  },
+  {
+   "clave": "MRB FS MOSTOLES A",
+   "nombre": "MRB FS MÓSTOLES \"A\"",
+   "topic": "eq-7ee44e232e6df955bc7d"
+  }
+ ],
+ "partidos": [
+  {
+   "id": "j01-cde-andres-segovia-a-vs-la-villa-mostoles-a",
+   "jornada": 1,
+   "orden": 1,
+   "local": "CDE ANDRÉS SEGOVIA \"A\"",
+   "visitante": "LA VILLA MÓSTOLES \"A\"",
+   "local_clave": "CDE ANDRES SEGOVIA A",
+   "visitante_clave": "LA VILLA MOSTOLES A",
+   "fecha": "2026-11-07",
+   "hora": "12:00",
+   "instalacion": "ANDRES SEGOVIA",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j01-cde-forusia-vs-mrb-fs-mostoles-a",
+   "jornada": 1,
+   "orden": 2,
+   "local": "CDE FORUSIA",
+   "visitante": "MRB FS MÓSTOLES \"A\"",
+   "local_clave": "CDE FORUSIA",
+   "visitante_clave": "MRB FS MOSTOLES A",
+   "fecha": "2026-11-07",
+   "hora": "14:00",
+   "instalacion": "VILLAFONTANA PISTA 1",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j02-colegio-andel-c-vs-cde-forusia",
+   "jornada": 2,
+   "orden": 1,
+   "local": "COLEGIO ANDEL \"C\"",
+   "visitante": "CDE FORUSIA",
+   "local_clave": "COLEGIO ANDEL C",
+   "visitante_clave": "CDE FORUSIA",
+   "fecha": "2026-11-14",
+   "hora": "12:00",
+   "instalacion": "COLEGIO ANDEL",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j02-mrb-fs-mostoles-a-vs-cde-andres-segovia-a",
+   "jornada": 2,
+   "orden": 2,
+   "local": "MRB FS MÓSTOLES \"A\"",
+   "visitante": "CDE ANDRÉS SEGOVIA \"A\"",
+   "local_clave": "MRB FS MOSTOLES A",
+   "visitante_clave": "CDE ANDRES SEGOVIA A",
+   "fecha": "2026-11-14",
+   "hora": "14:00",
+   "instalacion": "VILLAFONTANA PISTA 1",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j03-la-villa-mostoles-a-vs-mrb-fs-mostoles-a",
+   "jornada": 3,
+   "orden": 1,
+   "local": "LA VILLA MÓSTOLES \"A\"",
+   "visitante": "MRB FS MÓSTOLES \"A\"",
+   "local_clave": "LA VILLA MOSTOLES A",
+   "visitante_clave": "MRB FS MOSTOLES A",
+   "fecha": "2026-11-21",
+   "hora": "12:00",
+   "instalacion": "PISTA VILLAEUROPA",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j03-cde-andres-segovia-a-vs-colegio-andel-c",
+   "jornada": 3,
+   "orden": 2,
+   "local": "CDE ANDRÉS SEGOVIA \"A\"",
+   "visitante": "COLEGIO ANDEL \"C\"",
+   "local_clave": "CDE ANDRES SEGOVIA A",
+   "visitante_clave": "COLEGIO ANDEL C",
+   "fecha": "2026-11-21",
+   "hora": "12:00",
+   "instalacion": "ANDRES SEGOVIA",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j04-cde-forusia-vs-cde-andres-segovia-a",
+   "jornada": 4,
+   "orden": 1,
+   "local": "CDE FORUSIA",
+   "visitante": "CDE ANDRÉS SEGOVIA \"A\"",
+   "local_clave": "CDE FORUSIA",
+   "visitante_clave": "CDE ANDRES SEGOVIA A",
+   "fecha": "2026-12-12",
+   "hora": "14:00",
+   "instalacion": "VILLAFONTANA PISTA 1",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j04-colegio-andel-c-vs-la-villa-mostoles-a",
+   "jornada": 4,
+   "orden": 2,
+   "local": "COLEGIO ANDEL \"C\"",
+   "visitante": "LA VILLA MÓSTOLES \"A\"",
+   "local_clave": "COLEGIO ANDEL C",
+   "visitante_clave": "LA VILLA MOSTOLES A",
+   "fecha": "2026-12-12",
+   "hora": "12:00",
+   "instalacion": "COLEGIO ANDEL",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j05-mrb-fs-mostoles-a-vs-colegio-andel-c",
+   "jornada": 5,
+   "orden": 1,
+   "local": "MRB FS MÓSTOLES \"A\"",
+   "visitante": "COLEGIO ANDEL \"C\"",
+   "local_clave": "MRB FS MOSTOLES A",
+   "visitante_clave": "COLEGIO ANDEL C",
+   "fecha": "2026-12-19",
+   "hora": "10:00",
+   "instalacion": "VILLAFONTANA PISTA 1",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j05-la-villa-mostoles-a-vs-cde-forusia",
+   "jornada": 5,
+   "orden": 2,
+   "local": "LA VILLA MÓSTOLES \"A\"",
+   "visitante": "CDE FORUSIA",
+   "local_clave": "LA VILLA MOSTOLES A",
+   "visitante_clave": "CDE FORUSIA",
+   "fecha": "2026-12-19",
+   "hora": "12:00",
+   "instalacion": "PISTA VILLAEUROPA",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j06-la-villa-mostoles-a-vs-cde-andres-segovia-a",
+   "jornada": 6,
+   "orden": 1,
+   "local": "LA VILLA MÓSTOLES \"A\"",
+   "visitante": "CDE ANDRÉS SEGOVIA \"A\"",
+   "local_clave": "LA VILLA MOSTOLES A",
+   "visitante_clave": "CDE ANDRES SEGOVIA A",
+   "fecha": "2027-01-09",
+   "hora": "12:00",
+   "instalacion": "PISTA VILLAEUROPA",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j06-mrb-fs-mostoles-a-vs-cde-forusia",
+   "jornada": 6,
+   "orden": 2,
+   "local": "MRB FS MÓSTOLES \"A\"",
+   "visitante": "CDE FORUSIA",
+   "local_clave": "MRB FS MOSTOLES A",
+   "visitante_clave": "CDE FORUSIA",
+   "fecha": "2027-01-09",
+   "hora": "10:00",
+   "instalacion": "VILLAFONTANA PISTA 1",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j07-cde-forusia-vs-colegio-andel-c",
+   "jornada": 7,
+   "orden": 1,
+   "local": "CDE FORUSIA",
+   "visitante": "COLEGIO ANDEL \"C\"",
+   "local_clave": "CDE FORUSIA",
+   "visitante_clave": "COLEGIO ANDEL C",
+   "fecha": "2027-01-16",
+   "hora": "14:00",
+   "instalacion": "VILLAFONTANA PISTA 1",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j07-cde-andres-segovia-a-vs-mrb-fs-mostoles-a",
+   "jornada": 7,
+   "orden": 2,
+   "local": "CDE ANDRÉS SEGOVIA \"A\"",
+   "visitante": "MRB FS MÓSTOLES \"A\"",
+   "local_clave": "CDE ANDRES SEGOVIA A",
+   "visitante_clave": "MRB FS MOSTOLES A",
+   "fecha": "2027-01-16",
+   "hora": "12:00",
+   "instalacion": "ANDRES SEGOVIA",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j08-mrb-fs-mostoles-a-vs-la-villa-mostoles-a",
+   "jornada": 8,
+   "orden": 1,
+   "local": "MRB FS MÓSTOLES \"A\"",
+   "visitante": "LA VILLA MÓSTOLES \"A\"",
+   "local_clave": "MRB FS MOSTOLES A",
+   "visitante_clave": "LA VILLA MOSTOLES A",
+   "fecha": "2027-01-23",
+   "hora": "17:00",
+   "instalacion": "VILLAFONTANA PISTA 2",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j08-colegio-andel-c-vs-cde-andres-segovia-a",
+   "jornada": 8,
+   "orden": 2,
+   "local": "COLEGIO ANDEL \"C\"",
+   "visitante": "CDE ANDRÉS SEGOVIA \"A\"",
+   "local_clave": "COLEGIO ANDEL C",
+   "visitante_clave": "CDE ANDRES SEGOVIA A",
+   "fecha": "2027-01-23",
+   "hora": "12:00",
+   "instalacion": "COLEGIO ANDEL",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j09-cde-andres-segovia-a-vs-cde-forusia",
+   "jornada": 9,
+   "orden": 1,
+   "local": "CDE ANDRÉS SEGOVIA \"A\"",
+   "visitante": "CDE FORUSIA",
+   "local_clave": "CDE ANDRES SEGOVIA A",
+   "visitante_clave": "CDE FORUSIA",
+   "fecha": "2027-01-30",
+   "hora": "12:00",
+   "instalacion": "ANDRES SEGOVIA",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j09-la-villa-mostoles-a-vs-colegio-andel-c",
+   "jornada": 9,
+   "orden": 2,
+   "local": "LA VILLA MÓSTOLES \"A\"",
+   "visitante": "COLEGIO ANDEL \"C\"",
+   "local_clave": "LA VILLA MOSTOLES A",
+   "visitante_clave": "COLEGIO ANDEL C",
+   "fecha": "2027-01-30",
+   "hora": "12:00",
+   "instalacion": "PISTA VILLAEUROPA",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j10-colegio-andel-c-vs-mrb-fs-mostoles-a",
+   "jornada": 10,
+   "orden": 1,
+   "local": "COLEGIO ANDEL \"C\"",
+   "visitante": "MRB FS MÓSTOLES \"A\"",
+   "local_clave": "COLEGIO ANDEL C",
+   "visitante_clave": "MRB FS MOSTOLES A",
+   "fecha": "2027-02-06",
+   "hora": "12:00",
+   "instalacion": "COLEGIO ANDEL",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j10-cde-forusia-vs-la-villa-mostoles-a",
+   "jornada": 10,
+   "orden": 2,
+   "local": "CDE FORUSIA",
+   "visitante": "LA VILLA MÓSTOLES \"A\"",
+   "local_clave": "CDE FORUSIA",
+   "visitante_clave": "LA VILLA MOSTOLES A",
+   "fecha": "2027-02-06",
+   "hora": "14:00",
+   "instalacion": "VILLAFONTANA PISTA 1",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  }
+ ],
+ "descansos": [
+  {
+   "jornada": 1,
+   "equipo": "COLEGIO ANDEL \"C\"",
+   "clave": "COLEGIO ANDEL C"
+  },
+  {
+   "jornada": 2,
+   "equipo": "LA VILLA MÓSTOLES \"A\"",
+   "clave": "LA VILLA MOSTOLES A"
+  },
+  {
+   "jornada": 3,
+   "equipo": "CDE FORUSIA",
+   "clave": "CDE FORUSIA"
+  },
+  {
+   "jornada": 4,
+   "equipo": "MRB FS MÓSTOLES \"A\"",
+   "clave": "MRB FS MOSTOLES A"
+  },
+  {
+   "jornada": 5,
+   "equipo": "CDE ANDRÉS SEGOVIA \"A\"",
+   "clave": "CDE ANDRES SEGOVIA A"
+  },
+  {
+   "jornada": 6,
+   "equipo": "COLEGIO ANDEL \"C\"",
+   "clave": "COLEGIO ANDEL C"
+  },
+  {
+   "jornada": 7,
+   "equipo": "LA VILLA MÓSTOLES \"A\"",
+   "clave": "LA VILLA MOSTOLES A"
+  },
+  {
+   "jornada": 8,
+   "equipo": "CDE FORUSIA",
+   "clave": "CDE FORUSIA"
+  },
+  {
+   "jornada": 9,
+   "equipo": "MRB FS MÓSTOLES \"A\"",
+   "clave": "MRB FS MOSTOLES A"
+  },
+  {
+   "jornada": 10,
+   "equipo": "CDE ANDRÉS SEGOVIA \"A\"",
+   "clave": "CDE ANDRES SEGOVIA A"
+  }
+ ],
+ "clasificaciones": {},
+ "jornada_clasificacion": null,
+ "documentos": [
+  {
+   "tipo": "CALENDARIO DE ENCUENTROS",
+   "url": "https://www.mostoles.es/MostolesDeporte/es/campeonatos-municipales-deporte-infantil/futbol-sala/calendario/calendario-serie-basica.ficheros/1499688-F%C3%9ATBOL%20SALA%20CALENDARIO%20DE%20LIGA%20BENJAMIN%201%C2%AA%20FASE%20GRUPO%202.pdf",
+   "hash": "b8f2afd53190786424f3e6dcb0c39c004a7450a65c235ab11eb74e634910588a",
+   "fecha_generacion": "2026-11-04T19:57:00",
+   "jornada": null,
+   "procesado": "2026-11-27T18:32:08+00:00"
+  }
+ ]
+}

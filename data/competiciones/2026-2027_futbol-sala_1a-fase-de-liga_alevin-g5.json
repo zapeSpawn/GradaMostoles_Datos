@@ -1,0 +1,423 @@
+{
+ "version": 1,
+ "id": "2026-2027_futbol-sala_1a-fase-de-liga_alevin-g5",
+ "deporte": "FÚTBOL SALA",
+ "fase": "1ª FASE DE LIGA",
+ "categoria": "ALEVÍN",
+ "grupo": "5",
+ "temporada": "2026/2027",
+ "actualizado": "2026-11-27T18:32:08+00:00",
+ "equipos": [
+  {
+   "clave": "CDE ANDRES SEGOVIA",
+   "nombre": "CDE ANDRÉS SEGOVIA",
+   "topic": "eq-6e1288172de4ddcdea00"
+  },
+  {
+   "clave": "INTER VILLA C",
+   "nombre": "INTER VILLA \"C\"",
+   "topic": "eq-0818657b4b2a2d4a8247"
+  },
+  {
+   "clave": "LA VILLA MOSTOLES E",
+   "nombre": "LA VILLA MÓSTOLES \"E\"",
+   "topic": "eq-438e0e44d9fd0716cf9e"
+  },
+  {
+   "clave": "PABLO SOROZABAL",
+   "nombre": "PABLO SOROZABAL",
+   "topic": "eq-835d7bac921f00962faf"
+  },
+  {
+   "clave": "RAFAEL ALBERTI",
+   "nombre": "RAFAEL ALBERTI",
+   "topic": "eq-59aad3ad79489026e387"
+  }
+ ],
+ "partidos": [
+  {
+   "id": "j01-la-villa-mostoles-e-vs-rafael-alberti",
+   "jornada": 1,
+   "orden": 1,
+   "local": "LA VILLA MÓSTOLES \"E\"",
+   "visitante": "RAFAEL ALBERTI",
+   "local_clave": "LA VILLA MOSTOLES E",
+   "visitante_clave": "RAFAEL ALBERTI",
+   "fecha": "2026-11-07",
+   "hora": "10:00",
+   "instalacion": "PISTA VILLAEUROPA",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j01-inter-villa-c-vs-cde-andres-segovia",
+   "jornada": 1,
+   "orden": 2,
+   "local": "INTER VILLA \"C\"",
+   "visitante": "CDE ANDRÉS SEGOVIA",
+   "local_clave": "INTER VILLA C",
+   "visitante_clave": "CDE ANDRES SEGOVIA",
+   "fecha": "2026-11-07",
+   "hora": "10:00",
+   "instalacion": "COLEGIO VILLA DE MÓSTOLES",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j02-pablo-sorozabal-vs-inter-villa-c",
+   "jornada": 2,
+   "orden": 1,
+   "local": "PABLO SOROZABAL",
+   "visitante": "INTER VILLA \"C\"",
+   "local_clave": "PABLO SOROZABAL",
+   "visitante_clave": "INTER VILLA C",
+   "fecha": "2026-11-14",
+   "hora": "12:00",
+   "instalacion": "PABLO SOROZABAL",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j02-cde-andres-segovia-vs-la-villa-mostoles-e",
+   "jornada": 2,
+   "orden": 2,
+   "local": "CDE ANDRÉS SEGOVIA",
+   "visitante": "LA VILLA MÓSTOLES \"E\"",
+   "local_clave": "CDE ANDRES SEGOVIA",
+   "visitante_clave": "LA VILLA MOSTOLES E",
+   "fecha": "2026-11-14",
+   "hora": "11:00",
+   "instalacion": "ANDRES SEGOVIA",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j03-rafael-alberti-vs-cde-andres-segovia",
+   "jornada": 3,
+   "orden": 1,
+   "local": "RAFAEL ALBERTI",
+   "visitante": "CDE ANDRÉS SEGOVIA",
+   "local_clave": "RAFAEL ALBERTI",
+   "visitante_clave": "CDE ANDRES SEGOVIA",
+   "fecha": "2026-11-21",
+   "hora": "13:00",
+   "instalacion": "RAFAEL ALBERTI",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j03-la-villa-mostoles-e-vs-pablo-sorozabal",
+   "jornada": 3,
+   "orden": 2,
+   "local": "LA VILLA MÓSTOLES \"E\"",
+   "visitante": "PABLO SOROZABAL",
+   "local_clave": "LA VILLA MOSTOLES E",
+   "visitante_clave": "PABLO SOROZABAL",
+   "fecha": "2026-11-21",
+   "hora": "10:00",
+   "instalacion": "PISTA VILLAEUROPA",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j04-inter-villa-c-vs-la-villa-mostoles-e",
+   "jornada": 4,
+   "orden": 1,
+   "local": "INTER VILLA \"C\"",
+   "visitante": "LA VILLA MÓSTOLES \"E\"",
+   "local_clave": "INTER VILLA C",
+   "visitante_clave": "LA VILLA MOSTOLES E",
+   "fecha": "2026-12-12",
+   "hora": "10:00",
+   "instalacion": "COLEGIO VILLA DE MÓSTOLES",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j04-pablo-sorozabal-vs-rafael-alberti",
+   "jornada": 4,
+   "orden": 2,
+   "local": "PABLO SOROZABAL",
+   "visitante": "RAFAEL ALBERTI",
+   "local_clave": "PABLO SOROZABAL",
+   "visitante_clave": "RAFAEL ALBERTI",
+   "fecha": "2026-12-12",
+   "hora": "12:00",
+   "instalacion": "PABLO SOROZABAL",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j05-cde-andres-segovia-vs-pablo-sorozabal",
+   "jornada": 5,
+   "orden": 1,
+   "local": "CDE ANDRÉS SEGOVIA",
+   "visitante": "PABLO SOROZABAL",
+   "local_clave": "CDE ANDRES SEGOVIA",
+   "visitante_clave": "PABLO SOROZABAL",
+   "fecha": "2026-12-19",
+   "hora": "11:00",
+   "instalacion": "ANDRES SEGOVIA",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j05-rafael-alberti-vs-inter-villa-c",
+   "jornada": 5,
+   "orden": 2,
+   "local": "RAFAEL ALBERTI",
+   "visitante": "INTER VILLA \"C\"",
+   "local_clave": "RAFAEL ALBERTI",
+   "visitante_clave": "INTER VILLA C",
+   "fecha": "2026-12-19",
+   "hora": "13:00",
+   "instalacion": "RAFAEL ALBERTI",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j06-rafael-alberti-vs-la-villa-mostoles-e",
+   "jornada": 6,
+   "orden": 1,
+   "local": "RAFAEL ALBERTI",
+   "visitante": "LA VILLA MÓSTOLES \"E\"",
+   "local_clave": "RAFAEL ALBERTI",
+   "visitante_clave": "LA VILLA MOSTOLES E",
+   "fecha": "2027-01-09",
+   "hora": "13:00",
+   "instalacion": "RAFAEL ALBERTI",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j06-cde-andres-segovia-vs-inter-villa-c",
+   "jornada": 6,
+   "orden": 2,
+   "local": "CDE ANDRÉS SEGOVIA",
+   "visitante": "INTER VILLA \"C\"",
+   "local_clave": "CDE ANDRES SEGOVIA",
+   "visitante_clave": "INTER VILLA C",
+   "fecha": "2027-01-09",
+   "hora": "11:00",
+   "instalacion": "ANDRES SEGOVIA",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j07-inter-villa-c-vs-pablo-sorozabal",
+   "jornada": 7,
+   "orden": 1,
+   "local": "INTER VILLA \"C\"",
+   "visitante": "PABLO SOROZABAL",
+   "local_clave": "INTER VILLA C",
+   "visitante_clave": "PABLO SOROZABAL",
+   "fecha": "2027-01-16",
+   "hora": "10:00",
+   "instalacion": "COLEGIO VILLA DE MÓSTOLES",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j07-la-villa-mostoles-e-vs-cde-andres-segovia",
+   "jornada": 7,
+   "orden": 2,
+   "local": "LA VILLA MÓSTOLES \"E\"",
+   "visitante": "CDE ANDRÉS SEGOVIA",
+   "local_clave": "LA VILLA MOSTOLES E",
+   "visitante_clave": "CDE ANDRES SEGOVIA",
+   "fecha": "2027-01-16",
+   "hora": "10:00",
+   "instalacion": "PISTA VILLAEUROPA",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j08-cde-andres-segovia-vs-rafael-alberti",
+   "jornada": 8,
+   "orden": 1,
+   "local": "CDE ANDRÉS SEGOVIA",
+   "visitante": "RAFAEL ALBERTI",
+   "local_clave": "CDE ANDRES SEGOVIA",
+   "visitante_clave": "RAFAEL ALBERTI",
+   "fecha": "2027-01-23",
+   "hora": "11:00",
+   "instalacion": "ANDRES SEGOVIA",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j08-pablo-sorozabal-vs-la-villa-mostoles-e",
+   "jornada": 8,
+   "orden": 2,
+   "local": "PABLO SOROZABAL",
+   "visitante": "LA VILLA MÓSTOLES \"E\"",
+   "local_clave": "PABLO SOROZABAL",
+   "visitante_clave": "LA VILLA MOSTOLES E",
+   "fecha": "2027-01-23",
+   "hora": "12:00",
+   "instalacion": "PABLO SOROZABAL",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j09-la-villa-mostoles-e-vs-inter-villa-c",
+   "jornada": 9,
+   "orden": 1,
+   "local": "LA VILLA MÓSTOLES \"E\"",
+   "visitante": "INTER VILLA \"C\"",
+   "local_clave": "LA VILLA MOSTOLES E",
+   "visitante_clave": "INTER VILLA C",
+   "fecha": "2027-01-30",
+   "hora": "10:00",
+   "instalacion": "PISTA VILLAEUROPA",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j09-rafael-alberti-vs-pablo-sorozabal",
+   "jornada": 9,
+   "orden": 2,
+   "local": "RAFAEL ALBERTI",
+   "visitante": "PABLO SOROZABAL",
+   "local_clave": "RAFAEL ALBERTI",
+   "visitante_clave": "PABLO SOROZABAL",
+   "fecha": "2027-01-30",
+   "hora": "13:00",
+   "instalacion": "RAFAEL ALBERTI",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j10-pablo-sorozabal-vs-cde-andres-segovia",
+   "jornada": 10,
+   "orden": 1,
+   "local": "PABLO SOROZABAL",
+   "visitante": "CDE ANDRÉS SEGOVIA",
+   "local_clave": "PABLO SOROZABAL",
+   "visitante_clave": "CDE ANDRES SEGOVIA",
+   "fecha": "2027-02-06",
+   "hora": "12:00",
+   "instalacion": "PABLO SOROZABAL",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  },
+  {
+   "id": "j10-inter-villa-c-vs-rafael-alberti",
+   "jornada": 10,
+   "orden": 2,
+   "local": "INTER VILLA \"C\"",
+   "visitante": "RAFAEL ALBERTI",
+   "local_clave": "INTER VILLA C",
+   "visitante_clave": "RAFAEL ALBERTI",
+   "fecha": "2027-02-06",
+   "hora": "10:00",
+   "instalacion": "COLEGIO VILLA DE MÓSTOLES",
+   "goles_local": null,
+   "goles_visitante": null,
+   "incomparecencia": null,
+   "estado": "programado"
+  }
+ ],
+ "descansos": [
+  {
+   "jornada": 1,
+   "equipo": "PABLO SOROZABAL",
+   "clave": "PABLO SOROZABAL"
+  },
+  {
+   "jornada": 2,
+   "equipo": "RAFAEL ALBERTI",
+   "clave": "RAFAEL ALBERTI"
+  },
+  {
+   "jornada": 3,
+   "equipo": "INTER VILLA \"C\"",
+   "clave": "INTER VILLA C"
+  },
+  {
+   "jornada": 4,
+   "equipo": "CDE ANDRÉS SEGOVIA",
+   "clave": "CDE ANDRES SEGOVIA"
+  },
+  {
+   "jornada": 5,
+   "equipo": "LA VILLA MÓSTOLES \"E\"",
+   "clave": "LA VILLA MOSTOLES E"
+  },
+  {
+   "jornada": 6,
+   "equipo": "PABLO SOROZABAL",
+   "clave": "PABLO SOROZABAL"
+  },
+  {
+   "jornada": 7,
+   "equipo": "RAFAEL ALBERTI",
+   "clave": "RAFAEL ALBERTI"
+  },
+  {
+   "jornada": 8,
+   "equipo": "INTER VILLA \"C\"",
+   "clave": "INTER VILLA C"
+  },
+  {
+   "jornada": 9,
+   "equipo": "CDE ANDRÉS SEGOVIA",
+   "clave": "CDE ANDRES SEGOVIA"
+  },
+  {
+   "jornada": 10,
+   "equipo": "LA VILLA MÓSTOLES \"E\"",
+   "clave": "LA VILLA MOSTOLES E"
+  }
+ ],
+ "clasificaciones": {},
+ "jornada_clasificacion": null,
+ "documentos": [
+  {
+   "tipo": "CALENDARIO DE ENCUENTROS",
+   "url": "https://www.mostoles.es/MostolesDeporte/es/campeonatos-municipales-deporte-infantil/futbol-sala/calendario/calendario-serie-basica.ficheros/1499699-F%C3%9ATBOL%20SALA%20CALENDARIO%20DE%20LIGA%20ALEV%C3%8DN%201%C2%AA%20FASE%20GRUPO%205.pdf",
+   "hash": "cae141854fc5edaa8b5e315a56c2030f9eb277600ef57b899b51bcf737f3104f",
+   "fecha_generacion": "2026-11-04T20:27:00",
+   "jornada": null,
+   "procesado": "2026-11-27T18:32:08+00:00"
+  }
+ ]
+}
