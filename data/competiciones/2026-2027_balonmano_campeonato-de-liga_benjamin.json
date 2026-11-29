@@ -6,7 +6,7 @@
  "categoria": "BENJAMÍN",
  "grupo": null,
  "temporada": "2026/2027",
- "actualizado": "2026-11-27T18:32:08+00:00",
+ "actualizado": "2026-11-29T15:49:06+00:00",
  "equipos": [
   {
    "clave": "ALFONSO RODRIGUEZ CASTELAO",
@@ -64,6 +64,7 @@
    "goles_local": 16,
    "goles_visitante": 1,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "jugado"
   },
   {
@@ -80,6 +81,7 @@
    "goles_local": 8,
    "goles_visitante": 4,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "jugado"
   },
   {
@@ -96,6 +98,7 @@
    "goles_local": 2,
    "goles_visitante": 12,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "jugado"
   },
   {
@@ -112,6 +115,7 @@
    "goles_local": 19,
    "goles_visitante": 7,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "jugado"
   },
   {
@@ -128,6 +132,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -144,6 +149,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -160,6 +166,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -176,6 +183,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   }
  ],
@@ -199,6 +207,14 @@
      "cociente": 16.0,
      "sancion": 0,
      "progresion": "+7",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
      "clave": "LEON FELIPE"
     },
     {
@@ -216,6 +232,14 @@
      "cociente": 2.71,
      "sancion": 0,
      "progresion": "+6",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
      "clave": "ESCUELA MUNICIPAL PAU 4"
     },
     {
@@ -233,6 +257,14 @@
      "cociente": 6.0,
      "sancion": 0,
      "progresion": "+5",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
      "clave": "RAFAEL ALBERTI A"
     },
     {
@@ -250,6 +282,14 @@
      "cociente": 2.0,
      "sancion": 0,
      "progresion": "+4",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
      "clave": "ALFONSO RODRIGUEZ CASTELAO"
     },
     {
@@ -267,6 +307,14 @@
      "cociente": 0.5,
      "sancion": 0,
      "progresion": "+3",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
      "clave": "CIUDAD DE ROMA GABRIEL CELAYA"
     },
     {
@@ -284,6 +332,14 @@
      "cociente": 0.17,
      "sancion": 0,
      "progresion": "+2",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
      "clave": "RAFAEL ALBERTI B"
     },
     {
@@ -301,6 +357,14 @@
      "cociente": 0.37,
      "sancion": 0,
      "progresion": "+1",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
      "clave": "PRINCIPE DE ASTURIAS"
     },
     {
@@ -318,6 +382,14 @@
      "cociente": 0.06,
      "sancion": 0,
      "progresion": "=",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
      "clave": "ROSALIA DE CASTRO"
     }
    ]
@@ -331,7 +403,7 @@
    "hash": "b1c6f4294cc9db2ea4aabc0f4809b7c7df23ee71c65acc203d8a6562262ece45",
    "fecha_generacion": "2026-11-25T14:07:00",
    "jornada": 1,
-   "procesado": "2026-11-27T18:32:08+00:00"
+   "procesado": "2026-11-29T15:43:07+00:00"
   }
  ]
 }

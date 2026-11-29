@@ -6,7 +6,7 @@
  "categoria": "BENJAMÍN",
  "grupo": "8",
  "temporada": "2026/2027",
- "actualizado": "2026-11-27T18:32:08+00:00",
+ "actualizado": "2026-11-29T15:49:06+00:00",
  "equipos": [
   {
    "clave": "BENITO PEREZ GALDOS",
@@ -51,10 +51,11 @@
    "fecha": "2026-11-07",
    "hora": "11:00",
    "instalacion": "VILLAFONTANA PISTA 2",
-   "goles_local": null,
-   "goles_visitante": null,
+   "goles_local": 3,
+   "goles_visitante": 5,
    "incomparecencia": null,
-   "estado": "programado"
+   "parciales": null,
+   "estado": "jugado"
   },
   {
    "id": "j01-pada-formacion-castelao-vs-pablo-sarasate-intersala",
@@ -67,10 +68,11 @@
    "fecha": "2026-11-07",
    "hora": "10:00",
    "instalacion": "CASTELAO",
-   "goles_local": null,
-   "goles_visitante": null,
+   "goles_local": 0,
+   "goles_visitante": 8,
    "incomparecencia": null,
-   "estado": "programado"
+   "parciales": null,
+   "estado": "jugado"
   },
   {
    "id": "j01-pada-formacion-juan-de-ocana-vs-benito-perez-galdos",
@@ -83,10 +85,11 @@
    "fecha": "2026-11-07",
    "hora": "11:00",
    "instalacion": "JUAN DE OCAÑA",
-   "goles_local": null,
-   "goles_visitante": null,
+   "goles_local": 8,
+   "goles_visitante": 0,
    "incomparecencia": null,
-   "estado": "programado"
+   "parciales": null,
+   "estado": "jugado"
   },
   {
    "id": "j02-pablo-sarasate-intersala-vs-pada-formacion-juan-de-ocana",
@@ -102,6 +105,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -118,6 +122,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -134,6 +139,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -150,6 +156,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -166,6 +173,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -182,6 +190,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -198,6 +207,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -214,6 +224,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -230,6 +241,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -246,6 +258,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -262,6 +275,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -278,6 +292,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -294,6 +309,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -310,6 +326,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -326,6 +343,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -342,6 +360,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -358,6 +377,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -374,6 +394,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -390,6 +411,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -406,6 +428,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -422,6 +445,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -438,6 +462,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -454,6 +479,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -470,6 +496,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -486,6 +513,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -502,6 +530,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -518,12 +547,169 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   }
  ],
  "descansos": [],
- "clasificaciones": {},
- "jornada_clasificacion": null,
+ "clasificaciones": {
+  "1": {
+   "fecha": "2026-11-07",
+   "filas": [
+    {
+     "posicion": 1,
+     "equipo": "PADA FORMACIÓN JUAN DE OCAÑA",
+     "puntos": 3,
+     "jugados": 1,
+     "ganados": 1,
+     "empatados": 0,
+     "perdidos": 0,
+     "incomparecencias": 0,
+     "tantos_favor": 8,
+     "tantos_contra": 0,
+     "diferencia": 8,
+     "cociente": null,
+     "sancion": 0,
+     "progresion": "+5",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "PADA FORMACION JUAN DE OCANA"
+    },
+    {
+     "posicion": 2,
+     "equipo": "PABLO SARASATE-INTERSALA",
+     "puntos": 3,
+     "jugados": 1,
+     "ganados": 1,
+     "empatados": 0,
+     "perdidos": 0,
+     "incomparecencias": 0,
+     "tantos_favor": 8,
+     "tantos_contra": 0,
+     "diferencia": 8,
+     "cociente": null,
+     "sancion": 0,
+     "progresion": "+4",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "PABLO SARASATE INTERSALA"
+    },
+    {
+     "posicion": 3,
+     "equipo": "VICENTE ALEIXANDRE-INTERS. \"B\"",
+     "puntos": 3,
+     "jugados": 1,
+     "ganados": 1,
+     "empatados": 0,
+     "perdidos": 0,
+     "incomparecencias": 0,
+     "tantos_favor": 5,
+     "tantos_contra": 3,
+     "diferencia": 2,
+     "cociente": 1.67,
+     "sancion": 0,
+     "progresion": "+3",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "VICENTE ALEIXANDRE INTERS B"
+    },
+    {
+     "posicion": 4,
+     "equipo": "EDM ARROYOMOLINOS \"B\"",
+     "puntos": 1,
+     "jugados": 1,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 1,
+     "incomparecencias": 0,
+     "tantos_favor": 3,
+     "tantos_contra": 5,
+     "diferencia": -2,
+     "cociente": 0.6,
+     "sancion": 0,
+     "progresion": "+2",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "EDM ARROYOMOLINOS B"
+    },
+    {
+     "posicion": 5,
+     "equipo": "PADA FORMACIÓN-CASTELAO",
+     "puntos": 1,
+     "jugados": 1,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 1,
+     "incomparecencias": 0,
+     "tantos_favor": 0,
+     "tantos_contra": 8,
+     "diferencia": -8,
+     "cociente": 0.0,
+     "sancion": 0,
+     "progresion": "+1",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "PADA FORMACION CASTELAO"
+    },
+    {
+     "posicion": 6,
+     "equipo": "BENITO PÉREZ GALDÓS",
+     "puntos": 1,
+     "jugados": 1,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 1,
+     "incomparecencias": 0,
+     "tantos_favor": 0,
+     "tantos_contra": 8,
+     "diferencia": -8,
+     "cociente": 0.0,
+     "sancion": 0,
+     "progresion": "=",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "BENITO PEREZ GALDOS"
+    }
+   ]
+  }
+ },
+ "jornada_clasificacion": 1,
  "documentos": [
   {
    "tipo": "CALENDARIO DE ENCUENTROS",
@@ -531,7 +717,15 @@
    "hash": "d6f3ce1f8789a5836b7883ea175e817e000890091e4abf491cda0e17714a9922",
    "fecha_generacion": "2026-11-04T20:04:00",
    "jornada": null,
-   "procesado": "2026-11-27T18:32:08+00:00"
+   "procesado": "2026-11-29T15:43:07+00:00"
+  },
+  {
+   "tipo": "CLASIFICACIONES",
+   "url": "https://www.mostoles.es/MostolesDeporte/es/campeonatos-municipales-deporte-infantil/futbol-sala/clasificaciones-resultados/clasificaciones-resultados-serie-basica.ficheros/1504344-CLASIFICACI%C3%93N%201%C2%AA%20FASE%20CAMPEONATO%20DE%20LIGA%20BENJAMIN%20GRUPO%208.%20J.1.pdf",
+   "hash": "8dfd3ac3d31d6590747ebfd14fe2c40e1ca6e52cf3f27f29df61bec73a7a2d40",
+   "fecha_generacion": "2026-11-12T12:35:00",
+   "jornada": 1,
+   "procesado": "2026-11-29T15:49:06+00:00"
   }
  ]
 }

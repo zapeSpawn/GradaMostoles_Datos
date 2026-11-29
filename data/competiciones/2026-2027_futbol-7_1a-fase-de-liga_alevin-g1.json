@@ -6,7 +6,7 @@
  "categoria": "ALEVÍN",
  "grupo": "1",
  "temporada": "2026/2027",
- "actualizado": "2026-11-27T18:32:08+00:00",
+ "actualizado": "2026-11-29T15:49:06+00:00",
  "equipos": [
   {
    "clave": "ASD MOSTOLES MARTIN VECINO",
@@ -94,6 +94,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -110,6 +111,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -126,6 +128,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -142,6 +145,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -158,6 +162,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -174,6 +179,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -190,6 +196,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -206,6 +213,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -222,6 +230,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -238,6 +247,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -254,6 +264,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -270,6 +281,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -286,6 +298,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -302,6 +315,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -315,10 +329,11 @@
    "fecha": "2026-11-20",
    "hora": "19:30",
    "instalacion": "IKER CAMPO 1 ZONA \"A\"",
-   "goles_local": null,
-   "goles_visitante": null,
+   "goles_local": 7,
+   "goles_visitante": 2,
    "incomparecencia": null,
-   "estado": "programado"
+   "parciales": null,
+   "estado": "jugado"
   },
   {
    "id": "j03-cd-mostoles-vs-cde-techniteam-mostoles-b",
@@ -331,10 +346,11 @@
    "fecha": "2026-11-20",
    "hora": "19:30",
    "instalacion": "IKER CAMPO 1 ZONA \"B\"",
-   "goles_local": null,
-   "goles_visitante": null,
+   "goles_local": 5,
+   "goles_visitante": 1,
    "incomparecencia": null,
-   "estado": "programado"
+   "parciales": null,
+   "estado": "jugado"
   },
   {
    "id": "j03-constelaciones-mostoles-vs-asd-mostoles-martin-vecino",
@@ -347,10 +363,11 @@
    "fecha": "2026-11-20",
    "hora": "18:40",
    "instalacion": "IKER CAMPO 1 ZONA \"A\"",
-   "goles_local": null,
-   "goles_visitante": null,
+   "goles_local": 1,
+   "goles_visitante": 2,
    "incomparecencia": null,
-   "estado": "programado"
+   "parciales": null,
+   "estado": "jugado"
   },
   {
    "id": "j03-cd-inter-pumas-vs-cde-techniteam-mostoles-a",
@@ -363,10 +380,11 @@
    "fecha": "2026-11-20",
    "hora": "18:40",
    "instalacion": "IKER CAMPO 1 ZONA \"B\"",
-   "goles_local": null,
-   "goles_visitante": null,
+   "goles_local": 0,
+   "goles_visitante": 5,
    "incomparecencia": null,
-   "estado": "programado"
+   "parciales": null,
+   "estado": "jugado"
   },
   {
    "id": "j03-ud-mostoles-balompie-vs-cd-estoril-ii-c",
@@ -379,10 +397,11 @@
    "fecha": "2026-11-20",
    "hora": "18:40",
    "instalacion": "IKER CAMPO 2 ZONA \"A\"",
-   "goles_local": null,
-   "goles_visitante": null,
+   "goles_local": 3,
+   "goles_visitante": 4,
    "incomparecencia": null,
-   "estado": "programado"
+   "parciales": null,
+   "estado": "jugado"
   },
   {
    "id": "j03-asd-mostoles-vaes-vs-cd-mostoles-urjc",
@@ -395,10 +414,11 @@
    "fecha": "2026-11-20",
    "hora": "18:40",
    "instalacion": "IKER CAMPO 2 ZONA \"B\"",
-   "goles_local": null,
-   "goles_visitante": null,
+   "goles_local": 3,
+   "goles_visitante": 3,
    "incomparecencia": null,
-   "estado": "programado"
+   "parciales": null,
+   "estado": "jugado"
   },
   {
    "id": "j03-cde-techniteam-mostoles-c-vs-cd-estoril-ii-b",
@@ -411,10 +431,11 @@
    "fecha": "2026-11-20",
    "hora": "17:00",
    "instalacion": "IKER CAMPO 2 ZONA \"B\"",
-   "goles_local": null,
-   "goles_visitante": null,
+   "goles_local": 1,
+   "goles_visitante": 11,
    "incomparecencia": null,
-   "estado": "programado"
+   "parciales": null,
+   "estado": "jugado"
   },
   {
    "id": "j04-cde-techniteam-mostoles-a-vs-ud-mostoles-balompie",
@@ -430,6 +451,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -446,6 +468,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -462,6 +485,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -478,6 +502,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -494,6 +519,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -510,6 +536,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -526,6 +553,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -542,6 +570,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -558,6 +587,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -574,6 +604,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -590,6 +621,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -606,6 +638,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -622,6 +655,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -638,6 +672,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -654,6 +689,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -670,6 +706,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -686,6 +723,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -702,6 +740,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -718,6 +757,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -734,6 +774,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -750,6 +791,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -766,6 +808,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -782,6 +825,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -798,6 +842,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -814,6 +859,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -830,6 +876,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -846,6 +893,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -862,6 +910,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -878,6 +927,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -894,6 +944,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -910,6 +961,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -926,6 +978,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -942,6 +995,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -958,6 +1012,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -974,6 +1029,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -990,6 +1046,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -1006,6 +1063,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -1022,6 +1080,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -1038,6 +1097,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -1054,6 +1114,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -1070,6 +1131,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -1086,6 +1148,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -1102,6 +1165,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -1118,6 +1182,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -1134,6 +1199,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -1150,6 +1216,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -1166,6 +1233,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -1182,6 +1250,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -1198,6 +1267,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -1214,6 +1284,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -1230,6 +1301,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -1246,6 +1318,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -1262,6 +1335,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -1278,6 +1352,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -1294,6 +1369,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -1310,6 +1386,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -1326,6 +1403,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -1342,6 +1420,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -1358,6 +1437,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -1374,6 +1454,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -1390,6 +1471,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -1406,6 +1488,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -1422,6 +1505,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -1438,6 +1522,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -1454,6 +1539,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -1470,6 +1556,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -1486,6 +1573,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -1502,6 +1590,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -1518,6 +1607,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -1534,12 +1624,369 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   }
  ],
  "descansos": [],
- "clasificaciones": {},
- "jornada_clasificacion": null,
+ "clasificaciones": {
+  "3": {
+   "fecha": "2026-11-20",
+   "filas": [
+    {
+     "posicion": 1,
+     "equipo": "CD ESTORIL II \"B\"",
+     "puntos": 9,
+     "jugados": 3,
+     "ganados": 3,
+     "empatados": 0,
+     "perdidos": 0,
+     "incomparecencias": 0,
+     "tantos_favor": 28,
+     "tantos_contra": 3,
+     "diferencia": 25,
+     "cociente": 9.33,
+     "sancion": 0,
+     "progresion": "+1",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "CD ESTORIL II B"
+    },
+    {
+     "posicion": 2,
+     "equipo": "ASD MÓSTOLES MARTÍN VECINO",
+     "puntos": 9,
+     "jugados": 3,
+     "ganados": 3,
+     "empatados": 0,
+     "perdidos": 0,
+     "incomparecencias": 0,
+     "tantos_favor": 21,
+     "tantos_contra": 4,
+     "diferencia": 17,
+     "cociente": 5.25,
+     "sancion": 0,
+     "progresion": "-1",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "ASD MOSTOLES MARTIN VECINO"
+    },
+    {
+     "posicion": 3,
+     "equipo": "CDE TECHNITEAM MÓSTOLES \"A\"",
+     "puntos": 9,
+     "jugados": 3,
+     "ganados": 3,
+     "empatados": 0,
+     "perdidos": 0,
+     "incomparecencias": 0,
+     "tantos_favor": 19,
+     "tantos_contra": 3,
+     "diferencia": 16,
+     "cociente": 6.33,
+     "sancion": 0,
+     "progresion": "=",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "CDE TECHNITEAM MOSTOLES A"
+    },
+    {
+     "posicion": 4,
+     "equipo": "CD ESTORIL II \"A\"",
+     "puntos": 7,
+     "jugados": 3,
+     "ganados": 2,
+     "empatados": 0,
+     "perdidos": 1,
+     "incomparecencias": 0,
+     "tantos_favor": 12,
+     "tantos_contra": 8,
+     "diferencia": 4,
+     "cociente": 1.5,
+     "sancion": 0,
+     "progresion": "+1",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "CD ESTORIL II A"
+    },
+    {
+     "posicion": 5,
+     "equipo": "CD ESTORIL II \"C\"",
+     "puntos": 7,
+     "jugados": 3,
+     "ganados": 2,
+     "empatados": 0,
+     "perdidos": 1,
+     "incomparecencias": 0,
+     "tantos_favor": 9,
+     "tantos_contra": 7,
+     "diferencia": 2,
+     "cociente": 1.29,
+     "sancion": 0,
+     "progresion": "+1",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "CD ESTORIL II C"
+    },
+    {
+     "posicion": 6,
+     "equipo": "CONSTELACIONES MÓSTOLES",
+     "puntos": 7,
+     "jugados": 3,
+     "ganados": 2,
+     "empatados": 0,
+     "perdidos": 1,
+     "incomparecencias": 0,
+     "tantos_favor": 11,
+     "tantos_contra": 6,
+     "diferencia": 5,
+     "cociente": 1.83,
+     "sancion": 0,
+     "progresion": "-2",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "CONSTELACIONES MOSTOLES"
+    },
+    {
+     "posicion": 7,
+     "equipo": "CD MÓSTOLES",
+     "puntos": 7,
+     "jugados": 3,
+     "ganados": 2,
+     "empatados": 0,
+     "perdidos": 1,
+     "incomparecencias": 0,
+     "tantos_favor": 11,
+     "tantos_contra": 15,
+     "diferencia": -4,
+     "cociente": 0.73,
+     "sancion": 0,
+     "progresion": "+2",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "CD MOSTOLES"
+    },
+    {
+     "posicion": 8,
+     "equipo": "ASD MÓSTOLES VAES",
+     "puntos": 6,
+     "jugados": 3,
+     "ganados": 1,
+     "empatados": 1,
+     "perdidos": 1,
+     "incomparecencias": 0,
+     "tantos_favor": 11,
+     "tantos_contra": 11,
+     "diferencia": 0,
+     "cociente": 1.0,
+     "sancion": 0,
+     "progresion": "-1",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "ASD MOSTOLES VAES"
+    },
+    {
+     "posicion": 9,
+     "equipo": "UD MÓSTOLES BALOMPIE",
+     "puntos": 5,
+     "jugados": 3,
+     "ganados": 1,
+     "empatados": 0,
+     "perdidos": 2,
+     "incomparecencias": 0,
+     "tantos_favor": 9,
+     "tantos_contra": 15,
+     "diferencia": -6,
+     "cociente": 0.6,
+     "sancion": 0,
+     "progresion": "-1",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "UD MOSTOLES BALOMPIE"
+    },
+    {
+     "posicion": 10,
+     "equipo": "CD MÓSTOLES URJC",
+     "puntos": 3,
+     "jugados": 2,
+     "ganados": 0,
+     "empatados": 1,
+     "perdidos": 1,
+     "incomparecencias": 0,
+     "tantos_favor": 3,
+     "tantos_contra": 8,
+     "diferencia": -5,
+     "cociente": 0.38,
+     "sancion": 0,
+     "progresion": "+4",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "CD MOSTOLES URJC"
+    },
+    {
+     "posicion": 11,
+     "equipo": "CD ESTORIL II \"D\"",
+     "puntos": 3,
+     "jugados": 3,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 3,
+     "incomparecencias": 0,
+     "tantos_favor": 9,
+     "tantos_contra": 18,
+     "diferencia": -9,
+     "cociente": 0.5,
+     "sancion": 0,
+     "progresion": "-1",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "CD ESTORIL II D"
+    },
+    {
+     "posicion": 12,
+     "equipo": "CDE TECHNITEAM MÓSTOLES \"B\"",
+     "puntos": 3,
+     "jugados": 3,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 3,
+     "incomparecencias": 0,
+     "tantos_favor": 3,
+     "tantos_contra": 19,
+     "diferencia": -16,
+     "cociente": 0.16,
+     "sancion": 0,
+     "progresion": "=",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "CDE TECHNITEAM MOSTOLES B"
+    },
+    {
+     "posicion": 13,
+     "equipo": "CDE TECHNITEAM MÓSTOLES \"C\"",
+     "puntos": 3,
+     "jugados": 3,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 3,
+     "incomparecencias": 0,
+     "tantos_favor": 5,
+     "tantos_contra": 27,
+     "diferencia": -22,
+     "cociente": 0.19,
+     "sancion": 0,
+     "progresion": "-2",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "CDE TECHNITEAM MOSTOLES C"
+    },
+    {
+     "posicion": 14,
+     "equipo": "CD INTER PUMAS",
+     "puntos": 2,
+     "jugados": 2,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 2,
+     "incomparecencias": 0,
+     "tantos_favor": 1,
+     "tantos_contra": 8,
+     "diferencia": -7,
+     "cociente": 0.13,
+     "sancion": 0,
+     "progresion": "-1",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "CD INTER PUMAS"
+    }
+   ]
+  }
+ },
+ "jornada_clasificacion": 3,
  "documentos": [
   {
    "tipo": "CALENDARIO DE ENCUENTROS",
@@ -1547,7 +1994,15 @@
    "hash": "1667249307009b015f8560fac18ccdfdee71d596a19dcf16d483ba12f2ff94d2",
    "fecha_generacion": "2026-11-05T14:49:00",
    "jornada": null,
-   "procesado": "2026-11-27T18:32:08+00:00"
+   "procesado": "2026-11-29T15:43:07+00:00"
+  },
+  {
+   "tipo": "CLASIFICACIONES",
+   "url": "https://www.mostoles.es/MostolesDeporte/es/campeonatos-municipales-deporte-infantil/futbol-7/clasificaciones-resultados/clasificaciones-resultados-serie-basica.ficheros/1504326-CLASIFICACI%C3%93N%20ALEVIN%20F-7%20%20J.3.%20TEMP.%2026-27.pdf",
+   "hash": "05a40c3f4ddad15c3d4508e4f8a7b0e0094f1f192eaa795ce1263a522c459082",
+   "fecha_generacion": "2026-11-25T13:52:00",
+   "jornada": 3,
+   "procesado": "2026-11-29T15:43:07+00:00"
   }
  ]
 }

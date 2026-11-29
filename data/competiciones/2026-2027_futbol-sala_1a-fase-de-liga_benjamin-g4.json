@@ -6,7 +6,7 @@
  "categoria": "BENJAMÍN",
  "grupo": "4",
  "temporada": "2026/2027",
- "actualizado": "2026-11-27T18:32:08+00:00",
+ "actualizado": "2026-11-29T15:49:06+00:00",
  "equipos": [
   {
    "clave": "GABRIEL CELAYA",
@@ -49,6 +49,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -65,6 +66,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -81,6 +83,7 @@
    "goles_local": 6,
    "goles_visitante": 2,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "jugado"
   },
   {
@@ -97,6 +100,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -113,6 +117,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -129,6 +134,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -145,6 +151,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -161,6 +168,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -177,6 +185,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -193,6 +202,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -209,6 +219,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -225,6 +236,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -241,6 +253,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -257,6 +270,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -273,6 +287,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -289,6 +304,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -305,6 +321,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -321,6 +338,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -337,6 +355,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -353,6 +372,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   }
  ],
@@ -427,6 +447,14 @@
      "cociente": 1.67,
      "sancion": 0,
      "progresion": "=",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
      "clave": "LICEO VILLAFONTANA"
     },
     {
@@ -444,6 +472,14 @@
      "cociente": 3.0,
      "sancion": 0,
      "progresion": "+3",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
      "clave": "J BESTEIRO INTERSALA A"
     },
     {
@@ -461,6 +497,14 @@
      "cociente": 1.67,
      "sancion": 0,
      "progresion": "-1",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
      "clave": "MRB FS MOSTOLES B"
     },
     {
@@ -478,6 +522,14 @@
      "cociente": 0.6,
      "sancion": 0,
      "progresion": "-1",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
      "clave": "PADA FORMACION JOAN MIRO"
     },
     {
@@ -495,6 +547,14 @@
      "cociente": 0.0,
      "sancion": 0,
      "progresion": "-1",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
      "clave": "GABRIEL CELAYA"
     }
    ]
@@ -508,7 +568,7 @@
    "hash": "12520a613f48176f607d6d88cc7b37e1706436af1cabeb6b8b05e2c3f6ae6637",
    "fecha_generacion": "2026-11-04T19:59:00",
    "jornada": null,
-   "procesado": "2026-11-27T18:32:08+00:00"
+   "procesado": "2026-11-29T15:43:07+00:00"
   },
   {
    "tipo": "CLASIFICACIONES",
@@ -516,7 +576,7 @@
    "hash": "725834df44cc925fd3507a26a9a67e6278699e7604e5b25090a4e0ee39e3295f",
    "fecha_generacion": "2026-11-25T14:33:00",
    "jornada": 2,
-   "procesado": "2026-11-27T18:32:08+00:00"
+   "procesado": "2026-11-29T15:43:07+00:00"
   }
  ]
 }

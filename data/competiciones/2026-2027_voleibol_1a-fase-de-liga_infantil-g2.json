@@ -6,7 +6,7 @@
  "categoria": "INFANTIL",
  "grupo": "2",
  "temporada": "2026/2027",
- "actualizado": "2026-11-27T18:32:08+00:00",
+ "actualizado": "2026-11-29T15:49:06+00:00",
  "equipos": [
   {
    "clave": "ABV BOADILLA VOLEIBOL NARANJA",
@@ -59,6 +59,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -75,6 +76,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -91,6 +93,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -107,6 +110,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -123,6 +127,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -139,6 +144,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -152,10 +158,11 @@
    "fecha": "2026-11-21",
    "hora": "09:00",
    "instalacion": "VILLA DE MÓSTOLES PISTA 2",
-   "goles_local": null,
-   "goles_visitante": null,
+   "goles_local": 0,
+   "goles_visitante": 2,
    "incomparecencia": null,
-   "estado": "programado"
+   "parciales": "16-25 24-26",
+   "estado": "jugado"
   },
   {
    "id": "j03-cde-union-voleibol-el-alamo-vs-cv-mostoles-amarillo",
@@ -168,10 +175,11 @@
    "fecha": "2026-11-21",
    "hora": "10:10",
    "instalacion": "PAU 4 ZONA B",
-   "goles_local": null,
-   "goles_visitante": null,
+   "goles_local": 2,
+   "goles_visitante": 0,
    "incomparecencia": null,
-   "estado": "programado"
+   "parciales": "25-11 25-12",
+   "estado": "jugado"
   },
   {
    "id": "j03-ies-clara-campoamor-vs-abv-boadilla-voleibol-naranja",
@@ -184,10 +192,11 @@
    "fecha": "2026-11-21",
    "hora": "11:20",
    "instalacion": "PAU 4 ZONA B",
-   "goles_local": null,
-   "goles_visitante": null,
+   "goles_local": 0,
+   "goles_visitante": 2,
    "incomparecencia": null,
-   "estado": "programado"
+   "parciales": "19-25 22-25",
+   "estado": "jugado"
   },
   {
    "id": "j04-ies-rayuela-vs-cde-union-voleibol-el-alamo",
@@ -203,6 +212,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -219,6 +229,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -235,6 +246,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -251,6 +263,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -267,6 +280,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -283,6 +297,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -299,6 +314,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -315,6 +331,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -331,6 +348,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -347,6 +365,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -363,6 +382,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -379,6 +399,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   }
  ],
@@ -419,8 +440,189 @@
    "clave": "IES CLARA CAMPOAMOR"
   }
  ],
- "clasificaciones": {},
- "jornada_clasificacion": null,
+ "clasificaciones": {
+  "3": {
+   "fecha": "2026-11-21",
+   "filas": [
+    {
+     "posicion": 1,
+     "equipo": "CV ESTHER GONZALEZ SLN",
+     "puntos": 8,
+     "jugados": 3,
+     "ganados": 3,
+     "empatados": 0,
+     "perdidos": 0,
+     "incomparecencias": 0,
+     "tantos_favor": 163,
+     "tantos_contra": 118,
+     "diferencia": 45,
+     "cociente": 1.38,
+     "sancion": 0,
+     "progresion": "=",
+     "ganados_3": 2,
+     "ganados_2": 1,
+     "perdidos_1": 0,
+     "perdidos_0": 0,
+     "sets_favor": 6,
+     "sets_contra": 1,
+     "sets_diferencia": 5,
+     "sets_cociente": 6.0,
+     "clave": "CV ESTHER GONZALEZ SLN"
+    },
+    {
+     "posicion": 2,
+     "equipo": "ABV BOADILLA VOLEIBOL NARANJA",
+     "puntos": 8,
+     "jugados": 3,
+     "ganados": 3,
+     "empatados": 0,
+     "perdidos": 0,
+     "incomparecencias": 0,
+     "tantos_favor": 159,
+     "tantos_contra": 117,
+     "diferencia": 42,
+     "cociente": 1.36,
+     "sancion": 0,
+     "progresion": "=",
+     "ganados_3": 2,
+     "ganados_2": 1,
+     "perdidos_1": 0,
+     "perdidos_0": 0,
+     "sets_favor": 6,
+     "sets_contra": 1,
+     "sets_diferencia": 5,
+     "sets_cociente": 6.0,
+     "clave": "ABV BOADILLA VOLEIBOL NARANJA"
+    },
+    {
+     "posicion": 3,
+     "equipo": "CDE UNIÓN VOLEIBOL EL ÁLAMO",
+     "puntos": 5,
+     "jugados": 3,
+     "ganados": 1,
+     "empatados": 0,
+     "perdidos": 2,
+     "incomparecencias": 0,
+     "tantos_favor": 147,
+     "tantos_contra": 144,
+     "diferencia": 3,
+     "cociente": 1.02,
+     "sancion": 0,
+     "progresion": "+2",
+     "ganados_3": 1,
+     "ganados_2": 0,
+     "perdidos_1": 2,
+     "perdidos_0": 0,
+     "sets_favor": 4,
+     "sets_contra": 4,
+     "sets_diferencia": 0,
+     "sets_cociente": 1.0,
+     "clave": "CDE UNION VOLEIBOL EL ALAMO"
+    },
+    {
+     "posicion": 4,
+     "equipo": "CLUB INTER VILLA",
+     "puntos": 2,
+     "jugados": 2,
+     "ganados": 1,
+     "empatados": 0,
+     "perdidos": 1,
+     "incomparecencias": 0,
+     "tantos_favor": 104,
+     "tantos_contra": 94,
+     "diferencia": 10,
+     "cociente": 1.11,
+     "sancion": 0,
+     "progresion": "-1",
+     "ganados_3": 0,
+     "ganados_2": 1,
+     "perdidos_1": 0,
+     "perdidos_0": 1,
+     "sets_favor": 2,
+     "sets_contra": 3,
+     "sets_diferencia": -1,
+     "sets_cociente": 0.67,
+     "clave": "CLUB INTER VILLA"
+    },
+    {
+     "posicion": 5,
+     "equipo": "CV MÓSTOLES AMARILLO",
+     "puntos": 2,
+     "jugados": 2,
+     "ganados": 1,
+     "empatados": 0,
+     "perdidos": 1,
+     "incomparecencias": 0,
+     "tantos_favor": 78,
+     "tantos_contra": 102,
+     "diferencia": -24,
+     "cociente": 0.76,
+     "sancion": 0,
+     "progresion": "-1",
+     "ganados_3": 0,
+     "ganados_2": 1,
+     "perdidos_1": 0,
+     "perdidos_0": 1,
+     "sets_favor": 2,
+     "sets_contra": 3,
+     "sets_diferencia": -1,
+     "sets_cociente": 0.67,
+     "clave": "CV MOSTOLES AMARILLO"
+    },
+    {
+     "posicion": 6,
+     "equipo": "IES RAYUELA",
+     "puntos": 1,
+     "jugados": 2,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 2,
+     "incomparecencias": 0,
+     "tantos_favor": 75,
+     "tantos_contra": 105,
+     "diferencia": -30,
+     "cociente": 0.71,
+     "sancion": 0,
+     "progresion": "=",
+     "ganados_3": 0,
+     "ganados_2": 0,
+     "perdidos_1": 1,
+     "perdidos_0": 1,
+     "sets_favor": 1,
+     "sets_contra": 4,
+     "sets_diferencia": -3,
+     "sets_cociente": 0.25,
+     "clave": "IES RAYUELA"
+    },
+    {
+     "posicion": 7,
+     "equipo": "IES CLARA CAMPOAMOR",
+     "puntos": 1,
+     "jugados": 3,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 3,
+     "incomparecencias": 0,
+     "tantos_favor": 118,
+     "tantos_contra": 164,
+     "diferencia": -46,
+     "cociente": 0.72,
+     "sancion": 0,
+     "progresion": "=",
+     "ganados_3": 0,
+     "ganados_2": 0,
+     "perdidos_1": 1,
+     "perdidos_0": 2,
+     "sets_favor": 1,
+     "sets_contra": 6,
+     "sets_diferencia": -5,
+     "sets_cociente": 0.17,
+     "clave": "IES CLARA CAMPOAMOR"
+    }
+   ]
+  }
+ },
+ "jornada_clasificacion": 3,
  "documentos": [
   {
    "tipo": "CALENDARIO DE ENCUENTROS",
@@ -428,7 +630,15 @@
    "hash": "074eb125e3bacfeeb58a42ce2365870108031392c67461219bce4b0148e53c36",
    "fecha_generacion": "2026-11-05T14:57:00",
    "jornada": null,
-   "procesado": "2026-11-27T18:32:08+00:00"
+   "procesado": "2026-11-29T15:43:07+00:00"
+  },
+  {
+   "tipo": "CLASIFICACIONES",
+   "url": "https://www.mostoles.es/MostolesDeporte/es/campeonatos-municipales-deporte-infantil/voleibol/clasificaciones-resultados/clasificaciones-resultados-serie-basica.ficheros/1504318-CLASIFICACI%C3%93N%20INFANTIL%20FEMENINO%20%20J.3%20TEMP.%2026-27.pdf",
+   "hash": "22917588e895e8c326e30c2e257f85b56c2dafb5415244ec01523a43b2ec0a1e",
+   "fecha_generacion": "2026-11-25T13:42:00",
+   "jornada": 3,
+   "procesado": "2026-11-29T15:49:06+00:00"
   }
  ]
 }

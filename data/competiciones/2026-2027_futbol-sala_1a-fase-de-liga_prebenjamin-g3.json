@@ -6,7 +6,7 @@
  "categoria": "PREBENJAMIN",
  "grupo": "3",
  "temporada": "2026/2027",
- "actualizado": "2026-11-27T18:32:08+00:00",
+ "actualizado": "2026-11-29T15:49:06+00:00",
  "equipos": [
   {
    "clave": "DESCANSA",
@@ -54,6 +54,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -70,6 +71,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -86,6 +88,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -102,6 +105,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -118,6 +122,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -131,10 +136,11 @@
    "fecha": "2026-11-14",
    "hora": "13:00",
    "instalacion": "COLEGIO VILLA DE MÓSTOLES",
-   "goles_local": null,
-   "goles_visitante": null,
+   "goles_local": 0,
+   "goles_visitante": 8,
    "incomparecencia": null,
-   "estado": "programado"
+   "parciales": null,
+   "estado": "jugado"
   },
   {
    "id": "j03-most-sur-m-delibes-vs-descansa",
@@ -150,6 +156,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -166,6 +173,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -182,6 +190,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -198,6 +207,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -214,6 +224,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -230,6 +241,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -246,6 +258,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -262,6 +275,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -278,6 +292,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -294,6 +309,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -310,6 +326,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -326,6 +343,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -342,6 +360,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -358,6 +377,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -374,6 +394,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -390,6 +411,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -406,6 +428,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -422,6 +445,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -438,6 +462,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -454,6 +479,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -470,6 +496,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -486,6 +513,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -502,6 +530,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -518,12 +547,169 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   }
  ],
  "descansos": [],
- "clasificaciones": {},
- "jornada_clasificacion": null,
+ "clasificaciones": {
+  "2": {
+   "fecha": "2026-11-14",
+   "filas": [
+    {
+     "posicion": 1,
+     "equipo": "EDM ARROYOMOLINOS",
+     "puntos": 3,
+     "jugados": 1,
+     "ganados": 1,
+     "empatados": 0,
+     "perdidos": 0,
+     "incomparecencias": 0,
+     "tantos_favor": 8,
+     "tantos_contra": 0,
+     "diferencia": 8,
+     "cociente": null,
+     "sancion": 0,
+     "progresion": "=",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "EDM ARROYOMOLINOS"
+    },
+    {
+     "posicion": 2,
+     "equipo": "LA VILLA MÓSTOLES \"A\"",
+     "puntos": 3,
+     "jugados": 1,
+     "ganados": 1,
+     "empatados": 0,
+     "perdidos": 0,
+     "incomparecencias": 0,
+     "tantos_favor": 8,
+     "tantos_contra": 0,
+     "diferencia": 8,
+     "cociente": null,
+     "sancion": 0,
+     "progresion": "+4",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "LA VILLA MOSTOLES A"
+    },
+    {
+     "posicion": 3,
+     "equipo": "MÓST. SUR-M. DELIBES",
+     "puntos": 2,
+     "jugados": 1,
+     "ganados": 0,
+     "empatados": 1,
+     "perdidos": 0,
+     "incomparecencias": 0,
+     "tantos_favor": 4,
+     "tantos_contra": 4,
+     "diferencia": 0,
+     "cociente": 1.0,
+     "sancion": 0,
+     "progresion": "-1",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "MOST SUR M DELIBES"
+    },
+    {
+     "posicion": 4,
+     "equipo": "ROSALÍA DE CASTRO",
+     "puntos": 2,
+     "jugados": 1,
+     "ganados": 0,
+     "empatados": 1,
+     "perdidos": 0,
+     "incomparecencias": 0,
+     "tantos_favor": 4,
+     "tantos_contra": 4,
+     "diferencia": 0,
+     "cociente": 1.0,
+     "sancion": 0,
+     "progresion": "-1",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "ROSALIA DE CASTRO"
+    },
+    {
+     "posicion": 5,
+     "equipo": "INTER VILLA \"C\"",
+     "puntos": 2,
+     "jugados": 2,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 2,
+     "incomparecencias": 0,
+     "tantos_favor": 0,
+     "tantos_contra": 16,
+     "diferencia": -16,
+     "cociente": 0.0,
+     "sancion": 0,
+     "progresion": "-1",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "INTER VILLA C"
+    },
+    {
+     "posicion": 6,
+     "equipo": "DESCANSA",
+     "puntos": 0,
+     "jugados": 0,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 0,
+     "incomparecencias": 0,
+     "tantos_favor": 0,
+     "tantos_contra": 0,
+     "diferencia": 0,
+     "cociente": null,
+     "sancion": 0,
+     "progresion": "-1",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "DESCANSA"
+    }
+   ]
+  }
+ },
+ "jornada_clasificacion": 2,
  "documentos": [
   {
    "tipo": "CALENDARIO DE ENCUENTROS",
@@ -531,7 +717,15 @@
    "hash": "8c4bc43db7c768c26186c2581182798013cb9a1951123a4cf4225979b95c5395",
    "fecha_generacion": "2026-11-04T19:52:00",
    "jornada": null,
-   "procesado": "2026-11-27T18:32:08+00:00"
+   "procesado": "2026-11-29T15:43:07+00:00"
+  },
+  {
+   "tipo": "CLASIFICACIONES",
+   "url": "https://www.mostoles.es/MostolesDeporte/es/campeonatos-municipales-deporte-infantil/futbol-sala/clasificaciones-resultados/clasificaciones-resultados-serie-basica.ficheros/1504333-CLASIFICACI%C3%93N%201%C2%AA%20FASE%20CAMPEONATO%20DE%20LIGA%20PREBENJAMIN%20GRUPO%203.%20J.2.pdf",
+   "hash": "4a0e5e2e29cb9c9e1a61e6ee8912db42fb4f86af2b59e7b8144362d0b9db50a4",
+   "fecha_generacion": "2026-11-25T14:47:00",
+   "jornada": 2,
+   "procesado": "2026-11-29T15:49:06+00:00"
   }
  ]
 }

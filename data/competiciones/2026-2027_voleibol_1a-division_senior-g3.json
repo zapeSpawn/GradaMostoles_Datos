@@ -6,7 +6,7 @@
  "categoria": "SENIOR",
  "grupo": "3",
  "temporada": "2026/2027",
- "actualizado": "2026-11-27T18:32:08+00:00",
+ "actualizado": "2026-11-29T15:49:06+00:00",
  "equipos": [
   {
    "clave": "AGUILA COJA",
@@ -69,6 +69,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -85,6 +86,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -101,6 +103,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -117,6 +120,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -133,6 +137,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -149,6 +154,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -165,6 +171,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -181,6 +188,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -197,6 +205,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -213,6 +222,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -229,6 +239,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -245,6 +256,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -261,6 +273,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -277,6 +290,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -293,6 +307,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -309,6 +324,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -325,6 +341,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -341,6 +358,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -357,6 +375,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -373,6 +392,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -389,6 +409,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -405,6 +426,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -421,6 +443,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -437,6 +460,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -450,10 +474,11 @@
    "fecha": "2026-11-21",
    "hora": "15:00",
    "instalacion": "PAU 4 ZONA B",
-   "goles_local": null,
-   "goles_visitante": null,
+   "goles_local": 3,
+   "goles_visitante": 0,
    "incomparecencia": null,
-   "estado": "programado"
+   "parciales": "25-16 25-20 15-8",
+   "estado": "jugado"
   },
   {
    "id": "j07-vieirinhos-unicorns-vs-aguila-coja",
@@ -466,10 +491,11 @@
    "fecha": "2026-11-21",
    "hora": "16:15",
    "instalacion": "PAU 4 ZONA B",
-   "goles_local": null,
-   "goles_visitante": null,
+   "goles_local": 1,
+   "goles_visitante": 2,
    "incomparecencia": null,
-   "estado": "programado"
+   "parciales": "13-25 25-21 9-15",
+   "estado": "jugado"
   },
   {
    "id": "j07-cubas-oro-vs-jya-fotovoltaica-vb-navalcarne",
@@ -482,10 +508,11 @@
    "fecha": "2026-11-21",
    "hora": "17:30",
    "instalacion": "PAU 4 ZONA B",
-   "goles_local": null,
-   "goles_visitante": null,
+   "goles_local": 0,
+   "goles_visitante": 3,
    "incomparecencia": null,
-   "estado": "programado"
+   "parciales": "18-25 18-25 6-15",
+   "estado": "jugado"
   },
   {
    "id": "j07-anover-de-tajo-vs-buen-rollito",
@@ -498,10 +525,11 @@
    "fecha": "2026-11-21",
    "hora": "18:45",
    "instalacion": "PAU 4 ZONA B",
-   "goles_local": null,
-   "goles_visitante": null,
+   "goles_local": 3,
+   "goles_visitante": 0,
    "incomparecencia": null,
-   "estado": "programado"
+   "parciales": "25-14 25-18 15-7",
+   "estado": "jugado"
   },
   {
    "id": "j08-huevos-masacradores-vs-vieirinhos-unicorns",
@@ -511,12 +539,13 @@
    "visitante": "VIEIRINHOS UNICORNS",
    "local_clave": "HUEVOS MASACRADORES",
    "visitante_clave": "VIEIRINHOS UNICORNS",
-   "fecha": "2026-11-28",
+   "fecha": "2027-01-30",
    "hora": "15:00",
    "instalacion": "PAU 4 ZONA B",
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -527,12 +556,13 @@
    "visitante": "FRONTINOS",
    "local_clave": "BUEN ROLLITO",
    "visitante_clave": "FRONTINOS",
-   "fecha": "2026-11-28",
+   "fecha": "2027-01-30",
    "hora": "16:15",
    "instalacion": "PAU 4 ZONA B",
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -543,12 +573,13 @@
    "visitante": "AÑOVER DE TAJO",
    "local_clave": "JYA FOTOVOLTAICA VB NAVALCARNE",
    "visitante_clave": "ANOVER DE TAJO",
-   "fecha": "2026-11-28",
+   "fecha": "2027-01-30",
    "hora": "17:30",
    "instalacion": "PAU 4 ZONA B",
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -559,12 +590,13 @@
    "visitante": "CUBAS ORO",
    "local_clave": "AGUILA COJA",
    "visitante_clave": "CUBAS ORO",
-   "fecha": "2026-11-28",
+   "fecha": "2027-01-30",
    "hora": "18:45",
    "instalacion": "PAU 4 ZONA B",
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -581,6 +613,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -597,6 +630,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -613,6 +647,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -629,6 +664,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -645,6 +681,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -661,6 +698,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -677,6 +715,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -693,6 +732,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -709,6 +749,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -725,6 +766,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -741,6 +783,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -757,6 +800,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -773,6 +817,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -789,6 +834,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -805,6 +851,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -821,6 +868,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -837,6 +885,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -853,6 +902,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -869,6 +919,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -885,6 +936,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -901,6 +953,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -917,6 +970,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -933,6 +987,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -949,6 +1004,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -965,6 +1021,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -981,6 +1038,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -997,6 +1055,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -1013,6 +1072,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -1029,6 +1089,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -1045,6 +1106,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -1061,6 +1123,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -1077,6 +1140,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -1093,6 +1157,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -1109,6 +1174,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -1125,6 +1191,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -1141,6 +1208,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -1157,6 +1225,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -1173,6 +1242,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -1189,6 +1259,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -1205,6 +1276,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   }
  ],
@@ -1300,8 +1372,239 @@
    "clave": "VIEIRINHOS UNICORNS"
   }
  ],
- "clasificaciones": {},
- "jornada_clasificacion": null,
+ "clasificaciones": {
+  "7": {
+   "fecha": "2026-11-21",
+   "filas": [
+    {
+     "posicion": 1,
+     "equipo": "LA PLAZA",
+     "puntos": 16,
+     "jugados": 7,
+     "ganados": 6,
+     "empatados": 0,
+     "perdidos": 1,
+     "incomparecencias": 0,
+     "tantos_favor": 429,
+     "tantos_contra": 267,
+     "diferencia": 162,
+     "cociente": 1.61,
+     "sancion": 0,
+     "progresion": "=",
+     "ganados_3": 4,
+     "ganados_2": 2,
+     "perdidos_1": 0,
+     "perdidos_0": 1,
+     "sets_favor": 16,
+     "sets_contra": 5,
+     "sets_diferencia": 11,
+     "sets_cociente": 3.2,
+     "clave": "LA PLAZA"
+    },
+    {
+     "posicion": 2,
+     "equipo": "JYA FOTOVOLTAICA VB NAVALCARNERO",
+     "puntos": 16,
+     "jugados": 6,
+     "ganados": 5,
+     "empatados": 0,
+     "perdidos": 1,
+     "incomparecencias": 0,
+     "tantos_favor": 380,
+     "tantos_contra": 253,
+     "diferencia": 127,
+     "cociente": 1.5,
+     "sancion": 0,
+     "progresion": "=",
+     "ganados_3": 5,
+     "ganados_2": 0,
+     "perdidos_1": 1,
+     "perdidos_0": 0,
+     "sets_favor": 16,
+     "sets_contra": 2,
+     "sets_diferencia": 14,
+     "sets_cociente": 8.0,
+     "clave": "JYA FOTOVOLTAICA VB NAVALCARNE"
+    },
+    {
+     "posicion": 3,
+     "equipo": "FRONTINOS",
+     "puntos": 15,
+     "jugados": 6,
+     "ganados": 5,
+     "empatados": 0,
+     "perdidos": 1,
+     "incomparecencias": 0,
+     "tantos_favor": 386,
+     "tantos_contra": 256,
+     "diferencia": 130,
+     "cociente": 1.51,
+     "sancion": 0,
+     "progresion": "=",
+     "ganados_3": 4,
+     "ganados_2": 1,
+     "perdidos_1": 1,
+     "perdidos_0": 0,
+     "sets_favor": 15,
+     "sets_contra": 3,
+     "sets_diferencia": 12,
+     "sets_cociente": 5.0,
+     "clave": "FRONTINOS"
+    },
+    {
+     "posicion": 4,
+     "equipo": "AGUILA COJA",
+     "puntos": 8,
+     "jugados": 6,
+     "ganados": 3,
+     "empatados": 0,
+     "perdidos": 3,
+     "incomparecencias": 0,
+     "tantos_favor": 324,
+     "tantos_contra": 310,
+     "diferencia": 14,
+     "cociente": 1.05,
+     "sancion": 0,
+     "progresion": "+2",
+     "ganados_3": 1,
+     "ganados_2": 2,
+     "perdidos_1": 1,
+     "perdidos_0": 2,
+     "sets_favor": 8,
+     "sets_contra": 10,
+     "sets_diferencia": -2,
+     "sets_cociente": 0.8,
+     "clave": "AGUILA COJA"
+    },
+    {
+     "posicion": 5,
+     "equipo": "VIEIRINHOS UNICORNS",
+     "puntos": 8,
+     "jugados": 7,
+     "ganados": 3,
+     "empatados": 0,
+     "perdidos": 4,
+     "incomparecencias": 0,
+     "tantos_favor": 359,
+     "tantos_contra": 429,
+     "diferencia": -70,
+     "cociente": 0.84,
+     "sancion": 0,
+     "progresion": "=",
+     "ganados_3": 0,
+     "ganados_2": 3,
+     "perdidos_1": 2,
+     "perdidos_0": 2,
+     "sets_favor": 8,
+     "sets_contra": 13,
+     "sets_diferencia": -5,
+     "sets_cociente": 0.62,
+     "clave": "VIEIRINHOS UNICORNS"
+    },
+    {
+     "posicion": 6,
+     "equipo": "CUBAS ORO",
+     "puntos": 7,
+     "jugados": 6,
+     "ganados": 3,
+     "empatados": 0,
+     "perdidos": 3,
+     "incomparecencias": 0,
+     "tantos_favor": 307,
+     "tantos_contra": 338,
+     "diferencia": -31,
+     "cociente": 0.91,
+     "sancion": 0,
+     "progresion": "-2",
+     "ganados_3": 0,
+     "ganados_2": 3,
+     "perdidos_1": 1,
+     "perdidos_0": 2,
+     "sets_favor": 7,
+     "sets_contra": 11,
+     "sets_diferencia": -4,
+     "sets_cociente": 0.64,
+     "clave": "CUBAS ORO"
+    },
+    {
+     "posicion": 7,
+     "equipo": "HUEVOS MASACRADORES",
+     "puntos": 6,
+     "jugados": 6,
+     "ganados": 2,
+     "empatados": 0,
+     "perdidos": 4,
+     "incomparecencias": 0,
+     "tantos_favor": 265,
+     "tantos_contra": 332,
+     "diferencia": -67,
+     "cociente": 0.8,
+     "sancion": 0,
+     "progresion": "=",
+     "ganados_3": 1,
+     "ganados_2": 1,
+     "perdidos_1": 1,
+     "perdidos_0": 3,
+     "sets_favor": 6,
+     "sets_contra": 12,
+     "sets_diferencia": -6,
+     "sets_cociente": 0.5,
+     "clave": "HUEVOS MASACRADORES"
+    },
+    {
+     "posicion": 8,
+     "equipo": "AÑOVER DE TAJO",
+     "puntos": 6,
+     "jugados": 6,
+     "ganados": 1,
+     "empatados": 0,
+     "perdidos": 5,
+     "incomparecencias": 0,
+     "tantos_favor": 227,
+     "tantos_contra": 349,
+     "diferencia": -122,
+     "cociente": 0.65,
+     "sancion": 0,
+     "progresion": "=",
+     "ganados_3": 1,
+     "ganados_2": 0,
+     "perdidos_1": 3,
+     "perdidos_0": 2,
+     "sets_favor": 6,
+     "sets_contra": 12,
+     "sets_diferencia": -6,
+     "sets_cociente": 0.5,
+     "clave": "ANOVER DE TAJO"
+    },
+    {
+     "posicion": 9,
+     "equipo": "BUEN ROLLITO",
+     "puntos": 2,
+     "jugados": 6,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 6,
+     "incomparecencias": 0,
+     "tantos_favor": 243,
+     "tantos_contra": 386,
+     "diferencia": -143,
+     "cociente": 0.63,
+     "sancion": 0,
+     "progresion": "=",
+     "ganados_3": 0,
+     "ganados_2": 0,
+     "perdidos_1": 2,
+     "perdidos_0": 4,
+     "sets_favor": 2,
+     "sets_contra": 16,
+     "sets_diferencia": -14,
+     "sets_cociente": 0.13,
+     "clave": "BUEN ROLLITO"
+    }
+   ]
+  }
+ },
+ "jornada_clasificacion": 7,
  "documentos": [
   {
    "tipo": "CALENDARIO DE ENCUENTROS",
@@ -1309,7 +1612,15 @@
    "hash": "b4d0d1071a5e8f4f15f0058df2c5ab46beae648248e863838802adbc2555274f",
    "fecha_generacion": "2026-09-29T14:25:00",
    "jornada": null,
-   "procesado": "2026-11-27T18:32:08+00:00"
+   "procesado": "2026-11-29T15:43:07+00:00"
+  },
+  {
+   "tipo": "CLASIFICACIONES",
+   "url": "https://www.mostoles.es/MostolesDeporte/es/campeonatos-municipales-deporte-infantil/voleibol/clasificaciones-resultados/clasificaciones-resultados-campeonatos-municipales.ficheros/1504314-VOLEIBOL%20CLASIFICACI%C3%93N%201%C2%AA%20DIVISI%C3%93N%20%20J-7%20TEMP.%2026-27.pdf",
+   "hash": "135ece10056dd672197596857abfee453189e260552bb4931a5a226b5696bf3e",
+   "fecha_generacion": "2026-11-25T11:03:00",
+   "jornada": 7,
+   "procesado": "2026-11-29T15:49:06+00:00"
   }
  ]
 }

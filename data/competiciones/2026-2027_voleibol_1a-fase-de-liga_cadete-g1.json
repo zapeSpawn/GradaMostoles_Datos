@@ -6,7 +6,7 @@
  "categoria": "CADETE",
  "grupo": "1",
  "temporada": "2026/2027",
- "actualizado": "2026-11-27T18:32:08+00:00",
+ "actualizado": "2026-11-29T15:49:06+00:00",
  "equipos": [
   {
    "clave": "CDE UNION VOLEIBOL EL ALAMO",
@@ -64,6 +64,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -80,6 +81,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -96,6 +98,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -112,6 +115,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -128,6 +132,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -144,6 +149,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -160,6 +166,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -176,6 +183,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -189,10 +197,11 @@
    "fecha": "2026-11-21",
    "hora": "12:30",
    "instalacion": "PAU 4 ZONA B",
-   "goles_local": null,
-   "goles_visitante": null,
+   "goles_local": 0,
+   "goles_visitante": 2,
    "incomparecencia": null,
-   "estado": "programado"
+   "parciales": "11-25 18-25",
+   "estado": "jugado"
   },
   {
    "id": "j03-jya-fotovoltaica-vb-navalcarne-vs-cv-esther-gonzalez-sln",
@@ -208,6 +217,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -221,10 +231,11 @@
    "fecha": "2026-11-21",
    "hora": "09:00",
    "instalacion": "PAU 4 ZONA C",
-   "goles_local": null,
-   "goles_visitante": null,
+   "goles_local": 1,
+   "goles_visitante": 2,
    "incomparecencia": null,
-   "estado": "programado"
+   "parciales": "26-28 25-16 11-15",
+   "estado": "jugado"
   },
   {
    "id": "j03-cde-union-voleibol-el-alamo-vs-cv-intervilla-c",
@@ -237,10 +248,11 @@
    "fecha": "2026-11-21",
    "hora": "11:20",
    "instalacion": "VILLA DE MÓSTOLES PISTA 2",
-   "goles_local": null,
-   "goles_visitante": null,
+   "goles_local": 2,
+   "goles_visitante": 0,
    "incomparecencia": null,
-   "estado": "programado"
+   "parciales": "25-17 25-19",
+   "estado": "jugado"
   },
   {
    "id": "j04-ies-juan-gris-vs-jya-fotovoltaica-vb-navalcarne",
@@ -256,6 +268,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -272,6 +285,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -288,6 +302,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -304,6 +319,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -320,6 +336,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -336,6 +353,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -352,6 +370,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -368,6 +387,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -384,6 +404,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -400,6 +421,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -416,6 +438,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -432,6 +455,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -448,6 +472,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -464,6 +489,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -480,6 +506,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -496,12 +523,219 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   }
  ],
  "descansos": [],
- "clasificaciones": {},
- "jornada_clasificacion": null,
+ "clasificaciones": {
+  "3": {
+   "fecha": "2026-11-21",
+   "filas": [
+    {
+     "posicion": 1,
+     "equipo": "CDE UNIÓN VOLEIBOL EL ÁLAMO",
+     "puntos": 9,
+     "jugados": 3,
+     "ganados": 3,
+     "empatados": 0,
+     "perdidos": 0,
+     "incomparecencias": 0,
+     "tantos_favor": 150,
+     "tantos_contra": 93,
+     "diferencia": 57,
+     "cociente": 1.61,
+     "sancion": 0,
+     "progresion": "+1",
+     "ganados_3": 3,
+     "ganados_2": 0,
+     "perdidos_1": 0,
+     "perdidos_0": 0,
+     "sets_favor": 6,
+     "sets_contra": 0,
+     "sets_diferencia": 6,
+     "sets_cociente": null,
+     "clave": "CDE UNION VOLEIBOL EL ALAMO"
+    },
+    {
+     "posicion": 2,
+     "equipo": "JYA FOTOVOLTAICA VB NAVALCARNERO",
+     "puntos": 6,
+     "jugados": 2,
+     "ganados": 2,
+     "empatados": 0,
+     "perdidos": 0,
+     "incomparecencias": 0,
+     "tantos_favor": 100,
+     "tantos_contra": 75,
+     "diferencia": 25,
+     "cociente": 1.33,
+     "sancion": 0,
+     "progresion": "+1",
+     "ganados_3": 2,
+     "ganados_2": 0,
+     "perdidos_1": 0,
+     "perdidos_0": 0,
+     "sets_favor": 4,
+     "sets_contra": 0,
+     "sets_diferencia": 4,
+     "sets_cociente": null,
+     "clave": "JYA FOTOVOLTAICA VB NAVALCARNE"
+    },
+    {
+     "posicion": 3,
+     "equipo": "CV ESTHER GONZALEZ SLN",
+     "puntos": 6,
+     "jugados": 2,
+     "ganados": 2,
+     "empatados": 0,
+     "perdidos": 0,
+     "incomparecencias": 0,
+     "tantos_favor": 100,
+     "tantos_contra": 42,
+     "diferencia": 58,
+     "cociente": 2.38,
+     "sancion": 0,
+     "progresion": "-2",
+     "ganados_3": 2,
+     "ganados_2": 0,
+     "perdidos_1": 0,
+     "perdidos_0": 0,
+     "sets_favor": 4,
+     "sets_contra": 0,
+     "sets_diferencia": 4,
+     "sets_cociente": null,
+     "clave": "CV ESTHER GONZALEZ SLN"
+    },
+    {
+     "posicion": 4,
+     "equipo": "CV MÓSTOLES BLANCO",
+     "puntos": 6,
+     "jugados": 3,
+     "ganados": 2,
+     "empatados": 0,
+     "perdidos": 1,
+     "incomparecencias": 0,
+     "tantos_favor": 141,
+     "tantos_contra": 96,
+     "diferencia": 45,
+     "cociente": 1.47,
+     "sancion": 0,
+     "progresion": "=",
+     "ganados_3": 2,
+     "ganados_2": 0,
+     "perdidos_1": 0,
+     "perdidos_0": 1,
+     "sets_favor": 4,
+     "sets_contra": 2,
+     "sets_diferencia": 2,
+     "sets_cociente": 2.0,
+     "clave": "CV MOSTOLES BLANCO"
+    },
+    {
+     "posicion": 5,
+     "equipo": "CV INTERVILLA \"C\"",
+     "puntos": 2,
+     "jugados": 3,
+     "ganados": 1,
+     "empatados": 0,
+     "perdidos": 2,
+     "incomparecencias": 0,
+     "tantos_favor": 126,
+     "tantos_contra": 148,
+     "diferencia": -22,
+     "cociente": 0.85,
+     "sancion": 0,
+     "progresion": "=",
+     "ganados_3": 0,
+     "ganados_2": 1,
+     "perdidos_1": 0,
+     "perdidos_0": 2,
+     "sets_favor": 2,
+     "sets_contra": 5,
+     "sets_diferencia": -3,
+     "sets_cociente": 0.4,
+     "clave": "CV INTERVILLA C"
+    },
+    {
+     "posicion": 6,
+     "equipo": "CV MÓSTOLES AMARILLO",
+     "puntos": 2,
+     "jugados": 3,
+     "ganados": 1,
+     "empatados": 0,
+     "perdidos": 2,
+     "incomparecencias": 0,
+     "tantos_favor": 105,
+     "tantos_contra": 162,
+     "diferencia": -57,
+     "cociente": 0.65,
+     "sancion": 0,
+     "progresion": "+1",
+     "ganados_3": 0,
+     "ganados_2": 1,
+     "perdidos_1": 0,
+     "perdidos_0": 2,
+     "sets_favor": 2,
+     "sets_contra": 5,
+     "sets_diferencia": -3,
+     "sets_cociente": 0.4,
+     "clave": "CV MOSTOLES AMARILLO"
+    },
+    {
+     "posicion": 7,
+     "equipo": "IES CLARA CAMPOAMOR",
+     "puntos": 1,
+     "jugados": 3,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 3,
+     "incomparecencias": 0,
+     "tantos_favor": 108,
+     "tantos_contra": 156,
+     "diferencia": -48,
+     "cociente": 0.69,
+     "sancion": 0,
+     "progresion": "-1",
+     "ganados_3": 0,
+     "ganados_2": 0,
+     "perdidos_1": 1,
+     "perdidos_0": 2,
+     "sets_favor": 1,
+     "sets_contra": 6,
+     "sets_diferencia": -5,
+     "sets_cociente": 0.17,
+     "clave": "IES CLARA CAMPOAMOR"
+    },
+    {
+     "posicion": 8,
+     "equipo": "IES JUAN GRIS",
+     "puntos": 1,
+     "jugados": 3,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 3,
+     "incomparecencias": 0,
+     "tantos_favor": 101,
+     "tantos_contra": 159,
+     "diferencia": -58,
+     "cociente": 0.64,
+     "sancion": 0,
+     "progresion": "=",
+     "ganados_3": 0,
+     "ganados_2": 0,
+     "perdidos_1": 1,
+     "perdidos_0": 2,
+     "sets_favor": 1,
+     "sets_contra": 6,
+     "sets_diferencia": -5,
+     "sets_cociente": 0.17,
+     "clave": "IES JUAN GRIS"
+    }
+   ]
+  }
+ },
+ "jornada_clasificacion": 3,
  "documentos": [
   {
    "tipo": "CALENDARIO DE ENCUENTROS",
@@ -509,7 +743,15 @@
    "hash": "91fd2134504d8fbe1046cff2198f223c3ad015ac808e88b1df359fefb9c3e57b",
    "fecha_generacion": "2026-11-05T14:54:00",
    "jornada": null,
-   "procesado": "2026-11-27T18:32:08+00:00"
+   "procesado": "2026-11-29T15:43:07+00:00"
+  },
+  {
+   "tipo": "CLASIFICACIONES",
+   "url": "https://www.mostoles.es/MostolesDeporte/es/campeonatos-municipales-deporte-infantil/voleibol/clasificaciones-resultados/clasificaciones-resultados-serie-basica.ficheros/1504321-CLASIFICACI%C3%93N%20CADETE%20MASCULINO%20ABIERTO%20MIXTO%20J.3%20TEMP.%2026-27.pdf",
+   "hash": "d206579d98db62c5b562c2cd1e0f0b8488f16287115dcdda6cfc6d8e7b13cfc4",
+   "fecha_generacion": "2026-11-25T13:39:00",
+   "jornada": 3,
+   "procesado": "2026-11-29T15:49:06+00:00"
   }
  ]
 }

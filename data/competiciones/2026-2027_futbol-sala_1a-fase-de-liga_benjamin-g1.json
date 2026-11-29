@@ -6,7 +6,7 @@
  "categoria": "BENJAMÍN",
  "grupo": "1",
  "temporada": "2026/2027",
- "actualizado": "2026-11-27T18:32:08+00:00",
+ "actualizado": "2026-11-29T15:49:06+00:00",
  "equipos": [
   {
    "clave": "CDE ANDRES SEGOVIA C",
@@ -46,10 +46,11 @@
    "fecha": "2026-11-07",
    "hora": "12:00",
    "instalacion": "COLEGIO VILLA DE MÓSTOLES",
-   "goles_local": null,
-   "goles_visitante": null,
+   "goles_local": 7,
+   "goles_visitante": 1,
    "incomparecencia": null,
-   "estado": "programado"
+   "parciales": null,
+   "estado": "jugado"
   },
   {
    "id": "j01-la-villa-mostoles-b-vs-most-sur-fs-m-delibes-a",
@@ -62,10 +63,11 @@
    "fecha": "2026-11-07",
    "hora": "12:00",
    "instalacion": "PISTA VILLAEUROPA",
-   "goles_local": null,
-   "goles_visitante": null,
+   "goles_local": 1,
+   "goles_visitante": 7,
    "incomparecencia": null,
-   "estado": "programado"
+   "parciales": null,
+   "estado": "jugado"
   },
   {
    "id": "j02-cde-andres-segovia-c-vs-la-villa-mostoles-b",
@@ -81,6 +83,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -97,6 +100,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -113,6 +117,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -129,6 +134,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -145,6 +151,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -161,6 +168,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -177,6 +185,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -193,6 +202,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -209,6 +219,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -225,6 +236,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -241,6 +253,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -257,6 +270,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -273,6 +287,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -289,6 +304,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -305,6 +321,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -321,6 +338,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -337,6 +355,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -353,6 +372,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   }
  ],
@@ -408,8 +428,139 @@
    "clave": "INTER VILLA A"
   }
  ],
- "clasificaciones": {},
- "jornada_clasificacion": null,
+ "clasificaciones": {
+  "1": {
+   "fecha": "2026-11-07",
+   "filas": [
+    {
+     "posicion": 1,
+     "equipo": "INTER VILLA \"A\"",
+     "puntos": 3,
+     "jugados": 1,
+     "ganados": 1,
+     "empatados": 0,
+     "perdidos": 0,
+     "incomparecencias": 0,
+     "tantos_favor": 7,
+     "tantos_contra": 1,
+     "diferencia": 6,
+     "cociente": 7.0,
+     "sancion": 0,
+     "progresion": "+4",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "INTER VILLA A"
+    },
+    {
+     "posicion": 2,
+     "equipo": "MÓST.SUR FS-M. DELIBES \"A\"",
+     "puntos": 3,
+     "jugados": 1,
+     "ganados": 1,
+     "empatados": 0,
+     "perdidos": 0,
+     "incomparecencias": 0,
+     "tantos_favor": 7,
+     "tantos_contra": 1,
+     "diferencia": 6,
+     "cociente": 7.0,
+     "sancion": 0,
+     "progresion": "+3",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "MOST SUR FS M DELIBES A"
+    },
+    {
+     "posicion": 3,
+     "equipo": "LA VILLA MÓSTOLES \"B\"",
+     "puntos": 1,
+     "jugados": 1,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 1,
+     "incomparecencias": 0,
+     "tantos_favor": 1,
+     "tantos_contra": 7,
+     "diferencia": -6,
+     "cociente": 0.14,
+     "sancion": 0,
+     "progresion": "+2",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "LA VILLA MOSTOLES B"
+    },
+    {
+     "posicion": 4,
+     "equipo": "CIUDAD DE ROMA-INTERSALA \"B\"",
+     "puntos": 1,
+     "jugados": 1,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 1,
+     "incomparecencias": 0,
+     "tantos_favor": 1,
+     "tantos_contra": 7,
+     "diferencia": -6,
+     "cociente": 0.14,
+     "sancion": 0,
+     "progresion": "+1",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "CIUDAD DE ROMA INTERSALA B"
+    },
+    {
+     "posicion": 5,
+     "equipo": "CDE ANDRÉS SEGOVIA \"C\"",
+     "puntos": 0,
+     "jugados": 0,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 0,
+     "incomparecencias": 0,
+     "tantos_favor": 0,
+     "tantos_contra": 0,
+     "diferencia": 0,
+     "cociente": null,
+     "sancion": 0,
+     "progresion": "=",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "CDE ANDRES SEGOVIA C"
+    }
+   ]
+  }
+ },
+ "jornada_clasificacion": 1,
  "documentos": [
   {
    "tipo": "CALENDARIO DE ENCUENTROS",
@@ -417,7 +568,15 @@
    "hash": "c38756e06631e0ea42d144dcf58366bddbba49eb75b419201457f8ad808dba29",
    "fecha_generacion": "2026-11-04T19:57:00",
    "jornada": null,
-   "procesado": "2026-11-27T18:32:08+00:00"
+   "procesado": "2026-11-29T15:43:07+00:00"
+  },
+  {
+   "tipo": "CLASIFICACIONES",
+   "url": "https://www.mostoles.es/MostolesDeporte/es/campeonatos-municipales-deporte-infantil/futbol-sala/clasificaciones-resultados/clasificaciones-resultados-serie-basica.ficheros/1504337-CLASIFICACI%C3%93N%201%C2%AA%20FASE%20CAMPEONATO%20DE%20LIGA%20BENJAMIN%20GRUPO%201.%20J.1.pdf",
+   "hash": "2a4b0935682529fb77353ac4dac37c3a2957d07ed96f40e211ab906447a8fe9c",
+   "fecha_generacion": "2026-11-12T12:32:00",
+   "jornada": 1,
+   "procesado": "2026-11-29T15:49:06+00:00"
   }
  ]
 }

@@ -6,7 +6,7 @@
  "categoria": "BENJAMÍN",
  "grupo": "3",
  "temporada": "2026/2027",
- "actualizado": "2026-11-27T18:32:08+00:00",
+ "actualizado": "2026-11-29T15:49:06+00:00",
  "equipos": [
   {
    "clave": "CIUDAD DE ROMA INTERSALA A",
@@ -49,6 +49,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -65,6 +66,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -78,10 +80,11 @@
    "fecha": "2026-11-14",
    "hora": "11:00",
    "instalacion": "FEDERICO GARCIA LORCA",
-   "goles_local": null,
-   "goles_visitante": null,
+   "goles_local": 4,
+   "goles_visitante": 4,
    "incomparecencia": null,
-   "estado": "programado"
+   "parciales": null,
+   "estado": "jugado"
   },
   {
    "id": "j02-most-sur-fs-m-delibes-b-vs-la-villa-mostoles-c",
@@ -97,6 +100,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -113,6 +117,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -129,6 +134,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -145,6 +151,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -161,6 +168,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -177,6 +185,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -193,6 +202,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -209,6 +219,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -225,6 +236,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -241,6 +253,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -257,6 +270,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -273,6 +287,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -289,6 +304,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -305,6 +321,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -321,6 +338,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -337,6 +355,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -353,6 +372,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   }
  ],
@@ -408,8 +428,139 @@
    "clave": "LA VILLA MOSTOLES C"
   }
  ],
- "clasificaciones": {},
- "jornada_clasificacion": null,
+ "clasificaciones": {
+  "2": {
+   "fecha": "2026-11-14",
+   "filas": [
+    {
+     "posicion": 1,
+     "equipo": "MÓST.SUR FS-M. DELIBES \"B\"",
+     "puntos": 3,
+     "jugados": 1,
+     "ganados": 1,
+     "empatados": 0,
+     "perdidos": 0,
+     "incomparecencias": 0,
+     "tantos_favor": 8,
+     "tantos_contra": 0,
+     "diferencia": 8,
+     "cociente": null,
+     "sancion": 0,
+     "progresion": "=",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "MOST SUR FS M DELIBES B"
+    },
+    {
+     "posicion": 2,
+     "equipo": "CIUDAD DE ROMA-INTERSALA \"A\"",
+     "puntos": 3,
+     "jugados": 2,
+     "ganados": 0,
+     "empatados": 1,
+     "perdidos": 1,
+     "incomparecencias": 0,
+     "tantos_favor": 4,
+     "tantos_contra": 12,
+     "diferencia": -8,
+     "cociente": 0.33,
+     "sancion": 0,
+     "progresion": "+2",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "CIUDAD DE ROMA INTERSALA A"
+    },
+    {
+     "posicion": 3,
+     "equipo": "LA VILLA MÓSTOLES \"C\"",
+     "puntos": 3,
+     "jugados": 1,
+     "ganados": 1,
+     "empatados": 0,
+     "perdidos": 0,
+     "incomparecencias": 0,
+     "tantos_favor": 8,
+     "tantos_contra": 0,
+     "diferencia": 8,
+     "cociente": null,
+     "sancion": 0,
+     "progresion": "-1",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "LA VILLA MOSTOLES C"
+    },
+    {
+     "posicion": 4,
+     "equipo": "FEDERICO GARCÍA LORCA",
+     "puntos": 2,
+     "jugados": 1,
+     "ganados": 0,
+     "empatados": 1,
+     "perdidos": 0,
+     "incomparecencias": 0,
+     "tantos_favor": 4,
+     "tantos_contra": 4,
+     "diferencia": 0,
+     "cociente": 1.0,
+     "sancion": 0,
+     "progresion": "+1",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "FEDERICO GARCIA LORCA"
+    },
+    {
+     "posicion": 5,
+     "equipo": "CONSTELACIONES MÓSTOLES",
+     "puntos": 1,
+     "jugados": 1,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 1,
+     "incomparecencias": 0,
+     "tantos_favor": 0,
+     "tantos_contra": 8,
+     "diferencia": -8,
+     "cociente": 0.0,
+     "sancion": 0,
+     "progresion": "-2",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "CONSTELACIONES MOSTOLES"
+    }
+   ]
+  }
+ },
+ "jornada_clasificacion": 2,
  "documentos": [
   {
    "tipo": "CALENDARIO DE ENCUENTROS",
@@ -417,7 +568,15 @@
    "hash": "9f22f011234f028f16ac46134c65b67d78b87a3b7141310816bcb09cbebe79fb",
    "fecha_generacion": "2026-11-04T19:58:00",
    "jornada": null,
-   "procesado": "2026-11-27T18:32:08+00:00"
+   "procesado": "2026-11-29T15:43:07+00:00"
+  },
+  {
+   "tipo": "CLASIFICACIONES",
+   "url": "https://www.mostoles.es/MostolesDeporte/es/campeonatos-municipales-deporte-infantil/futbol-sala/clasificaciones-resultados/clasificaciones-resultados-serie-basica.ficheros/1504339-CLASIFICACI%C3%93N%201%C2%AA%20FASE%20CAMPEONATO%20DE%20LIGA%20BENJAMIN%20GRUPO%203.%20J.2.pdf",
+   "hash": "6b77a164a0ad4bd4ec1d0eb18fc7c3251e50a1cb10e1d29f310cd45b4a97c053",
+   "fecha_generacion": "2026-11-25T14:32:00",
+   "jornada": 2,
+   "procesado": "2026-11-29T15:49:06+00:00"
   }
  ]
 }

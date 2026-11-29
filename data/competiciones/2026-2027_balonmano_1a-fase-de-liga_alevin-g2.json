@@ -6,7 +6,7 @@
  "categoria": "ALEVIN",
  "grupo": "2",
  "temporada": "2026/2027",
- "actualizado": "2026-11-27T18:32:08+00:00",
+ "actualizado": "2026-11-29T15:49:06+00:00",
  "equipos": [
   {
    "clave": "ANDRES TORREJON",
@@ -54,6 +54,7 @@
    "goles_local": 10,
    "goles_visitante": 16,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "jugado"
   },
   {
@@ -70,6 +71,7 @@
    "goles_local": 14,
    "goles_visitante": 5,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "jugado"
   },
   {
@@ -86,6 +88,7 @@
    "goles_local": 7,
    "goles_visitante": 13,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "jugado"
   },
   {
@@ -102,6 +105,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -118,6 +122,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -134,6 +139,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   }
  ],
@@ -157,6 +163,14 @@
      "cociente": 2.8,
      "sancion": 0,
      "progresion": "+5",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
      "clave": "MARUJA MALLO A"
     },
     {
@@ -174,6 +188,14 @@
      "cociente": 1.6,
      "sancion": 0,
      "progresion": "+4",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
      "clave": "LEONARDO DA VINCI"
     },
     {
@@ -191,6 +213,14 @@
      "cociente": 1.86,
      "sancion": 0,
      "progresion": "+3",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
      "clave": "PRINCIPE DE ASTURIAS"
     },
     {
@@ -208,6 +238,14 @@
      "cociente": 0.63,
      "sancion": 0,
      "progresion": "+2",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
      "clave": "ROSALIA DE CASTRO"
     },
     {
@@ -225,6 +263,14 @@
      "cociente": 0.54,
      "sancion": 0,
      "progresion": "+1",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
      "clave": "ANDRES TORREJON"
     },
     {
@@ -242,6 +288,14 @@
      "cociente": 0.36,
      "sancion": 0,
      "progresion": "=",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
      "clave": "LEON FELIPE"
     }
    ]
@@ -255,7 +309,7 @@
    "hash": "5cec191f32d73f1ca34f72677c6be294eb1cfbf3e09af18f3677897262872607",
    "fecha_generacion": "2026-11-25T14:00:00",
    "jornada": 1,
-   "procesado": "2026-11-27T18:32:08+00:00"
+   "procesado": "2026-11-29T15:43:07+00:00"
   }
  ]
 }

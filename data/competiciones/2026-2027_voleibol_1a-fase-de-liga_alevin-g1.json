@@ -6,7 +6,7 @@
  "categoria": "ALEVÍN",
  "grupo": "1",
  "temporada": "2026/2027",
- "actualizado": "2026-11-27T18:32:08+00:00",
+ "actualizado": "2026-11-29T15:49:06+00:00",
  "equipos": [
   {
    "clave": "ABV BOADILLA VOLEIBOL AZUL",
@@ -66,10 +66,11 @@
    "fecha": "2026-11-21",
    "hora": "09:00",
    "instalacion": "VILLA DE MÓSTOLES PISTA 1",
-   "goles_local": null,
-   "goles_visitante": null,
+   "goles_local": 2,
+   "goles_visitante": 0,
    "incomparecencia": null,
-   "estado": "programado"
+   "parciales": "25-11 25-12",
+   "estado": "jugado"
   },
   {
    "id": "j01-cv-inter-villa-c-vs-cde-union-el-alamo-blanco",
@@ -82,10 +83,11 @@
    "fecha": "2026-11-21",
    "hora": "10:00",
    "instalacion": "VILLA DE MÓSTOLES PISTA 1",
-   "goles_local": null,
-   "goles_visitante": null,
+   "goles_local": 2,
+   "goles_visitante": 0,
    "incomparecencia": null,
-   "estado": "programado"
+   "parciales": "25-19 25-18",
+   "estado": "jugado"
   },
   {
    "id": "j01-jya-fotov-vb-navalcarnero-i-vs-abv-boadilla-voleibol-azul",
@@ -98,10 +100,11 @@
    "fecha": "2026-11-21",
    "hora": "12:30",
    "instalacion": "PAU 4 ZONA C",
-   "goles_local": null,
-   "goles_visitante": null,
+   "goles_local": 0,
+   "goles_visitante": 2,
    "incomparecencia": null,
-   "estado": "programado"
+   "parciales": "16-25 22-25",
+   "estado": "jugado"
   },
   {
    "id": "j01-miguel-delibes-vs-juan-de-ocana",
@@ -114,10 +117,11 @@
    "fecha": "2026-11-21",
    "hora": "13:40",
    "instalacion": "PAU 4 ZONA C",
-   "goles_local": null,
-   "goles_visitante": null,
+   "goles_local": 0,
+   "goles_visitante": 2,
    "incomparecencia": null,
-   "estado": "programado"
+   "parciales": "9-25 6-25",
+   "estado": "jugado"
   },
   {
    "id": "j02-cv-mostoles-azul-vs-cv-inter-villa-c",
@@ -133,6 +137,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -149,6 +154,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -165,6 +171,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -181,6 +188,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -197,6 +205,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -213,6 +222,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -229,6 +239,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -245,6 +256,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -261,6 +273,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -277,6 +290,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -293,6 +307,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -309,6 +324,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -325,6 +341,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -341,6 +358,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -357,6 +375,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -373,6 +392,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -389,6 +409,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -405,6 +426,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -421,6 +443,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -437,6 +460,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -453,6 +477,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -469,6 +494,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -485,6 +511,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -501,6 +528,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -517,6 +545,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -533,6 +562,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -549,6 +579,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -565,6 +596,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -581,6 +613,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -597,6 +630,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -613,6 +647,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -629,6 +664,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   }
  ],
@@ -679,8 +715,239 @@
    "clave": "CV INTER VILLA B"
   }
  ],
- "clasificaciones": {},
- "jornada_clasificacion": null,
+ "clasificaciones": {
+  "1": {
+   "fecha": "2026-11-21",
+   "filas": [
+    {
+     "posicion": 1,
+     "equipo": "JUAN DE OCAÑA",
+     "puntos": 3,
+     "jugados": 1,
+     "ganados": 1,
+     "empatados": 0,
+     "perdidos": 0,
+     "incomparecencias": 0,
+     "tantos_favor": 50,
+     "tantos_contra": 15,
+     "diferencia": 35,
+     "cociente": 3.33,
+     "sancion": 0,
+     "progresion": "+8",
+     "ganados_3": 1,
+     "ganados_2": 0,
+     "perdidos_1": 0,
+     "perdidos_0": 0,
+     "sets_favor": 2,
+     "sets_contra": 0,
+     "sets_diferencia": 2,
+     "sets_cociente": null,
+     "clave": "JUAN DE OCANA"
+    },
+    {
+     "posicion": 2,
+     "equipo": "CV INTER VILLA \"B\"",
+     "puntos": 3,
+     "jugados": 1,
+     "ganados": 1,
+     "empatados": 0,
+     "perdidos": 0,
+     "incomparecencias": 0,
+     "tantos_favor": 50,
+     "tantos_contra": 23,
+     "diferencia": 27,
+     "cociente": 2.17,
+     "sancion": 0,
+     "progresion": "+7",
+     "ganados_3": 1,
+     "ganados_2": 0,
+     "perdidos_1": 0,
+     "perdidos_0": 0,
+     "sets_favor": 2,
+     "sets_contra": 0,
+     "sets_diferencia": 2,
+     "sets_cociente": null,
+     "clave": "CV INTER VILLA B"
+    },
+    {
+     "posicion": 3,
+     "equipo": "CV INTER VILLA \"C\"",
+     "puntos": 3,
+     "jugados": 1,
+     "ganados": 1,
+     "empatados": 0,
+     "perdidos": 0,
+     "incomparecencias": 0,
+     "tantos_favor": 50,
+     "tantos_contra": 37,
+     "diferencia": 13,
+     "cociente": 1.35,
+     "sancion": 0,
+     "progresion": "+6",
+     "ganados_3": 1,
+     "ganados_2": 0,
+     "perdidos_1": 0,
+     "perdidos_0": 0,
+     "sets_favor": 2,
+     "sets_contra": 0,
+     "sets_diferencia": 2,
+     "sets_cociente": null,
+     "clave": "CV INTER VILLA C"
+    },
+    {
+     "posicion": 4,
+     "equipo": "ABV BOADILLA VOLEIBOL AZUL",
+     "puntos": 3,
+     "jugados": 1,
+     "ganados": 1,
+     "empatados": 0,
+     "perdidos": 0,
+     "incomparecencias": 0,
+     "tantos_favor": 50,
+     "tantos_contra": 38,
+     "diferencia": 12,
+     "cociente": 1.32,
+     "sancion": 0,
+     "progresion": "+5",
+     "ganados_3": 1,
+     "ganados_2": 0,
+     "perdidos_1": 0,
+     "perdidos_0": 0,
+     "sets_favor": 2,
+     "sets_contra": 0,
+     "sets_diferencia": 2,
+     "sets_cociente": null,
+     "clave": "ABV BOADILLA VOLEIBOL AZUL"
+    },
+    {
+     "posicion": 5,
+     "equipo": "CV MÓSTOLES AZUL",
+     "puntos": 0,
+     "jugados": 0,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 0,
+     "incomparecencias": 0,
+     "tantos_favor": 0,
+     "tantos_contra": 0,
+     "diferencia": 0,
+     "cociente": null,
+     "sancion": 0,
+     "progresion": "+4",
+     "ganados_3": 0,
+     "ganados_2": 0,
+     "perdidos_1": 0,
+     "perdidos_0": 0,
+     "sets_favor": 0,
+     "sets_contra": 0,
+     "sets_diferencia": 0,
+     "sets_cociente": null,
+     "clave": "CV MOSTOLES AZUL"
+    },
+    {
+     "posicion": 6,
+     "equipo": "JYA FOTOV. VB NAVALCARNERO I",
+     "puntos": 0,
+     "jugados": 1,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 1,
+     "incomparecencias": 0,
+     "tantos_favor": 38,
+     "tantos_contra": 50,
+     "diferencia": -12,
+     "cociente": 0.76,
+     "sancion": 0,
+     "progresion": "+3",
+     "ganados_3": 0,
+     "ganados_2": 0,
+     "perdidos_1": 0,
+     "perdidos_0": 1,
+     "sets_favor": 0,
+     "sets_contra": 2,
+     "sets_diferencia": -2,
+     "sets_cociente": 0.0,
+     "clave": "JYA FOTOV VB NAVALCARNERO I"
+    },
+    {
+     "posicion": 7,
+     "equipo": "CDE UNIÓN EL ÁLAMO BLANCO",
+     "puntos": 0,
+     "jugados": 1,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 1,
+     "incomparecencias": 0,
+     "tantos_favor": 37,
+     "tantos_contra": 50,
+     "diferencia": -13,
+     "cociente": 0.74,
+     "sancion": 0,
+     "progresion": "+2",
+     "ganados_3": 0,
+     "ganados_2": 0,
+     "perdidos_1": 0,
+     "perdidos_0": 1,
+     "sets_favor": 0,
+     "sets_contra": 2,
+     "sets_diferencia": -2,
+     "sets_cociente": 0.0,
+     "clave": "CDE UNION EL ALAMO BLANCO"
+    },
+    {
+     "posicion": 8,
+     "equipo": "MARUJA MALLO \"B\"",
+     "puntos": 0,
+     "jugados": 1,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 1,
+     "incomparecencias": 0,
+     "tantos_favor": 23,
+     "tantos_contra": 50,
+     "diferencia": -27,
+     "cociente": 0.46,
+     "sancion": 0,
+     "progresion": "+1",
+     "ganados_3": 0,
+     "ganados_2": 0,
+     "perdidos_1": 0,
+     "perdidos_0": 1,
+     "sets_favor": 0,
+     "sets_contra": 2,
+     "sets_diferencia": -2,
+     "sets_cociente": 0.0,
+     "clave": "MARUJA MALLO B"
+    },
+    {
+     "posicion": 9,
+     "equipo": "MIGUEL DELIBES",
+     "puntos": 0,
+     "jugados": 1,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 1,
+     "incomparecencias": 0,
+     "tantos_favor": 15,
+     "tantos_contra": 50,
+     "diferencia": -35,
+     "cociente": 0.3,
+     "sancion": 0,
+     "progresion": "=",
+     "ganados_3": 0,
+     "ganados_2": 0,
+     "perdidos_1": 0,
+     "perdidos_0": 1,
+     "sets_favor": 0,
+     "sets_contra": 2,
+     "sets_diferencia": -2,
+     "sets_cociente": 0.0,
+     "clave": "MIGUEL DELIBES"
+    }
+   ]
+  }
+ },
+ "jornada_clasificacion": 1,
  "documentos": [
   {
    "tipo": "CALENDARIO DE ENCUENTROS",
@@ -688,7 +955,15 @@
    "hash": "2e14faa45e35249bebacbc6d3aa360a99ac8e7148dbfa3ab409a252df48ddcb0",
    "fecha_generacion": "2026-11-10T11:31:00",
    "jornada": null,
-   "procesado": "2026-11-27T18:32:08+00:00"
+   "procesado": "2026-11-29T15:43:07+00:00"
+  },
+  {
+   "tipo": "CLASIFICACIONES",
+   "url": "https://www.mostoles.es/MostolesDeporte/es/campeonatos-municipales-deporte-infantil/voleibol/clasificaciones-resultados/clasificaciones-resultados-serie-basica.ficheros/1504316-CLASIFICACI%C3%93N%20ALEVIN%20GRUPO%201%20J.1%20TEMP.%2026-27.pdf",
+   "hash": "1b8ec9bdad8aab84da5a30231bb807f184b1aadb97a0e23dae2d4750dfdc5a61",
+   "fecha_generacion": "2026-11-25T13:36:00",
+   "jornada": 1,
+   "procesado": "2026-11-29T15:49:06+00:00"
   }
  ]
 }

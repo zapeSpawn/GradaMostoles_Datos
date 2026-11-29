@@ -6,7 +6,7 @@
  "categoria": "JUVENIL",
  "grupo": "1",
  "temporada": "2026/2027",
- "actualizado": "2026-11-27T18:32:08+00:00",
+ "actualizado": "2026-11-29T15:49:06+00:00",
  "equipos": [
   {
    "clave": "ABV BOADILLA VERDE FEM",
@@ -54,6 +54,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -70,6 +71,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -86,6 +88,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -102,6 +105,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -118,6 +122,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -134,6 +139,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -147,10 +153,11 @@
    "fecha": "2026-11-21",
    "hora": "09:00",
    "instalacion": "PAU 4 ZONA B",
-   "goles_local": null,
-   "goles_visitante": null,
+   "goles_local": 2,
+   "goles_visitante": 0,
    "incomparecencia": null,
-   "estado": "programado"
+   "parciales": "25-8 25-23",
+   "estado": "jugado"
   },
   {
    "id": "j03-abv-boadilla-verde-fem-vs-jya-fotovoltaica-navalca-i",
@@ -166,6 +173,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -179,10 +187,11 @@
    "fecha": "2026-11-21",
    "hora": "10:10",
    "instalacion": "VILLA DE MÓSTOLES PISTA 2",
-   "goles_local": null,
-   "goles_visitante": null,
+   "goles_local": 2,
+   "goles_visitante": 0,
    "incomparecencia": null,
-   "estado": "programado"
+   "parciales": "29-27 25-23",
+   "estado": "jugado"
   },
   {
    "id": "j04-cv-intervilla-vs-cv-mostoles",
@@ -198,6 +207,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -214,6 +224,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -230,6 +241,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -246,6 +258,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -262,6 +275,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -278,6 +292,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -294,6 +309,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -310,6 +326,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -326,6 +343,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -342,6 +360,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -358,6 +377,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -374,6 +394,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -390,6 +411,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -406,6 +428,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -422,6 +445,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -438,6 +462,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -454,6 +479,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -470,6 +496,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -486,6 +513,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -502,6 +530,7 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   },
   {
@@ -518,12 +547,169 @@
    "goles_local": null,
    "goles_visitante": null,
    "incomparecencia": null,
+   "parciales": null,
    "estado": "programado"
   }
  ],
  "descansos": [],
- "clasificaciones": {},
- "jornada_clasificacion": null,
+ "clasificaciones": {
+  "3": {
+   "fecha": "2026-11-21",
+   "filas": [
+    {
+     "posicion": 1,
+     "equipo": "JYA FOTOVOLTAICA NAVALCA. I",
+     "puntos": 6,
+     "jugados": 2,
+     "ganados": 2,
+     "empatados": 0,
+     "perdidos": 0,
+     "incomparecencias": 0,
+     "tantos_favor": 100,
+     "tantos_contra": 47,
+     "diferencia": 53,
+     "cociente": 2.13,
+     "sancion": 0,
+     "progresion": "=",
+     "ganados_3": 2,
+     "ganados_2": 0,
+     "perdidos_1": 0,
+     "perdidos_0": 0,
+     "sets_favor": 4,
+     "sets_contra": 0,
+     "sets_diferencia": 4,
+     "sets_cociente": null,
+     "clave": "JYA FOTOVOLTAICA NAVALCA I"
+    },
+    {
+     "posicion": 2,
+     "equipo": "JYA FOTOVOLTAICA NAVALCA. II",
+     "puntos": 6,
+     "jugados": 2,
+     "ganados": 2,
+     "empatados": 0,
+     "perdidos": 0,
+     "incomparecencias": 0,
+     "tantos_favor": 100,
+     "tantos_contra": 51,
+     "diferencia": 49,
+     "cociente": 1.96,
+     "sancion": 0,
+     "progresion": "=",
+     "ganados_3": 2,
+     "ganados_2": 0,
+     "perdidos_1": 0,
+     "perdidos_0": 0,
+     "sets_favor": 4,
+     "sets_contra": 0,
+     "sets_diferencia": 4,
+     "sets_cociente": null,
+     "clave": "JYA FOTOVOLTAICA NAVALCA II"
+    },
+    {
+     "posicion": 3,
+     "equipo": "CV MÓSTOLES",
+     "puntos": 3,
+     "jugados": 2,
+     "ganados": 1,
+     "empatados": 0,
+     "perdidos": 1,
+     "incomparecencias": 0,
+     "tantos_favor": 82,
+     "tantos_contra": 91,
+     "diferencia": -9,
+     "cociente": 0.9,
+     "sancion": 0,
+     "progresion": "=",
+     "ganados_3": 1,
+     "ganados_2": 0,
+     "perdidos_1": 0,
+     "perdidos_0": 1,
+     "sets_favor": 2,
+     "sets_contra": 2,
+     "sets_diferencia": 0,
+     "sets_cociente": 1.0,
+     "clave": "CV MOSTOLES"
+    },
+    {
+     "posicion": 4,
+     "equipo": "CDE UNIÓN VOLEIBOL EL ÁLAMO",
+     "puntos": 3,
+     "jugados": 3,
+     "ganados": 1,
+     "empatados": 0,
+     "perdidos": 2,
+     "incomparecencias": 0,
+     "tantos_favor": 126,
+     "tantos_contra": 151,
+     "diferencia": -25,
+     "cociente": 0.83,
+     "sancion": 0,
+     "progresion": "+1",
+     "ganados_3": 1,
+     "ganados_2": 0,
+     "perdidos_1": 0,
+     "perdidos_0": 2,
+     "sets_favor": 2,
+     "sets_contra": 4,
+     "sets_diferencia": -2,
+     "sets_cociente": 0.5,
+     "clave": "CDE UNION VOLEIBOL EL ALAMO"
+    },
+    {
+     "posicion": 5,
+     "equipo": "ABV BOADILLA VERDE (FEM) BAJA",
+     "puntos": 0,
+     "jugados": 0,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 0,
+     "incomparecencias": 0,
+     "tantos_favor": 0,
+     "tantos_contra": 0,
+     "diferencia": 0,
+     "cociente": null,
+     "sancion": 0,
+     "progresion": "-1",
+     "ganados_3": 0,
+     "ganados_2": 0,
+     "perdidos_1": 0,
+     "perdidos_0": 0,
+     "sets_favor": 0,
+     "sets_contra": 0,
+     "sets_diferencia": 0,
+     "sets_cociente": null,
+     "clave": "ABV BOADILLA VERDE FEM"
+    },
+    {
+     "posicion": 6,
+     "equipo": "CV INTERVILLA",
+     "puntos": 0,
+     "jugados": 3,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 3,
+     "incomparecencias": 0,
+     "tantos_favor": 86,
+     "tantos_contra": 154,
+     "diferencia": -68,
+     "cociente": 0.56,
+     "sancion": 0,
+     "progresion": "=",
+     "ganados_3": 0,
+     "ganados_2": 0,
+     "perdidos_1": 0,
+     "perdidos_0": 3,
+     "sets_favor": 0,
+     "sets_contra": 6,
+     "sets_diferencia": -6,
+     "sets_cociente": 0.0,
+     "clave": "CV INTERVILLA"
+    }
+   ]
+  }
+ },
+ "jornada_clasificacion": 3,
  "documentos": [
   {
    "tipo": "CALENDARIO DE ENCUENTROS",
@@ -531,7 +717,15 @@
    "hash": "6ebd988c04dadbce247e8dadf95ee0e05c7019002e95f5438d0d51d30ea7ea12",
    "fecha_generacion": "2026-11-05T14:58:00",
    "jornada": null,
-   "procesado": "2026-11-27T18:32:08+00:00"
+   "procesado": "2026-11-29T15:43:07+00:00"
+  },
+  {
+   "tipo": "CLASIFICACIONES",
+   "url": "https://www.mostoles.es/MostolesDeporte/es/campeonatos-municipales-deporte-infantil/voleibol/clasificaciones-resultados/clasificaciones-resultados-serie-basica.ficheros/1504322-CLASIFICACI%C3%93N%20JUVENIL%20J.3%20TEMP.%2026-27.pdf",
+   "hash": "697ff98302aa906fd9fdb536844e2854ac70410478af270fac6fac99b374326f",
+   "fecha_generacion": "2026-11-25T13:43:00",
+   "jornada": 3,
+   "procesado": "2026-11-29T15:49:06+00:00"
   }
  ]
 }
