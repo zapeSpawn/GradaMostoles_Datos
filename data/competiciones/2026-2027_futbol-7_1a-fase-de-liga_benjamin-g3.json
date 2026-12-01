@@ -6,7 +6,7 @@
  "categoria": "BENJAMÍN",
  "grupo": "3",
  "temporada": "2026/2027",
- "actualizado": "2026-11-29T15:49:06+00:00",
+ "actualizado": "2026-12-01T23:14:12+00:00",
  "equipos": [
   {
    "clave": "ASD MOSTOLES EUROVAN 2000",
@@ -148,11 +148,11 @@
    "fecha": "2026-11-27",
    "hora": "17:50",
    "instalacion": "IKER CAMPO 2 ZONA \"A\"",
-   "goles_local": null,
-   "goles_visitante": null,
+   "goles_local": 2,
+   "goles_visitante": 7,
    "incomparecencia": null,
    "parciales": null,
-   "estado": "programado"
+   "estado": "jugado"
   },
   {
    "id": "j04-constelaciones-mostoles-b-vs-cd-estoril-ii-c",
@@ -165,11 +165,11 @@
    "fecha": "2026-11-27",
    "hora": "17:50",
    "instalacion": "IKER CAMPO 2 ZONA \"B\"",
-   "goles_local": null,
-   "goles_visitante": null,
+   "goles_local": 1,
+   "goles_visitante": 7,
    "incomparecencia": null,
    "parciales": null,
-   "estado": "programado"
+   "estado": "jugado"
   },
   {
    "id": "j05-asd-mostoles-eurovan-2000-vs-constelaciones-mostoles-b",
@@ -558,9 +558,139 @@
      "clave": "CD MOSTOLES URJC"
     }
    ]
+  },
+  "4": {
+   "fecha": "2026-11-27",
+   "filas": [
+    {
+     "posicion": 1,
+     "equipo": "CD ESTORIL II \"C\"",
+     "puntos": 9,
+     "jugados": 3,
+     "ganados": 3,
+     "empatados": 0,
+     "perdidos": 0,
+     "incomparecencias": 0,
+     "tantos_favor": 25,
+     "tantos_contra": 6,
+     "diferencia": 19,
+     "cociente": 4.17,
+     "sancion": 0,
+     "progresion": "+2",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "CD ESTORIL II C"
+    },
+    {
+     "posicion": 2,
+     "equipo": "ASD MÓSTOLES EUROVAN 2000",
+     "puntos": 7,
+     "jugados": 3,
+     "ganados": 2,
+     "empatados": 0,
+     "perdidos": 1,
+     "incomparecencias": 0,
+     "tantos_favor": 23,
+     "tantos_contra": 8,
+     "diferencia": 15,
+     "cociente": 2.88,
+     "sancion": 0,
+     "progresion": "-1",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "ASD MOSTOLES EUROVAN 2000"
+    },
+    {
+     "posicion": 3,
+     "equipo": "CONSTELACIONES MÓSTOLES \"B\"",
+     "puntos": 7,
+     "jugados": 3,
+     "ganados": 2,
+     "empatados": 0,
+     "perdidos": 1,
+     "incomparecencias": 0,
+     "tantos_favor": 21,
+     "tantos_contra": 7,
+     "diferencia": 14,
+     "cociente": 3.0,
+     "sancion": 0,
+     "progresion": "-1",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "CONSTELACIONES MOSTOLES B"
+    },
+    {
+     "posicion": 4,
+     "equipo": "CDE TECHNITEAM MÓSTOLES \"B\"",
+     "puntos": 6,
+     "jugados": 4,
+     "ganados": 1,
+     "empatados": 0,
+     "perdidos": 3,
+     "incomparecencias": 0,
+     "tantos_favor": 8,
+     "tantos_contra": 33,
+     "diferencia": -25,
+     "cociente": 0.24,
+     "sancion": 0,
+     "progresion": "=",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "CDE TECHNITEAM MOSTOLES B"
+    },
+    {
+     "posicion": 5,
+     "equipo": "CD MÓSTOLES URJC",
+     "puntos": 3,
+     "jugados": 3,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 3,
+     "incomparecencias": 0,
+     "tantos_favor": 3,
+     "tantos_contra": 26,
+     "diferencia": -23,
+     "cociente": 0.12,
+     "sancion": 0,
+     "progresion": "=",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "CD MOSTOLES URJC"
+    }
+   ]
   }
  },
- "jornada_clasificacion": 3,
+ "jornada_clasificacion": 4,
  "documentos": [
   {
    "tipo": "CALENDARIO DE ENCUENTROS",
@@ -577,6 +707,14 @@
    "fecha_generacion": "2026-11-25T13:54:00",
    "jornada": 3,
    "procesado": "2026-11-29T15:49:06+00:00"
+  },
+  {
+   "tipo": "CLASIFICACIONES",
+   "url": "https://www.mostoles.es/MostolesDeporte/es/campeonatos-municipales-deporte-infantil/futbol-7/clasificaciones-resultados/clasificaciones-resultados-serie-basica.ficheros/1505555-CLASIFICACI%C3%93N%20BENJAMIN%20F-7%20GRUPO%203%20J.4%20TEMP.%2026-27.pdf",
+   "hash": "56c814c3b5487f9fea996421b4771153591defd7763c161439ccb020ccb0cfb9",
+   "fecha_generacion": "2026-12-01T10:44:00",
+   "jornada": 4,
+   "procesado": "2026-12-01T23:14:12+00:00"
   }
  ]
 }
