@@ -6,7 +6,7 @@
  "categoria": "INFANTIL",
  "grupo": "1",
  "temporada": "2026/2027",
- "actualizado": "2026-11-29T15:49:06+00:00",
+ "actualizado": "2026-12-05T01:56:01+00:00",
  "equipos": [
   {
    "clave": "CDE UNION VOLEIBOL EL ALAMO",
@@ -726,6 +726,14 @@
    "fecha_generacion": "2026-11-25T13:41:00",
    "jornada": 3,
    "procesado": "2026-11-29T15:49:06+00:00"
+  },
+  {
+   "tipo": "CLASIFICACIONES",
+   "url": "https://www.mostoles.es/MostolesDeporte/es/campeonatos-municipales-deporte-infantil/voleibol/clasificaciones-resultados/clasificaciones-resultados-serie-basica.ficheros/1506407-CLASIFICACI%C3%93N%20INFANTIL%20MASCULINO%20ABIERTO%20MIXTO%20J.3%20TEMP.%2026-27.pdf",
+   "hash": "f4299765a8e324a608c4badfc7fb2b386158db80de375eef30c4c582bbc59120",
+   "fecha_generacion": "2026-12-01T10:52:00",
+   "jornada": 3,
+   "procesado": "2026-12-05T01:56:01+00:00"
   }
  ]
 }
