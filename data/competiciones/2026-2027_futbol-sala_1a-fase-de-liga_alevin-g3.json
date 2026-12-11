@@ -6,7 +6,7 @@
  "categoria": "ALEVÍN",
  "grupo": "3",
  "temporada": "2026/2027",
- "actualizado": "2026-11-29T15:49:06+00:00",
+ "actualizado": "2026-12-11T09:50:32+00:00",
  "equipos": [
   {
    "clave": "ANTONIO HERNANDEZ",
@@ -595,7 +595,7 @@
      "diferencia": 6,
      "cociente": 2.5,
      "sancion": 0,
-     "progresion": "+1",
+     "progresion": "+2",
      "ganados_3": null,
      "ganados_2": null,
      "perdidos_1": null,
@@ -609,18 +609,18 @@
     {
      "posicion": 3,
      "equipo": "LICEO VILLAFONTANA",
-     "puntos": 4,
-     "jugados": 2,
+     "puntos": 5,
+     "jugados": 3,
      "ganados": 1,
      "empatados": 0,
-     "perdidos": 1,
+     "perdidos": 2,
      "incomparecencias": 0,
-     "tantos_favor": 12,
-     "tantos_contra": 4,
-     "diferencia": 8,
-     "cociente": 3.0,
+     "tantos_favor": 13,
+     "tantos_contra": 8,
+     "diferencia": 5,
+     "cociente": 1.63,
      "sancion": 0,
-     "progresion": "-1",
+     "progresion": "=",
      "ganados_3": null,
      "ganados_2": null,
      "perdidos_1": null,
@@ -633,6 +633,31 @@
     },
     {
      "posicion": 4,
+     "equipo": "ANTONIO HERNANDEZ",
+     "puntos": 4,
+     "jugados": 2,
+     "ganados": 1,
+     "empatados": 0,
+     "perdidos": 1,
+     "incomparecencias": 0,
+     "tantos_favor": 6,
+     "tantos_contra": 7,
+     "diferencia": -1,
+     "cociente": 0.86,
+     "sancion": 0,
+     "progresion": "-2",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "ANTONIO HERNANDEZ"
+    },
+    {
+     "posicion": 5,
      "equipo": "LA VILLA MÓSTOLES \"D\"",
      "puntos": 4,
      "jugados": 2,
@@ -645,7 +670,7 @@
      "diferencia": -2,
      "cociente": 0.83,
      "sancion": 0,
-     "progresion": "+2",
+     "progresion": "+1",
      "ganados_3": null,
      "ganados_2": null,
      "perdidos_1": null,
@@ -657,7 +682,7 @@
      "clave": "LA VILLA MOSTOLES D"
     },
     {
-     "posicion": 5,
+     "posicion": 6,
      "equipo": "PABLO SARASATE-INTERSALA",
      "puntos": 3,
      "jugados": 3,
@@ -680,31 +705,6 @@
      "sets_diferencia": null,
      "sets_cociente": null,
      "clave": "PABLO SARASATE INTERSALA"
-    },
-    {
-     "posicion": 6,
-     "equipo": "ANTONIO HERNANDEZ",
-     "puntos": 1,
-     "jugados": 1,
-     "ganados": 0,
-     "empatados": 0,
-     "perdidos": 1,
-     "incomparecencias": 0,
-     "tantos_favor": 2,
-     "tantos_contra": 6,
-     "diferencia": -4,
-     "cociente": 0.33,
-     "sancion": 0,
-     "progresion": "-1",
-     "ganados_3": null,
-     "ganados_2": null,
-     "perdidos_1": null,
-     "perdidos_0": null,
-     "sets_favor": null,
-     "sets_contra": null,
-     "sets_diferencia": null,
-     "sets_cociente": null,
-     "clave": "ANTONIO HERNANDEZ"
     }
    ]
   }
@@ -726,6 +726,14 @@
    "fecha_generacion": "2026-11-25T14:24:00",
    "jornada": 3,
    "procesado": "2026-11-29T15:43:07+00:00"
+  },
+  {
+   "tipo": "CLASIFICACIONES",
+   "url": "https://www.mostoles.es/MostolesDeporte/es/campeonatos-municipales-deporte-infantil/futbol-sala/clasificaciones-resultados/clasificaciones-resultados-serie-basica.ficheros/1507704-CLASIFICACI%C3%93N%201%C2%AA%20FASE%20CAMPEONATO%20DE%20LIGA%20ALEVIN%20GRUPO%203.%20J.3.pdf",
+   "hash": "7d750e3f05745131920dad7e614bb0ee03af7bdeae44cd5c9736c85b696d1467",
+   "fecha_generacion": "2026-12-10T09:17:00",
+   "jornada": 3,
+   "procesado": "2026-12-11T09:50:32+00:00"
   }
  ]
 }

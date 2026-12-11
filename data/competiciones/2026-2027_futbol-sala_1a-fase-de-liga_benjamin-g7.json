@@ -6,7 +6,7 @@
  "categoria": "BENJAMÍN",
  "grupo": "7",
  "temporada": "2026/2027",
- "actualizado": "2026-11-29T15:49:06+00:00",
+ "actualizado": "2026-12-11T09:50:32+00:00",
  "equipos": [
   {
    "clave": "ANTUSANA",
@@ -726,6 +726,14 @@
    "fecha_generacion": "2026-11-25T14:35:00",
    "jornada": 3,
    "procesado": "2026-11-29T15:49:06+00:00"
+  },
+  {
+   "tipo": "CLASIFICACIONES",
+   "url": "https://www.mostoles.es/MostolesDeporte/es/campeonatos-municipales-deporte-infantil/futbol-sala/clasificaciones-resultados/clasificaciones-resultados-serie-basica.ficheros/1507700-CLASIFICACI%C3%93N%201%C2%AA%20FASE%20CAMPEONATO%20DE%20LIGA%20BENJAMIN%20GRUPO%207.%20J.3.pdf",
+   "hash": "770a1acf55b44b6a5af8db7182e4e29655ad92c35485b5cb70a8f447eea16839",
+   "fecha_generacion": "2026-12-10T09:22:00",
+   "jornada": 3,
+   "procesado": "2026-12-11T09:50:32+00:00"
   }
  ]
 }
