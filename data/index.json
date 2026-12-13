@@ -5,7 +5,7 @@
   "url": "https://www.mostoles.es/MostolesDeporte/es/campeonatos-municipales-deporte-infantil",
   "aviso": "Servicio no oficial, sin relación con el Ayuntamiento de Móstoles. Los resultados y clasificaciones están condicionados a los comités de competición y apelación; la información oficial es la publicada por el Ayuntamiento."
  },
- "actualizado": "2026-12-12T10:13:47+00:00",
+ "actualizado": "2026-12-13T11:02:09+00:00",
  "temporada_actual": "2026/2027",
  "temporadas": [
   "2026/2027",
@@ -475,9 +475,9 @@
    "categoria": "ALEVÍN",
    "grupo": "6",
    "temporada": "2026/2027",
-   "actualizado": "2026-11-29T15:49:06+00:00",
+   "actualizado": "2026-12-13T11:02:09+00:00",
    "num_equipos": 5,
-   "partidos_jugados": 1,
+   "partidos_jugados": 3,
    "partidos_total": 20,
    "archivo": "competiciones/2026-2027_futbol-sala_1a-fase-de-liga_alevin-g6.json"
   },
@@ -813,9 +813,9 @@
    "categoria": "ALEVÍN",
    "grupo": "2",
    "temporada": "2026/2027",
-   "actualizado": "2026-11-29T15:49:06+00:00",
+   "actualizado": "2026-12-13T11:02:09+00:00",
    "num_equipos": 10,
-   "partidos_jugados": 4,
+   "partidos_jugados": 8,
    "partidos_total": 45,
    "archivo": "competiciones/2026-2027_voleibol_1a-fase-de-liga_alevin-g2.json"
   },
