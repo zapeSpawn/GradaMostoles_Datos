@@ -6,7 +6,7 @@
  "categoria": "SENIOR",
  "grupo": null,
  "temporada": "2026/2027",
- "actualizado": "2026-12-01T23:14:12+00:00",
+ "actualizado": "2026-12-15T14:48:55+00:00",
  "equipos": [
   {
    "clave": "ACADEMIA PRISMA FS",
@@ -2145,6 +2145,22 @@
    "fecha_generacion": null,
    "jornada": 7,
    "procesado": "2026-12-01T23:14:12+00:00"
+  },
+  {
+   "tipo": "RESULTADOS",
+   "url": "https://www.mostoles.es/MostolesDeporte/es/campeonatos-municipales-deporte-infantil/futbol-sala/clasificaciones-resultados/clasificaciones-resultados-campeonatos-municipales.ficheros/1508825-RESULTADO%20DIVISI%C3%93N%20DE%20HONOR%20J-7%20TEMP.%2026-27.pdf",
+   "hash": "0b5cf0bbff3303feb8177191fe3666e60dea10cf9ead238d7a5621abe052f9aa",
+   "fecha_generacion": null,
+   "jornada": 7,
+   "procesado": "2026-12-15T14:48:55+00:00"
+  },
+  {
+   "tipo": "CLASIFICACIONES",
+   "url": "https://www.mostoles.es/MostolesDeporte/es/campeonatos-municipales-deporte-infantil/futbol-sala/clasificaciones-resultados/clasificaciones-resultados-campeonatos-municipales.ficheros/1508826-CLASIFICACI%C3%93N%20DIVISI%C3%93N%20DE%20HONOR%20F%C3%9ATBOL%20SALA%20J-7%20TEMP.%2026-27.pdf",
+   "hash": "4fe2e77253bc708faabc040fa8dad47dd11ce129750df8cd7d40562e29168a9e",
+   "fecha_generacion": null,
+   "jornada": 7,
+   "procesado": "2026-12-15T14:48:55+00:00"
   }
  ]
 }
