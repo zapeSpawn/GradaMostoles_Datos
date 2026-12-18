@@ -6,7 +6,7 @@
  "categoria": "ALEVÍN",
  "grupo": "6",
  "temporada": "2026/2027",
- "actualizado": "2026-12-13T11:02:09+00:00",
+ "actualizado": "2026-12-18T18:33:10+00:00",
  "equipos": [
   {
    "clave": "EFS LAS CUMBRES",
@@ -148,11 +148,11 @@
    "fecha": "2026-12-12",
    "hora": "11:00",
    "instalacion": "COLEGIO VILLA DE MÓSTOLES",
-   "goles_local": null,
-   "goles_visitante": null,
+   "goles_local": 4,
+   "goles_visitante": 3,
    "incomparecencia": null,
    "parciales": null,
-   "estado": "programado"
+   "estado": "jugado"
   },
   {
    "id": "j04-efs-las-cumbres-vs-maruja-mallo",
@@ -165,11 +165,11 @@
    "fecha": "2026-12-12",
    "hora": "11:00",
    "instalacion": "COLEGIO LAS CUMBRES",
-   "goles_local": null,
-   "goles_visitante": null,
+   "goles_local": 1,
+   "goles_visitante": 5,
    "incomparecencia": null,
    "parciales": null,
-   "estado": "programado"
+   "estado": "jugado"
   },
   {
    "id": "j05-vfv-vs-efs-las-cumbres",
@@ -688,9 +688,139 @@
      "clave": "EFS LAS CUMBRES"
     }
    ]
+  },
+  "4": {
+   "fecha": "2026-12-12",
+   "filas": [
+    {
+     "posicion": 1,
+     "equipo": "MARUJA MALLO",
+     "puntos": 9,
+     "jugados": 3,
+     "ganados": 3,
+     "empatados": 0,
+     "perdidos": 0,
+     "incomparecencias": 0,
+     "tantos_favor": 9,
+     "tantos_contra": 3,
+     "diferencia": 6,
+     "cociente": 3.0,
+     "sancion": 0,
+     "progresion": "+1",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "MARUJA MALLO"
+    },
+    {
+     "posicion": 2,
+     "equipo": "VFV",
+     "puntos": 7,
+     "jugados": 3,
+     "ganados": 2,
+     "empatados": 0,
+     "perdidos": 1,
+     "incomparecencias": 0,
+     "tantos_favor": 8,
+     "tantos_contra": 3,
+     "diferencia": 5,
+     "cociente": 2.67,
+     "sancion": 0,
+     "progresion": "-1",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "VFV"
+    },
+    {
+     "posicion": 3,
+     "equipo": "INTER VILLA \"B\"",
+     "puntos": 7,
+     "jugados": 3,
+     "ganados": 2,
+     "empatados": 0,
+     "perdidos": 1,
+     "incomparecencias": 0,
+     "tantos_favor": 10,
+     "tantos_contra": 12,
+     "diferencia": -2,
+     "cociente": 0.83,
+     "sancion": 0,
+     "progresion": "+1",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "INTER VILLA B"
+    },
+    {
+     "posicion": 4,
+     "equipo": "MÓST. SUR-M. DELIBES",
+     "puntos": 6,
+     "jugados": 4,
+     "ganados": 1,
+     "empatados": 0,
+     "perdidos": 3,
+     "incomparecencias": 0,
+     "tantos_favor": 10,
+     "tantos_contra": 8,
+     "diferencia": 2,
+     "cociente": 1.25,
+     "sancion": 0,
+     "progresion": "-1",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "MOST SUR M DELIBES"
+    },
+    {
+     "posicion": 5,
+     "equipo": "EFS LAS CUMBRES",
+     "puntos": 1,
+     "jugados": 3,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 2,
+     "incomparecencias": 1,
+     "tantos_favor": 5,
+     "tantos_contra": 16,
+     "diferencia": -11,
+     "cociente": 0.31,
+     "sancion": 1,
+     "progresion": "=",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "EFS LAS CUMBRES"
+    }
+   ]
   }
  },
- "jornada_clasificacion": 3,
+ "jornada_clasificacion": 4,
  "documentos": [
   {
    "tipo": "CALENDARIO DE ENCUENTROS",
@@ -715,6 +845,14 @@
    "fecha_generacion": "2026-12-10T09:18:00",
    "jornada": 3,
    "procesado": "2026-12-13T11:02:09+00:00"
+  },
+  {
+   "tipo": "CLASIFICACIONES",
+   "url": "https://www.mostoles.es/MostolesDeporte/es/campeonatos-municipales-deporte-infantil/futbol-sala/clasificaciones-resultados/clasificaciones-resultados-serie-basica.ficheros/1509361-CLASIFICACI%C3%93N%201%C2%AA%20FASE%20CAMPEONATO%20DE%20LIGA%20ALEVIN%20GRUPO%206.%20J.4.pdf",
+   "hash": "ab2058949a461107448f931f5f2193f981cdc41e8f735e206b48396fbc216b32",
+   "fecha_generacion": "2026-12-17T18:12:00",
+   "jornada": 4,
+   "procesado": "2026-12-18T18:33:10+00:00"
   }
  ]
 }

@@ -6,7 +6,7 @@
  "categoria": "ALEVÍN",
  "grupo": "5",
  "temporada": "2026/2027",
- "actualizado": "2026-12-11T09:50:32+00:00",
+ "actualizado": "2026-12-18T18:33:10+00:00",
  "equipos": [
   {
    "clave": "CDE ANDRES SEGOVIA",
@@ -148,11 +148,11 @@
    "fecha": "2026-12-12",
    "hora": "10:00",
    "instalacion": "COLEGIO VILLA DE MÓSTOLES",
-   "goles_local": null,
-   "goles_visitante": null,
+   "goles_local": 7,
+   "goles_visitante": 4,
    "incomparecencia": null,
    "parciales": null,
-   "estado": "programado"
+   "estado": "jugado"
   },
   {
    "id": "j04-pablo-sorozabal-vs-rafael-alberti",
@@ -165,11 +165,11 @@
    "fecha": "2026-12-12",
    "hora": "12:00",
    "instalacion": "PABLO SOROZABAL",
-   "goles_local": null,
-   "goles_visitante": null,
+   "goles_local": 1,
+   "goles_visitante": 11,
    "incomparecencia": null,
    "parciales": null,
-   "estado": "programado"
+   "estado": "jugado"
   },
   {
    "id": "j05-cde-andres-segovia-vs-pablo-sorozabal",
@@ -558,9 +558,139 @@
      "clave": "PABLO SOROZABAL"
     }
    ]
+  },
+  "4": {
+   "fecha": "2026-12-12",
+   "filas": [
+    {
+     "posicion": 1,
+     "equipo": "INTER VILLA \"C\"",
+     "puntos": 9,
+     "jugados": 3,
+     "ganados": 3,
+     "empatados": 0,
+     "perdidos": 0,
+     "incomparecencias": 0,
+     "tantos_favor": 25,
+     "tantos_contra": 9,
+     "diferencia": 16,
+     "cociente": 2.78,
+     "sancion": 0,
+     "progresion": "+2",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "INTER VILLA C"
+    },
+    {
+     "posicion": 2,
+     "equipo": "LA VILLA MÓSTOLES \"E\"",
+     "puntos": 8,
+     "jugados": 4,
+     "ganados": 2,
+     "empatados": 0,
+     "perdidos": 2,
+     "incomparecencias": 0,
+     "tantos_favor": 23,
+     "tantos_contra": 14,
+     "diferencia": 9,
+     "cociente": 1.64,
+     "sancion": 0,
+     "progresion": "=",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "LA VILLA MOSTOLES E"
+    },
+    {
+     "posicion": 3,
+     "equipo": "CDE ANDRÉS SEGOVIA",
+     "puntos": 7,
+     "jugados": 3,
+     "ganados": 2,
+     "empatados": 0,
+     "perdidos": 1,
+     "incomparecencias": 0,
+     "tantos_favor": 18,
+     "tantos_contra": 14,
+     "diferencia": 4,
+     "cociente": 1.29,
+     "sancion": 0,
+     "progresion": "-2",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "CDE ANDRES SEGOVIA"
+    },
+    {
+     "posicion": 4,
+     "equipo": "RAFAEL ALBERTI",
+     "puntos": 5,
+     "jugados": 3,
+     "ganados": 1,
+     "empatados": 0,
+     "perdidos": 2,
+     "incomparecencias": 0,
+     "tantos_favor": 13,
+     "tantos_contra": 12,
+     "diferencia": 1,
+     "cociente": 1.08,
+     "sancion": 0,
+     "progresion": "=",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "RAFAEL ALBERTI"
+    },
+    {
+     "posicion": 5,
+     "equipo": "PABLO SOROZABAL",
+     "puntos": 3,
+     "jugados": 3,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 3,
+     "incomparecencias": 0,
+     "tantos_favor": 2,
+     "tantos_contra": 32,
+     "diferencia": -30,
+     "cociente": 0.06,
+     "sancion": 0,
+     "progresion": "=",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "PABLO SOROZABAL"
+    }
+   ]
   }
  },
- "jornada_clasificacion": 3,
+ "jornada_clasificacion": 4,
  "documentos": [
   {
    "tipo": "CALENDARIO DE ENCUENTROS",
@@ -585,6 +715,14 @@
    "fecha_generacion": "2026-12-10T09:18:00",
    "jornada": 3,
    "procesado": "2026-12-11T09:50:32+00:00"
+  },
+  {
+   "tipo": "CLASIFICACIONES",
+   "url": "https://www.mostoles.es/MostolesDeporte/es/campeonatos-municipales-deporte-infantil/futbol-sala/clasificaciones-resultados/clasificaciones-resultados-serie-basica.ficheros/1509360-CLASIFICACI%C3%93N%201%C2%AA%20FASE%20CAMPEONATO%20DE%20LIGA%20ALEVIN%20GRUPO%205.%20J.4.pdf",
+   "hash": "46978a4fb88e2d01c28f0d31e0f8e3a8023cf276c526b22ee146b0241a2e8379",
+   "fecha_generacion": "2026-12-17T18:10:00",
+   "jornada": 4,
+   "procesado": "2026-12-18T18:33:10+00:00"
   }
  ]
 }

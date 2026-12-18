@@ -6,7 +6,7 @@
  "categoria": "BENJAMÍN",
  "grupo": "6",
  "temporada": "2026/2027",
- "actualizado": "2026-12-11T09:50:32+00:00",
+ "actualizado": "2026-12-18T18:33:10+00:00",
  "equipos": [
   {
    "clave": "CDE ANDRES SEGOVIA B",
@@ -148,11 +148,11 @@
    "fecha": "2026-12-12",
    "hora": "12:00",
    "instalacion": "COLEGIO LAS CUMBRES",
-   "goles_local": null,
-   "goles_visitante": null,
+   "goles_local": 0,
+   "goles_visitante": 8,
    "incomparecencia": null,
    "parciales": null,
-   "estado": "programado"
+   "estado": "jugado"
   },
   {
    "id": "j04-la-villa-mostoles-d-vs-cde-andres-segovia-b",
@@ -165,11 +165,11 @@
    "fecha": "2026-12-12",
    "hora": "10:00",
    "instalacion": "VILLAFONTANA PISTA 2",
-   "goles_local": null,
-   "goles_visitante": null,
+   "goles_local": 1,
+   "goles_visitante": 7,
    "incomparecencia": null,
    "parciales": null,
-   "estado": "programado"
+   "estado": "jugado"
   },
   {
    "id": "j05-rosalia-de-castro-b-vs-la-villa-mostoles-d",
@@ -558,9 +558,139 @@
      "clave": "CDE ANDRES SEGOVIA B"
     }
    ]
+  },
+  "4": {
+   "fecha": "2026-12-12",
+   "filas": [
+    {
+     "posicion": 1,
+     "equipo": "INTER VILLA \"C\"",
+     "puntos": 12,
+     "jugados": 4,
+     "ganados": 4,
+     "empatados": 0,
+     "perdidos": 0,
+     "incomparecencias": 0,
+     "tantos_favor": 25,
+     "tantos_contra": 7,
+     "diferencia": 18,
+     "cociente": 3.57,
+     "sancion": 0,
+     "progresion": "=",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "INTER VILLA C"
+    },
+    {
+     "posicion": 2,
+     "equipo": "LA VILLA MÓSTOLES \"D\"",
+     "puntos": 5,
+     "jugados": 3,
+     "ganados": 1,
+     "empatados": 0,
+     "perdidos": 2,
+     "incomparecencias": 0,
+     "tantos_favor": 12,
+     "tantos_contra": 12,
+     "diferencia": 0,
+     "cociente": 1.0,
+     "sancion": 0,
+     "progresion": "=",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "LA VILLA MOSTOLES D"
+    },
+    {
+     "posicion": 3,
+     "equipo": "EFS LAS CUMBRES",
+     "puntos": 3,
+     "jugados": 3,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 3,
+     "incomparecencias": 0,
+     "tantos_favor": 2,
+     "tantos_contra": 22,
+     "diferencia": -20,
+     "cociente": 0.09,
+     "sancion": 0,
+     "progresion": "=",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "EFS LAS CUMBRES"
+    },
+    {
+     "posicion": 4,
+     "equipo": "ROSALÍA DE CASTRO \"B\"",
+     "puntos": 2,
+     "jugados": 2,
+     "ganados": 1,
+     "empatados": 0,
+     "perdidos": 1,
+     "incomparecencias": 0,
+     "tantos_favor": 9,
+     "tantos_contra": 7,
+     "diferencia": 2,
+     "cociente": 1.29,
+     "sancion": 2,
+     "progresion": "=",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "ROSALIA DE CASTRO B"
+    },
+    {
+     "posicion": 5,
+     "equipo": "CDE ANDRÉS SEGOVIA \"B\"",
+     "puntos": 2,
+     "jugados": 2,
+     "ganados": 1,
+     "empatados": 0,
+     "perdidos": 1,
+     "incomparecencias": 0,
+     "tantos_favor": 8,
+     "tantos_contra": 8,
+     "diferencia": 0,
+     "cociente": 1.0,
+     "sancion": 2,
+     "progresion": "=",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "CDE ANDRES SEGOVIA B"
+    }
+   ]
   }
  },
- "jornada_clasificacion": 3,
+ "jornada_clasificacion": 4,
  "documentos": [
   {
    "tipo": "CALENDARIO DE ENCUENTROS",
@@ -585,6 +715,14 @@
    "fecha_generacion": "2026-12-10T09:21:00",
    "jornada": 3,
    "procesado": "2026-12-11T09:50:32+00:00"
+  },
+  {
+   "tipo": "CLASIFICACIONES",
+   "url": "https://www.mostoles.es/MostolesDeporte/es/campeonatos-municipales-deporte-infantil/futbol-sala/clasificaciones-resultados/clasificaciones-resultados-serie-basica.ficheros/1509353-CLASIFICACI%C3%93N%201%C2%AA%20FASE%20CAMPEONATO%20DE%20LIGA%20BENJAMIN%20GRUPO%206.%20J.4.pdf",
+   "hash": "b7cce8b2ee693814daa2b19c7c2585b5bc14e976c36f77f3531a8c63b6285289",
+   "fecha_generacion": "2026-12-17T18:18:00",
+   "jornada": 4,
+   "procesado": "2026-12-18T18:33:10+00:00"
   }
  ]
 }

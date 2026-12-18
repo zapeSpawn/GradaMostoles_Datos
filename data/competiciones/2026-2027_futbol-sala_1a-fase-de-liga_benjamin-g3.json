@@ -6,7 +6,7 @@
  "categoria": "BENJAMÍN",
  "grupo": "3",
  "temporada": "2026/2027",
- "actualizado": "2026-12-11T09:50:32+00:00",
+ "actualizado": "2026-12-18T18:33:10+00:00",
  "equipos": [
   {
    "clave": "CIUDAD DE ROMA INTERSALA A",
@@ -148,11 +148,11 @@
    "fecha": "2026-12-12",
    "hora": "11:00",
    "instalacion": "CIUDAD DE ROMA",
-   "goles_local": null,
-   "goles_visitante": null,
+   "goles_local": 0,
+   "goles_visitante": 8,
    "incomparecencia": null,
    "parciales": null,
-   "estado": "programado"
+   "estado": "jugado"
   },
   {
    "id": "j04-federico-garcia-lorca-vs-constelaciones-mostoles",
@@ -165,11 +165,11 @@
    "fecha": "2026-12-12",
    "hora": "11:00",
    "instalacion": "FEDERICO GARCIA LORCA",
-   "goles_local": null,
-   "goles_visitante": null,
+   "goles_local": 1,
+   "goles_visitante": 7,
    "incomparecencia": null,
    "parciales": null,
-   "estado": "programado"
+   "estado": "jugado"
   },
   {
    "id": "j05-most-sur-fs-m-delibes-b-vs-federico-garcia-lorca",
@@ -688,9 +688,139 @@
      "clave": "CONSTELACIONES MOSTOLES"
     }
    ]
+  },
+  "4": {
+   "fecha": "2026-12-12",
+   "filas": [
+    {
+     "posicion": 1,
+     "equipo": "LA VILLA MÓSTOLES \"C\"",
+     "puntos": 12,
+     "jugados": 4,
+     "ganados": 4,
+     "empatados": 0,
+     "perdidos": 0,
+     "incomparecencias": 0,
+     "tantos_favor": 27,
+     "tantos_contra": 5,
+     "diferencia": 22,
+     "cociente": 5.4,
+     "sancion": 0,
+     "progresion": "=",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "LA VILLA MOSTOLES C"
+    },
+    {
+     "posicion": 2,
+     "equipo": "MÓST.SUR FS-M. DELIBES \"B\"",
+     "puntos": 7,
+     "jugados": 3,
+     "ganados": 2,
+     "empatados": 0,
+     "perdidos": 1,
+     "incomparecencias": 0,
+     "tantos_favor": 19,
+     "tantos_contra": 5,
+     "diferencia": 14,
+     "cociente": 3.8,
+     "sancion": 0,
+     "progresion": "=",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "MOST SUR FS M DELIBES B"
+    },
+    {
+     "posicion": 3,
+     "equipo": "CONSTELACIONES MÓSTOLES",
+     "puntos": 5,
+     "jugados": 3,
+     "ganados": 1,
+     "empatados": 0,
+     "perdidos": 2,
+     "incomparecencias": 0,
+     "tantos_favor": 7,
+     "tantos_contra": 17,
+     "diferencia": -10,
+     "cociente": 0.41,
+     "sancion": 0,
+     "progresion": "+2",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "CONSTELACIONES MOSTOLES"
+    },
+    {
+     "posicion": 4,
+     "equipo": "FEDERICO GARCÍA LORCA",
+     "puntos": 4,
+     "jugados": 3,
+     "ganados": 0,
+     "empatados": 1,
+     "perdidos": 2,
+     "incomparecencias": 0,
+     "tantos_favor": 7,
+     "tantos_contra": 17,
+     "diferencia": -10,
+     "cociente": 0.41,
+     "sancion": 0,
+     "progresion": "-1",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "FEDERICO GARCIA LORCA"
+    },
+    {
+     "posicion": 5,
+     "equipo": "CIUDAD DE ROMA-INTERSALA \"A\"",
+     "puntos": 4,
+     "jugados": 3,
+     "ganados": 0,
+     "empatados": 1,
+     "perdidos": 2,
+     "incomparecencias": 0,
+     "tantos_favor": 4,
+     "tantos_contra": 20,
+     "diferencia": -16,
+     "cociente": 0.2,
+     "sancion": 0,
+     "progresion": "-1",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "CIUDAD DE ROMA INTERSALA A"
+    }
+   ]
   }
  },
- "jornada_clasificacion": 3,
+ "jornada_clasificacion": 4,
  "documentos": [
   {
    "tipo": "CALENDARIO DE ENCUENTROS",
@@ -715,6 +845,14 @@
    "fecha_generacion": "2026-12-10T09:20:00",
    "jornada": 3,
    "procesado": "2026-12-11T09:50:32+00:00"
+  },
+  {
+   "tipo": "CLASIFICACIONES",
+   "url": "https://www.mostoles.es/MostolesDeporte/es/campeonatos-municipales-deporte-infantil/futbol-sala/clasificaciones-resultados/clasificaciones-resultados-serie-basica.ficheros/1509350-CLASIFICACI%C3%93N%201%C2%AA%20FASE%20CAMPEONATO%20DE%20LIGA%20BENJAMIN%20GRUPO%203.%20J.4.pdf",
+   "hash": "6da5ba28cbfa0c1fd05e305aa263938fd460ba24dba584f4c9394ee2052d8ff3",
+   "fecha_generacion": "2026-12-17T18:15:00",
+   "jornada": 4,
+   "procesado": "2026-12-18T18:33:10+00:00"
   }
  ]
 }

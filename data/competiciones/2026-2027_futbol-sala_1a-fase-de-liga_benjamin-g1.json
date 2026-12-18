@@ -6,7 +6,7 @@
  "categoria": "BENJAMÍN",
  "grupo": "1",
  "temporada": "2026/2027",
- "actualizado": "2026-12-11T09:50:32+00:00",
+ "actualizado": "2026-12-18T18:33:10+00:00",
  "equipos": [
   {
    "clave": "CDE ANDRES SEGOVIA C",
@@ -148,11 +148,11 @@
    "fecha": "2026-12-12",
    "hora": "12:00",
    "instalacion": "PISTA VILLAEUROPA",
-   "goles_local": null,
-   "goles_visitante": null,
+   "goles_local": 0,
+   "goles_visitante": 8,
    "incomparecencia": null,
    "parciales": null,
-   "estado": "programado"
+   "estado": "jugado"
   },
   {
    "id": "j04-cde-andres-segovia-c-vs-ciudad-de-roma-intersala-b",
@@ -165,11 +165,11 @@
    "fecha": "2026-12-12",
    "hora": "12:00",
    "instalacion": "ANDRES SEGOVIA",
-   "goles_local": null,
-   "goles_visitante": null,
+   "goles_local": 8,
+   "goles_visitante": 0,
    "incomparecencia": null,
    "parciales": null,
-   "estado": "programado"
+   "estado": "jugado"
   },
   {
    "id": "j05-most-sur-fs-m-delibes-a-vs-cde-andres-segovia-c",
@@ -688,9 +688,139 @@
      "clave": "CIUDAD DE ROMA INTERSALA B"
     }
    ]
+  },
+  "4": {
+   "fecha": "2026-12-12",
+   "filas": [
+    {
+     "posicion": 1,
+     "equipo": "MÓST.SUR FS-M. DELIBES \"A\"",
+     "puntos": 9,
+     "jugados": 3,
+     "ganados": 3,
+     "empatados": 0,
+     "perdidos": 0,
+     "incomparecencias": 0,
+     "tantos_favor": 22,
+     "tantos_contra": 2,
+     "diferencia": 20,
+     "cociente": 11.0,
+     "sancion": 0,
+     "progresion": "=",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "MOST SUR FS M DELIBES A"
+    },
+    {
+     "posicion": 2,
+     "equipo": "INTER VILLA \"A\"",
+     "puntos": 9,
+     "jugados": 4,
+     "ganados": 2,
+     "empatados": 1,
+     "perdidos": 1,
+     "incomparecencias": 0,
+     "tantos_favor": 20,
+     "tantos_contra": 12,
+     "diferencia": 8,
+     "cociente": 1.67,
+     "sancion": 0,
+     "progresion": "=",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "INTER VILLA A"
+    },
+    {
+     "posicion": 3,
+     "equipo": "CDE ANDRÉS SEGOVIA \"C\"",
+     "puntos": 8,
+     "jugados": 3,
+     "ganados": 2,
+     "empatados": 1,
+     "perdidos": 0,
+     "incomparecencias": 0,
+     "tantos_favor": 18,
+     "tantos_contra": 6,
+     "diferencia": 12,
+     "cociente": 3.0,
+     "sancion": 0,
+     "progresion": "=",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "CDE ANDRES SEGOVIA C"
+    },
+    {
+     "posicion": 4,
+     "equipo": "LA VILLA MÓSTOLES \"B\"",
+     "puntos": 3,
+     "jugados": 3,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 3,
+     "incomparecencias": 0,
+     "tantos_favor": 3,
+     "tantos_contra": 21,
+     "diferencia": -18,
+     "cociente": 0.14,
+     "sancion": 0,
+     "progresion": "=",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "LA VILLA MOSTOLES B"
+    },
+    {
+     "posicion": 5,
+     "equipo": "CIUDAD DE ROMA-INTERSALA \"B\"",
+     "puntos": 3,
+     "jugados": 3,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 3,
+     "incomparecencias": 0,
+     "tantos_favor": 1,
+     "tantos_contra": 23,
+     "diferencia": -22,
+     "cociente": 0.04,
+     "sancion": 0,
+     "progresion": "=",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "CIUDAD DE ROMA INTERSALA B"
+    }
+   ]
   }
  },
- "jornada_clasificacion": 3,
+ "jornada_clasificacion": 4,
  "documentos": [
   {
    "tipo": "CALENDARIO DE ENCUENTROS",
@@ -715,6 +845,14 @@
    "fecha_generacion": "2026-12-10T09:19:00",
    "jornada": 3,
    "procesado": "2026-12-11T09:50:32+00:00"
+  },
+  {
+   "tipo": "CLASIFICACIONES",
+   "url": "https://www.mostoles.es/MostolesDeporte/es/campeonatos-municipales-deporte-infantil/futbol-sala/clasificaciones-resultados/clasificaciones-resultados-serie-basica.ficheros/1509348-CLASIFICACI%C3%93N%201%C2%AA%20FASE%20CAMPEONATO%20DE%20LIGA%20BENJAMIN%20GRUPO%201.%20J.4.pdf",
+   "hash": "b50e9cfa5f47ab75fd9aa06b0350d4f5727911074066424e86370aa074eea21e",
+   "fecha_generacion": "2026-12-17T18:13:00",
+   "jornada": 4,
+   "procesado": "2026-12-18T18:33:10+00:00"
   }
  ]
 }

@@ -6,7 +6,7 @@
  "categoria": "ALEVÍN",
  "grupo": "4",
  "temporada": "2026/2027",
- "actualizado": "2026-12-11T09:50:32+00:00",
+ "actualizado": "2026-12-18T18:33:10+00:00",
  "equipos": [
   {
    "clave": "CCD IVIASA",
@@ -148,11 +148,11 @@
    "fecha": "2026-12-12",
    "hora": "12:00",
    "instalacion": "COLEGIO VILLA DE MÓSTOLES",
-   "goles_local": null,
-   "goles_visitante": null,
+   "goles_local": 6,
+   "goles_visitante": 1,
    "incomparecencia": null,
    "parciales": null,
-   "estado": "programado"
+   "estado": "jugado"
   },
   {
    "id": "j04-most-sur-leon-felipe-vs-j-besteiro-intersala-a",
@@ -165,11 +165,11 @@
    "fecha": "2026-12-12",
    "hora": "11:00",
    "instalacion": "LEON FELIPE",
-   "goles_local": null,
-   "goles_visitante": null,
+   "goles_local": 1,
+   "goles_visitante": 11,
    "incomparecencia": null,
    "parciales": null,
-   "estado": "programado"
+   "estado": "jugado"
   },
   {
    "id": "j05-ccd-iviasa-vs-most-sur-leon-felipe",
@@ -558,9 +558,139 @@
      "clave": "MOST SUR LEON FELIPE"
     }
    ]
+  },
+  "4": {
+   "fecha": "2026-12-12",
+   "filas": [
+    {
+     "posicion": 1,
+     "equipo": "MRB MÓSTOLES FS",
+     "puntos": 10,
+     "jugados": 4,
+     "ganados": 3,
+     "empatados": 0,
+     "perdidos": 1,
+     "incomparecencias": 0,
+     "tantos_favor": 21,
+     "tantos_contra": 14,
+     "diferencia": 7,
+     "cociente": 1.5,
+     "sancion": 0,
+     "progresion": "=",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "MRB MOSTOLES FS"
+    },
+    {
+     "posicion": 2,
+     "equipo": "INTER VILLA \"A\"",
+     "puntos": 9,
+     "jugados": 3,
+     "ganados": 3,
+     "empatados": 0,
+     "perdidos": 0,
+     "incomparecencias": 0,
+     "tantos_favor": 23,
+     "tantos_contra": 2,
+     "diferencia": 21,
+     "cociente": 11.5,
+     "sancion": 0,
+     "progresion": "=",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "INTER VILLA A"
+    },
+    {
+     "posicion": 3,
+     "equipo": "J.BESTEIRO-INTERSALA \"A\"",
+     "puntos": 6,
+     "jugados": 3,
+     "ganados": 1,
+     "empatados": 1,
+     "perdidos": 1,
+     "incomparecencias": 0,
+     "tantos_favor": 13,
+     "tantos_contra": 4,
+     "diferencia": 9,
+     "cociente": 3.25,
+     "sancion": 0,
+     "progresion": "+1",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "J BESTEIRO INTERSALA A"
+    },
+    {
+     "posicion": 4,
+     "equipo": "CCD IVIASA",
+     "puntos": 4,
+     "jugados": 3,
+     "ganados": 0,
+     "empatados": 1,
+     "perdidos": 2,
+     "incomparecencias": 0,
+     "tantos_favor": 7,
+     "tantos_contra": 14,
+     "diferencia": -7,
+     "cociente": 0.5,
+     "sancion": 0,
+     "progresion": "-1",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "CCD IVIASA"
+    },
+    {
+     "posicion": 5,
+     "equipo": "MÓST. SUR-LEÓN FELIPE",
+     "puntos": 3,
+     "jugados": 3,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 3,
+     "incomparecencias": 0,
+     "tantos_favor": 1,
+     "tantos_contra": 31,
+     "diferencia": -30,
+     "cociente": 0.03,
+     "sancion": 0,
+     "progresion": "=",
+     "ganados_3": null,
+     "ganados_2": null,
+     "perdidos_1": null,
+     "perdidos_0": null,
+     "sets_favor": null,
+     "sets_contra": null,
+     "sets_diferencia": null,
+     "sets_cociente": null,
+     "clave": "MOST SUR LEON FELIPE"
+    }
+   ]
   }
  },
- "jornada_clasificacion": 3,
+ "jornada_clasificacion": 4,
  "documentos": [
   {
    "tipo": "CALENDARIO DE ENCUENTROS",
@@ -585,6 +715,14 @@
    "fecha_generacion": "2026-12-10T09:17:00",
    "jornada": 3,
    "procesado": "2026-12-11T09:50:32+00:00"
+  },
+  {
+   "tipo": "CLASIFICACIONES",
+   "url": "https://www.mostoles.es/MostolesDeporte/es/campeonatos-municipales-deporte-infantil/futbol-sala/clasificaciones-resultados/clasificaciones-resultados-serie-basica.ficheros/1509359-CLASIFICACI%C3%93N%201%C2%AA%20FASE%20CAMPEONATO%20DE%20LIGA%20ALEVIN%20GRUPO%204.%20J.4.pdf",
+   "hash": "43a53ffa5faca752b60f0860edfdaf0a0c3324e4323999a3fef4c72e00131b16",
+   "fecha_generacion": "2026-12-17T18:10:00",
+   "jornada": 4,
+   "procesado": "2026-12-18T18:33:10+00:00"
   }
  ]
 }
