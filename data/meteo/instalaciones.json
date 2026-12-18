@@ -1,0 +1,1128 @@
+{
+ "version": 1,
+ "actualizado": "2026-12-18T18:00:00Z",
+ "nota": "Catálogo de instalaciones. Investigación del 18/12/2026 con fuentes públicas (web municipal MostolesDeporte, OpenStreetMap/Nominatim, webs de los centros). Lo no verificado queda como desconocido; ver verificacion, fuentes y notas de cada entrada y docs/meteo/INSTALACIONES.md. Para añadir una instalación o un nombre nuevo del calendario basta con editar este archivo.",
+ "municipio": {
+  "nombre": "Móstoles",
+  "lat": 40.32385,
+  "lon": -3.86492,
+  "fuente": "Nominatim/OpenStreetMap relation/340288 (centro del municipio)"
+ },
+ "fuentes_generales": [
+  "https://www.mostoles.es/MostolesDeporte/es/instalaciones-plazas-libres-solicitud-espacios/directorio-instalaciones",
+  "https://www.mostoles.es/MostolesDeporte/es/instalaciones-plazas-libres-solicitud-espacios/directorio-instalaciones/pabellones-municipales-deportivos-m3",
+  "https://www.mostoles.es/MostolesDeporte/es/campeonatos-municipales-deporte-infantil",
+  "https://nominatim.openstreetmap.org/ (datos © OpenStreetMap contributors, ODbL 1.0)",
+  "https://www.educa.madrid.org/ (webs de centros enlazadas desde OSM)"
+ ],
+ "instalaciones": [
+  {
+   "id": "iker-casillas-campo-1",
+   "nombre": "Campos Municipales Iker Casillas - Campo 1",
+   "recinto": "Campos Municipales de Íker Casillas",
+   "pista": "Campo 1 (zonas A y B en fútbol 7)",
+   "direccion": "Avenida Iker Casillas, s/n, 28935 Móstoles",
+   "lat": 40.32722,
+   "lon": -3.89408,
+   "fuente_coordenadas": "OSM way/167254134 'Campos de fútbol Iker Casillas' (centroide del recinto, no del campo 1)",
+   "tipo": "exterior",
+   "superficie": "cesped_artificial",
+   "exposicion": "alta",
+   "verificacion": {
+    "coordenadas": "aproximada",
+    "tipo": "inferido_del_nombre",
+    "superficie": "verificada"
+   },
+   "alias": [
+    "IKER CAMPO 1 ZONA \"A\"",
+    "IKER CAMPO 1 ZONA \"B\"",
+    "Iker Casillas Nº 1",
+    "Iker Casillas Nº 1 Zona A",
+    "Iker Casillas Nº 1 Zona B"
+   ],
+   "fuentes": [
+    "https://www.mostoles.es/MostolesDeporte/es/instalaciones-plazas-libres-solicitud-espacios/directorio-instalaciones/campos-municipales-iker-casillas",
+    "https://nominatim.openstreetmap.org/lookup?osm_ids=W167254134&format=json",
+    "https://vivirediciones.es/?p=73808"
+   ],
+   "notas": "La web municipal indica '5 Campos de Fútbol Hierba Artificial' (verifica superficie para los 5 campos), pero no numera los campos ni da su posición individual. Coordenadas = centroide del recinto (los campos están a pocos cientos de metros). Tipo 'exterior': ninguna fuente dice expresamente 'descubierto'; se deduce de que son campos de fútbol 7/11 de hierba artificial con focos (vivirediciones, 2021). Que 'Nº 1' sin prefijo corresponda a Iker Casillas se basa en la lista facilitada."
+  },
+  {
+   "id": "iker-casillas-campo-2",
+   "nombre": "Campos Municipales Iker Casillas - Campo 2",
+   "recinto": "Campos Municipales de Íker Casillas",
+   "pista": "Campo 2 (zonas A y B en fútbol 7)",
+   "direccion": "Avenida Iker Casillas, s/n, 28935 Móstoles",
+   "lat": 40.32722,
+   "lon": -3.89408,
+   "fuente_coordenadas": "OSM way/167254134 (centroide del recinto)",
+   "tipo": "exterior",
+   "superficie": "cesped_artificial",
+   "exposicion": "alta",
+   "verificacion": {
+    "coordenadas": "aproximada",
+    "tipo": "inferido_del_nombre",
+    "superficie": "verificada"
+   },
+   "alias": [
+    "IKER CAMPO 2 ZONA \"A\"",
+    "IKER CAMPO 2 ZONA \"B\"",
+    "IKER CASILLAS CAMPO 2 ZONA A",
+    "IKER CASILLAS CAMPO 2 ZONA B",
+    "Iker Casillas Nº 2",
+    "Iker Casillas Nº 2 Zona A",
+    "Iker Casillas Nº 2 Zona B"
+   ],
+   "fuentes": [
+    "https://www.mostoles.es/MostolesDeporte/es/instalaciones-plazas-libres-solicitud-espacios/directorio-instalaciones/campos-municipales-iker-casillas"
+   ],
+   "notas": "Igual que campo 1. Coordenadas del recinto, no del campo."
+  },
+  {
+   "id": "iker-casillas-campo-3",
+   "nombre": "Campos Municipales Iker Casillas - Campo 3",
+   "recinto": "Campos Municipales de Íker Casillas",
+   "pista": "Campo 3",
+   "direccion": "Avenida Iker Casillas, s/n, 28935 Móstoles",
+   "lat": 40.32722,
+   "lon": -3.89408,
+   "fuente_coordenadas": "OSM way/167254134 (centroide del recinto)",
+   "tipo": "exterior",
+   "superficie": "cesped_artificial",
+   "exposicion": "alta",
+   "verificacion": {
+    "coordenadas": "aproximada",
+    "tipo": "inferido_del_nombre",
+    "superficie": "verificada"
+   },
+   "alias": [
+    "Iker Casillas Nº 3"
+   ],
+   "fuentes": [
+    "https://www.mostoles.es/MostolesDeporte/es/instalaciones-plazas-libres-solicitud-espacios/directorio-instalaciones/campos-municipales-iker-casillas"
+   ],
+   "notas": "Igual que campo 1."
+  },
+  {
+   "id": "iker-casillas-campo-4",
+   "nombre": "Campos Municipales Iker Casillas - Campo 4",
+   "recinto": "Campos Municipales de Íker Casillas",
+   "pista": "Campo 4 (zonas A y B en fútbol 7)",
+   "direccion": "Avenida Iker Casillas, s/n, 28935 Móstoles",
+   "lat": 40.32722,
+   "lon": -3.89408,
+   "fuente_coordenadas": "OSM way/167254134 (centroide del recinto)",
+   "tipo": "exterior",
+   "superficie": "cesped_artificial",
+   "exposicion": "alta",
+   "verificacion": {
+    "coordenadas": "aproximada",
+    "tipo": "inferido_del_nombre",
+    "superficie": "verificada"
+   },
+   "alias": [
+    "Iker Casillas Nº 4 Zona A",
+    "Iker Casillas Nº 4 Zona B"
+   ],
+   "fuentes": [
+    "https://www.mostoles.es/MostolesDeporte/es/instalaciones-plazas-libres-solicitud-espacios/directorio-instalaciones/campos-municipales-iker-casillas"
+   ],
+   "notas": "Igual que campo 1."
+  },
+  {
+   "id": "iker-casillas-campo-5",
+   "nombre": "Campos Municipales Iker Casillas - Campo 5",
+   "recinto": "Campos Municipales de Íker Casillas",
+   "pista": "Campo 5",
+   "direccion": "Avenida Iker Casillas, s/n, 28935 Móstoles",
+   "lat": 40.32722,
+   "lon": -3.89408,
+   "fuente_coordenadas": "OSM way/167254134 (centroide del recinto)",
+   "tipo": "exterior",
+   "superficie": "cesped_artificial",
+   "exposicion": "alta",
+   "verificacion": {
+    "coordenadas": "aproximada",
+    "tipo": "inferido_del_nombre",
+    "superficie": "verificada"
+   },
+   "alias": [
+    "Iker Casillas Nº 5"
+   ],
+   "fuentes": [
+    "https://www.mostoles.es/MostolesDeporte/es/instalaciones-plazas-libres-solicitud-espacios/directorio-instalaciones/campos-municipales-iker-casillas"
+   ],
+   "notas": "Igual que campo 1. La web oficial cita exactamente 5 campos, coherente con Nº 1 a Nº 5."
+  },
+  {
+   "id": "polideportivo-rosales-pabellon",
+   "nombre": "Pabellón del Polideportivo Municipal Los Rosales",
+   "recinto": "Polideportivo Municipal Los Rosales",
+   "pista": "Pabellón cubierto (zonas A, B y C)",
+   "direccion": "Calle Lilas, s/n, Móstoles",
+   "lat": 40.33941,
+   "lon": -3.86288,
+   "fuente_coordenadas": "OSM way/269071119 'Los rosales' (leisure=sports_centre, junto a Calle Dalia); centroide del recinto",
+   "tipo": "pabellon_cerrado",
+   "superficie": "desconocida",
+   "exposicion": "baja",
+   "verificacion": {
+    "coordenadas": "verificada",
+    "tipo": "verificado",
+    "superficie": "desconocida"
+   },
+   "alias": [
+    "PABELLÓN ROSALES ZONA A",
+    "PABELLÓN ROSALES ZONA B",
+    "PABELLÓN ROSALES ZONA C"
+   ],
+   "fuentes": [
+    "https://www.mostoles.es/MostolesDeporte/es/instalaciones-plazas-libres-solicitud-espacios/directorio-instalaciones/polideportivo-municipal-rosales",
+    "https://nominatim.openstreetmap.org/lookup?osm_ids=W269071119&format=json"
+   ],
+   "notas": "La web municipal lista: 'Pabellón cubierto', 'Sala Boulder', 'Rocódromo'. No hay pistas exteriores listadas, por lo que las zonas A/B/C son del pabellón cubierto. Superficie no publicada. Coordenadas: objeto OSM del recinto, no del pabellón."
+  },
+  {
+   "id": "polideportivo-villafontana-pabellon",
+   "nombre": "Pabellón del Polideportivo Municipal Villafontana",
+   "recinto": "Polideportivo Municipal Villafontana",
+   "pista": "Pabellón cubierto",
+   "direccion": "Calle Hermanos Pinzón, 18, Móstoles",
+   "lat": 40.32166,
+   "lon": -3.85158,
+   "fuente_coordenadas": "OSM way/29356641 'Polideportivo Municipal Villafontana' (centroide del recinto). Dentro/junto al recinto OSM tiene way/285480100 'Pabellón Eva Manguán' (leisure=sports_hall) en 40.32223,-3.85221",
+   "tipo": "pabellon_cerrado",
+   "superficie": "desconocida",
+   "exposicion": "baja",
+   "verificacion": {
+    "coordenadas": "verificada",
+    "tipo": "verificado",
+    "superficie": "desconocida"
+   },
+   "alias": [
+    "Pabellon Villafontana"
+   ],
+   "fuentes": [
+    "https://www.mostoles.es/MostolesDeporte/es/instalaciones-plazas-libres-solicitud-espacios/directorio-instalaciones/polideportivo-municipal-villafontana",
+    "https://nominatim.openstreetmap.org/lookup?osm_ids=W29356641&format=json",
+    "https://nominatim.openstreetmap.org/lookup?osm_ids=W285480100&format=json"
+   ],
+   "notas": "Web municipal: '3 piscinas de verano', 'Pabellón cubierto', 'Sala de entrenamiento funcional', 'Tatami', '2 Pistas exteriores polivalentes', '8 pistas de tenis'. No confirmado que el pabellón sea el 'Pabellón Eva Manguán' de OSM. OJO: existe otro objeto OSM 'Polideportivo Villafontana' (way/32012385, Villafontana I, access=private) que NO es el municipal."
+  },
+  {
+   "id": "polideportivo-villafontana-pistas-1-2",
+   "nombre": "Villafontana Pista 1 / Pista 2",
+   "recinto": "Probablemente Polideportivo Municipal Villafontana (no confirmado)",
+   "pista": "Pista 1 / Pista 2",
+   "direccion": "Calle Hermanos Pinzón, 18, Móstoles (si se confirma el recinto)",
+   "lat": 40.32166,
+   "lon": -3.85158,
+   "fuente_coordenadas": "OSM way/29356641 (centroide del Polideportivo Municipal Villafontana)",
+   "tipo": "desconocido",
+   "superficie": "desconocida",
+   "exposicion": "desconocida",
+   "verificacion": {
+    "coordenadas": "aproximada",
+    "tipo": "desconocido",
+    "superficie": "desconocida"
+   },
+   "alias": [
+    "VILLAFONTANA PISTA 1",
+    "VILLAFONTANA PISTA 2"
+   ],
+   "tipo_probable": "exterior",
+   "fuentes": [
+    "https://www.mostoles.es/MostolesDeporte/es/instalaciones-plazas-libres-solicitud-espacios/directorio-instalaciones/polideportivo-municipal-villafontana"
+   ],
+   "notas": "El polideportivo municipal tiene exactamente '2 Pistas exteriores polivalentes', lo que encaja con 'PISTA 1/2', pero ninguna fuente numera las pistas: podrían ser también divisiones del pabellón. Se deja tipo desconocido. 'tipo_probable' NO verificado."
+  },
+  {
+   "id": "vfv-sin-identificar",
+   "nombre": "V.F.V (sin identificar)",
+   "recinto": null,
+   "pista": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "fuente_coordenadas": "Ninguna",
+   "tipo": "desconocido",
+   "superficie": "desconocida",
+   "exposicion": "desconocida",
+   "verificacion": {
+    "coordenadas": "desconocida",
+    "tipo": "desconocido",
+    "superficie": "desconocida"
+   },
+   "alias": [
+    "V.F.V"
+   ],
+   "fuentes": [],
+   "notas": "No se ha encontrado ninguna fuente que explique la sigla. Podría aludir a Villafontana, pero no se asume. Requiere confirmación con la Concejalía de Deportes."
+  },
+  {
+   "id": "polideportivo-la-loma-pabellon",
+   "nombre": "Pabellón del Polideportivo Municipal La Loma",
+   "recinto": "Polideportivo Municipal La Loma",
+   "pista": "Pabellón cubierto",
+   "direccion": "Avenida de la ONU, s/n, Móstoles",
+   "lat": 40.32676,
+   "lon": -3.85291,
+   "fuente_coordenadas": "OSM way/272791507 'La Loma' (leisure=sports_centre, Avenida de la O.N.U.); centroide del recinto",
+   "tipo": "pabellon_cerrado",
+   "superficie": "desconocida",
+   "exposicion": "baja",
+   "verificacion": {
+    "coordenadas": "verificada",
+    "tipo": "verificado",
+    "superficie": "desconocida"
+   },
+   "alias": [
+    "PABELLÓN LA LOMA",
+    "Pabellon La Loma"
+   ],
+   "fuentes": [
+    "https://www.mostoles.es/MostolesDeporte/es/instalaciones-plazas-libres-solicitud-espacios/directorio-instalaciones/polideportivo-municipal-loma",
+    "https://nominatim.openstreetmap.org/lookup?osm_ids=W272791507&format=json"
+   ],
+   "notas": "Web municipal: '1 Pabellón Cubierto', '3 Pistas de Pádel', 'Pista exterior' (una imagen del directorio menciona 'Pista exterior La Loma 2'). Los alias del calendario dicen 'PABELLÓN', así que se asignan al pabellón cubierto, no a la pista exterior."
+  },
+  {
+   "id": "pabellon-paco-sedano-pau4",
+   "nombre": "Pabellón Municipal Paco Sedano (PAU-4)",
+   "recinto": "Pabellón Municipal Paco Sedano / Polideportivo PAU-4 Móstoles Sur",
+   "pista": "Pabellón (zonas A, B y C)",
+   "direccion": "Calle Perseo, 95, Móstoles",
+   "lat": 40.30611,
+   "lon": -3.867,
+   "fuente_coordenadas": "OSM node/11383661390 'Polideportivo PAU-4 Móstoles Sur' (Calle de Perseo)",
+   "tipo": "pabellon_cerrado",
+   "superficie": "desconocida",
+   "exposicion": "baja",
+   "verificacion": {
+    "coordenadas": "verificada",
+    "tipo": "verificado",
+    "superficie": "desconocida"
+   },
+   "alias": [
+    "PAU 4 ZONA A",
+    "PAU 4 ZONA B",
+    "PAU 4 ZONA C",
+    "Pabellon Pau"
+   ],
+   "fuentes": [
+    "https://www.mostoles.es/MostolesDeporte/es/instalaciones-plazas-libres-solicitud-espacios/directorio-instalaciones/pabellon-municipal-paco-sedano",
+    "https://nominatim.openstreetmap.org/lookup?osm_ids=N11383661390&format=json"
+   ],
+   "notas": "La ficha municipal del Pabellón Paco Sedano da 'Calle Perseo, nº 95', instalación 'Pabellón' y una foto titulada 'Pabellon deportivo PAU'. OSM sitúa el 'Polideportivo PAU-4 Móstoles Sur' en Calle de Perseo. La identificación PAU 4 = Paco Sedano es muy probable pero se basa en esa coincidencia; posiblemente coincide también con el 'Pabellón Municipal Móstoles Sur' citado por terceros (sin confirmar). OJO: en el PAU-4 existe además una pista exterior de fútbol 5 en calle Hiades (inaugurada por el Ayuntamiento, según prensa local) que NO debe confundirse con este pabellón."
+  },
+  {
+   "id": "pabellon-pablo-sarasate",
+   "nombre": "Pabellón Pablo Sarasate (CEIP Pablo Sarasate)",
+   "recinto": "CEIP Pablo Sarasate (Pabellones Municipales Deportivos M3)",
+   "pista": "Pabellón",
+   "direccion": "Calle Jaén, 4, 28935 Móstoles",
+   "lat": 40.32647,
+   "lon": -3.87474,
+   "fuente_coordenadas": "OSM relation/2953700 'Colegio de Educación Infantil y Primaria Pablo Sarasate' (centroide del colegio, no del pabellón)",
+   "tipo": "pabellon_cerrado",
+   "superficie": "desconocida",
+   "exposicion": "baja",
+   "verificacion": {
+    "coordenadas": "verificada",
+    "tipo": "verificado",
+    "superficie": "desconocida"
+   },
+   "alias": [
+    "PABELLÓN PABLO SARASATE",
+    "Pablo Sarasate"
+   ],
+   "fuentes": [
+    "https://www.mostoles.es/MostolesDeporte/es/instalaciones-plazas-libres-solicitud-espacios/directorio-instalaciones/pabellones-municipales-deportivos-m3/colegio-pablo-sarasate",
+    "https://www.educa.madrid.org/cp.sarasate.mostoles"
+   ],
+   "notas": "Incluido por el Ayuntamiento en 'Pabellones Municipales Deportivos M3' con dirección Calle Jaén 4 (misma que el CEIP). El nombre del calendario incluye 'PABELLÓN'. Se asume que 'Pablo Sarasate' sin prefijo es alias del mismo pabellón (ambos en fútbol sala)."
+  },
+  {
+   "id": "benito-perez-galdos",
+   "nombre": "Benito Pérez Galdós (pabellón municipal / CEIP)",
+   "recinto": "CEIP Benito Pérez Galdós (Pabellones Municipales Deportivos M3: 'Pabellón Benito Pérez Galdós')",
+   "pista": null,
+   "direccion": "Paseo de Arroyomolinos, 44, Móstoles",
+   "lat": 40.31361,
+   "lon": -3.87456,
+   "fuente_coordenadas": "OSM relation/2958582 'Colegio de Educación Infantil y Primaria Benito Pérez Galdós' (centroide del colegio)",
+   "tipo": "desconocido",
+   "superficie": "desconocida",
+   "exposicion": "desconocida",
+   "verificacion": {
+    "coordenadas": "verificada",
+    "tipo": "desconocido",
+    "superficie": "desconocida"
+   },
+   "alias": [
+    "BENITO PEREZ GALDOS"
+   ],
+   "tipo_probable": "pabellon_cerrado",
+   "fuentes": [
+    "https://www.mostoles.es/MostolesDeporte/es/instalaciones-plazas-libres-solicitud-espacios/directorio-instalaciones/pabellones-municipales-deportivos-m3/pabellon-benito-perez-galdos",
+    "https://www.educa.madrid.org/cp.perezgaldos.mostoles"
+   ],
+   "notas": "El Ayuntamiento tiene un 'Pabellón Benito Pérez Galdós' en Paseo Arroyomolinos 44 (misma dirección que el CEIP). Se usa para baloncesto, fútbol sala y voleibol, lo que encaja con un pabellón, pero el nombre del calendario no dice 'pabellón' y el colegio puede tener además pistas exteriores: tipo no verificado para cada partido. Comprobar con la Concejalía."
+  },
+  {
+   "id": "leon-felipe",
+   "nombre": "León Felipe (CEIP / pabellón municipal M3)",
+   "recinto": "CEIP León Felipe (incluido en Pabellones Municipales Deportivos M3)",
+   "pista": null,
+   "direccion": "Avenida de Carlos V, 28, 28936 Móstoles",
+   "lat": 40.31967,
+   "lon": -3.85184,
+   "fuente_coordenadas": "OSM way/28685496 'Colegio de Educación Infantil y Primaria León Felipe' (centroide del colegio)",
+   "tipo": "desconocido",
+   "superficie": "desconocida",
+   "exposicion": "desconocida",
+   "verificacion": {
+    "coordenadas": "verificada",
+    "tipo": "desconocido",
+    "superficie": "desconocida"
+   },
+   "alias": [
+    "LEON FELIPE"
+   ],
+   "tipo_probable": "pabellon_cerrado",
+   "fuentes": [
+    "https://www.mostoles.es/MostolesDeporte/es/instalaciones-plazas-libres-solicitud-espacios/directorio-instalaciones/pabellones-municipales-deportivos-m3/colegio-publico-leon-felipe",
+    "https://www.educa.madrid.org/cp.leonfelipe.mostoles"
+   ],
+   "notas": "El 'Colegio Público León Felipe' aparece en la sección municipal 'Pabellones Municipales Deportivos M3', pero su ficha no enumera espacios. No se puede saber si el calendario usa el pabellón o una pista exterior. Ojo: hay otro 'Colegio Público León Felipe' en Fuenlabrada (Parque Miraflores); no confundir."
+  },
+  {
+   "id": "estoril-ii-pabellon",
+   "nombre": "Pabellón Estoril II",
+   "recinto": "Club Deportivo Estoril II / Polideportivo Parque Estoril II (privado)",
+   "pista": "Pabellón",
+   "direccion": "Calle del Pintor Picasso, s/n, 28932 Móstoles (según salir.com)",
+   "lat": 40.33201,
+   "lon": -3.86031,
+   "fuente_coordenadas": "OSM way/219954916 'Polideportivo Parque Estoril II' (leisure=sports_centre, sport=multi); centroide del recinto",
+   "tipo": "pabellon_cerrado",
+   "superficie": "desconocida",
+   "exposicion": "baja",
+   "verificacion": {
+    "coordenadas": "verificada",
+    "tipo": "inferido_del_nombre",
+    "superficie": "desconocida"
+   },
+   "alias": [
+    "PABELLON ESTORIL II"
+   ],
+   "fuentes": [
+    "https://nominatim.openstreetmap.org/lookup?osm_ids=W219954916&format=json",
+    "https://www.salir.com/piscina-club-deportivo-estoril-2-mostoles-neg-134913.html",
+    "https://rfef.es/es/futbol-sala/noticias/movistar-inter-fs-presenta-al-cde-mostoles-futsal-como-miembro-extensa-red"
+   ],
+   "notas": "No figura en el directorio municipal: es un club deportivo privado (Club Deportivo Estoril II), sede del C.D.E. Móstoles Futsal Estoril II. Ninguna fuente fiable describe el pabellón; el tipo sale solo del nombre 'PABELLON'."
+  },
+  {
+   "id": "estoril-ii-pista-exterior",
+   "nombre": "Pista exterior Estoril II",
+   "recinto": "Club Deportivo Estoril II / Polideportivo Parque Estoril II (privado)",
+   "pista": "Pista exterior",
+   "direccion": "Calle del Pintor Picasso, s/n, 28932 Móstoles (según salir.com)",
+   "lat": 40.33201,
+   "lon": -3.86031,
+   "fuente_coordenadas": "OSM way/219954916 (centroide del recinto, no de la pista)",
+   "tipo": "exterior",
+   "superficie": "desconocida",
+   "exposicion": "alta",
+   "verificacion": {
+    "coordenadas": "aproximada",
+    "tipo": "inferido_del_nombre",
+    "superficie": "desconocida"
+   },
+   "alias": [
+    "PISTA EXTERIOR ESTORIL II"
+   ],
+   "fuentes": [
+    "https://nominatim.openstreetmap.org/lookup?osm_ids=W219954916&format=json"
+   ],
+   "notas": "Tipo deducido del literal 'PISTA EXTERIOR'. Superficie desconocida."
+  },
+  {
+   "id": "ceip-gabriel-celaya-pista-exterior",
+   "nombre": "Pista exterior CEIP Gabriel Celaya",
+   "recinto": "CEIP Gabriel Celaya",
+   "pista": "Pista exterior",
+   "direccion": "Calle del Pintor Murillo, 32, El Recreo, Móstoles",
+   "lat": 40.32584,
+   "lon": -3.87348,
+   "fuente_coordenadas": "OSM relation/2953699 'Colegio de Educación Infantil y Primaria Gabriel Celaya' (centroide del colegio)",
+   "tipo": "exterior",
+   "superficie": "desconocida",
+   "exposicion": "alta",
+   "verificacion": {
+    "coordenadas": "aproximada",
+    "tipo": "inferido_del_nombre",
+    "superficie": "desconocida"
+   },
+   "alias": [
+    "PISTA EXTERIOR G. CELAYA"
+   ],
+   "fuentes": [
+    "https://nominatim.openstreetmap.org/lookup?osm_ids=R2953699&format=json",
+    "https://www.educa.madrid.org/cp.gabrielcelaya.mostoles"
+   ],
+   "notas": "'G. CELAYA' identificado con el CEIP Gabriel Celaya, único centro de Móstoles con ese nombre en OSM. Coordenadas del colegio."
+  },
+  {
+   "id": "ceip-andres-segovia",
+   "nombre": "CEIP Andrés Segovia",
+   "recinto": "CEIP Andrés Segovia",
+   "pista": null,
+   "direccion": "Calle Empecinado, 60, Villafontana II, Móstoles",
+   "lat": 40.32049,
+   "lon": -3.85304,
+   "fuente_coordenadas": "OSM way/28685490 (centroide del colegio)",
+   "tipo": "desconocido",
+   "superficie": "desconocida",
+   "exposicion": "desconocida",
+   "verificacion": {
+    "coordenadas": "verificada",
+    "tipo": "desconocido",
+    "superficie": "desconocida"
+   },
+   "alias": [
+    "ANDRES SEGOVIA"
+   ],
+   "fuentes": [
+    "https://nominatim.openstreetmap.org/lookup?osm_ids=W28685490&format=json",
+    "https://www.educa.madrid.org/cp.andressegovia.mostoles"
+   ],
+   "notas": "Identificado como CEIP por ser el único centro de Móstoles con ese nombre. No se ha encontrado información pública sobre qué pista (patio exterior o gimnasio) se usa."
+  },
+  {
+   "id": "ceip-antonio-hernandez",
+   "nombre": "CEIP Antonio Hernández",
+   "recinto": "CEIP Antonio Hernández",
+   "pista": null,
+   "direccion": "Calle del Pintor Velázquez, 13, Iviasa, Móstoles",
+   "lat": 40.33032,
+   "lon": -3.86943,
+   "fuente_coordenadas": "OSM way/158220652 (centroide del colegio)",
+   "tipo": "desconocido",
+   "superficie": "desconocida",
+   "exposicion": "desconocida",
+   "verificacion": {
+    "coordenadas": "verificada",
+    "tipo": "desconocido",
+    "superficie": "desconocida"
+   },
+   "alias": [
+    "ANTONIO HERNANDEZ"
+   ],
+   "fuentes": [
+    "https://nominatim.openstreetmap.org/lookup?osm_ids=W158220652&format=json",
+    "https://www.educa.madrid.org/cp.antoniohernandez.mostoles"
+   ],
+   "notas": "Existe también una calle Antonio Hernández; se toma el colegio por ser el uso habitual de pistas escolares. Tipo de pista desconocido."
+  },
+  {
+   "id": "ceip-antusana",
+   "nombre": "CEIP Antusana",
+   "recinto": "CEIP Antusana",
+   "pista": null,
+   "direccion": "Calle del Río Sil, 28935 Móstoles (nº 60 según la Comunidad de Madrid para 'Centro Antusana')",
+   "lat": 40.31479,
+   "lon": -3.88004,
+   "fuente_coordenadas": "buscocolegio.com (enlace 'Buscar Colegios Cercanos'); no está mapeado como colegio en OSM (solo la Casa de Niños Antusana, way/28686039, 40.31418,-3.87989)",
+   "tipo": "desconocido",
+   "superficie": "desconocida",
+   "exposicion": "desconocida",
+   "verificacion": {
+    "coordenadas": "aproximada",
+    "tipo": "desconocido",
+    "superficie": "desconocida"
+   },
+   "alias": [
+    "ANTUSANA"
+   ],
+   "fuentes": [
+    "https://www.buscocolegio.com/madrid/mostoles/colegio-antusana",
+    "https://www.comunidad.madrid/node/991"
+   ],
+   "notas": "Buscocolegio indica 'Pistas Polideportivas' y 'Gimnasio' sin precisar cuál se usa. La zona de La Antusana (OSM node/1243395965) es otro punto; no usar. Coordenadas de fuente de terceros, coherentes con Calle Río Sil."
+  },
+  {
+   "id": "ceip-castelao",
+   "nombre": "CEIP Alfonso R. Castelao",
+   "recinto": "CEIP Alfonso R. Castelao",
+   "pista": null,
+   "direccion": "Calle Azorín, 24, 28935 Móstoles",
+   "lat": 40.32215,
+   "lon": -3.8801,
+   "fuente_coordenadas": "OSM way/159684307 (centroide del colegio)",
+   "tipo": "desconocido",
+   "superficie": "desconocida",
+   "exposicion": "desconocida",
+   "verificacion": {
+    "coordenadas": "verificada",
+    "tipo": "desconocido",
+    "superficie": "desconocida"
+   },
+   "alias": [
+    "CASTELAO"
+   ],
+   "fuentes": [
+    "https://nominatim.openstreetmap.org/lookup?osm_ids=W159684307&format=json",
+    "https://www.educa.madrid.org/cp.castelao.mostoles"
+   ],
+   "notas": "Tipo de pista desconocido."
+  },
+  {
+   "id": "ceip-ciudad-de-roma",
+   "nombre": "CEIP Ciudad de Roma",
+   "recinto": "CEIP Ciudad de Roma",
+   "pista": null,
+   "direccion": "Calle Moraleja de Enmedio, 21, Móstoles",
+   "lat": 40.31527,
+   "lon": -3.86706,
+   "fuente_coordenadas": "OSM way/28685704 (centroide del colegio)",
+   "tipo": "desconocido",
+   "superficie": "desconocida",
+   "exposicion": "desconocida",
+   "verificacion": {
+    "coordenadas": "verificada",
+    "tipo": "desconocido",
+    "superficie": "desconocida"
+   },
+   "alias": [
+    "CIUDAD DE ROMA"
+   ],
+   "fuentes": [
+    "https://nominatim.openstreetmap.org/lookup?osm_ids=W28685704&format=json",
+    "https://www.educa.madrid.org/cp.ciudadderoma.mostoles"
+   ],
+   "notas": "Tipo de pista desconocido."
+  },
+  {
+   "id": "colegio-andel",
+   "nombre": "Colegio Andel (centro privado)",
+   "recinto": "Centro Privado de Educación Primaria y Secundaria Andel",
+   "pista": null,
+   "direccion": "Calle Fuente Cisneros, 39, 28922 Alcorcón (Madrid)",
+   "lat": 40.33837,
+   "lon": -3.8577,
+   "fuente_coordenadas": "OSM way/191040034 (centroide del colegio)",
+   "tipo": "desconocido",
+   "superficie": "desconocida",
+   "exposicion": "desconocida",
+   "verificacion": {
+    "coordenadas": "verificada",
+    "tipo": "desconocido",
+    "superficie": "desconocida"
+   },
+   "alias": [
+    "COLEGIO ANDEL"
+   ],
+   "fuentes": [
+    "https://andel.es/",
+    "https://nominatim.openstreetmap.org/lookup?osm_ids=W191040034&format=json"
+   ],
+   "notas": "ATENCIÓN: el colegio está en el término municipal de ALCORCÓN (límite con Móstoles), según su propia web. No se ha encontrado otro 'Andel' en Móstoles. La web no describe las instalaciones deportivas."
+  },
+  {
+   "id": "ceip-las-cumbres",
+   "nombre": "CEIP Las Cumbres",
+   "recinto": "CEIP Las Cumbres",
+   "pista": null,
+   "direccion": "Calle del Río Ebro, 9, 28935 Móstoles",
+   "lat": 40.31447,
+   "lon": -3.87589,
+   "fuente_coordenadas": "OSM way/168307633 (centroide del colegio)",
+   "tipo": "desconocido",
+   "superficie": "desconocida",
+   "exposicion": "desconocida",
+   "verificacion": {
+    "coordenadas": "verificada",
+    "tipo": "desconocido",
+    "superficie": "desconocida"
+   },
+   "alias": [
+    "COLEGIO LAS CUMBRES"
+   ],
+   "fuentes": [
+    "https://nominatim.openstreetmap.org/lookup?osm_ids=W168307633&format=json",
+    "https://www.educa.madrid.org/cp.lascumbres.mostoles"
+   ],
+   "notas": "No confundir con la Piscina Municipal Las Cumbres (Calle Río Miño 2). Tipo de pista desconocido."
+  },
+  {
+   "id": "pista-las-cumbres",
+   "nombre": "Pista de Las Cumbres (sin identificar)",
+   "recinto": null,
+   "pista": "Pista de Las Cumbres",
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "fuente_coordenadas": "Ninguna",
+   "tipo": "desconocido",
+   "superficie": "desconocida",
+   "exposicion": "desconocida",
+   "verificacion": {
+    "coordenadas": "desconocida",
+    "tipo": "desconocido",
+    "superficie": "desconocida"
+   },
+   "alias": [
+    "PISTA DE LAS CUMBRES"
+   ],
+   "fuentes": [],
+   "notas": "No se ha encontrado ninguna instalación con este nombre. Candidatos no verificados: pista del CEIP Las Cumbres (40.31447,-3.87589) o una pista del entorno de la Piscina Municipal Las Cumbres (OSM way/285181196, 40.31701,-3.87912). Al figurar separado de 'COLEGIO LAS CUMBRES' podría ser un lugar distinto. Confirmar con la Concejalía."
+  },
+  {
+   "id": "colegio-villa-de-mostoles",
+   "nombre": "Colegio Villa de Móstoles (centro privado)",
+   "recinto": "Centro Privado de Educación Infantil, Primaria y Secundaria Villa de Móstoles",
+   "pista": null,
+   "direccion": "Calle Camino de Humanes, 40, Móstoles",
+   "lat": 40.31196,
+   "lon": -3.85664,
+   "fuente_coordenadas": "OSM way/158222003 (centroide del colegio)",
+   "tipo": "desconocido",
+   "superficie": "desconocida",
+   "exposicion": "desconocida",
+   "verificacion": {
+    "coordenadas": "verificada",
+    "tipo": "desconocido",
+    "superficie": "desconocida"
+   },
+   "alias": [
+    "COLEGIO VILLA DE MÓSTOLES"
+   ],
+   "fuentes": [
+    "https://nominatim.openstreetmap.org/lookup?osm_ids=W158222003&format=json",
+    "http://www.colegio-villademostoles.com/"
+   ],
+   "notas": "No confundir con el Centro Cultural / Teatro Villa de Móstoles (Plaza de la Cultura). Tipo de pista desconocido."
+  },
+  {
+   "id": "colegio-villa-de-mostoles-pistas-1-2",
+   "nombre": "Villa de Móstoles Pista 1 / Pista 2",
+   "recinto": "Probablemente Colegio Villa de Móstoles (no confirmado)",
+   "pista": "Pista 1 / Pista 2",
+   "direccion": "Calle Camino de Humanes, 40, Móstoles (si se confirma el recinto)",
+   "lat": 40.31196,
+   "lon": -3.85664,
+   "fuente_coordenadas": "OSM way/158222003 (centroide del colegio)",
+   "tipo": "desconocido",
+   "superficie": "desconocida",
+   "exposicion": "desconocida",
+   "verificacion": {
+    "coordenadas": "aproximada",
+    "tipo": "desconocido",
+    "superficie": "desconocida"
+   },
+   "alias": [
+    "VILLA DE MÓSTOLES PISTA 1",
+    "VILLA DE MÓSTOLES PISTA 2"
+   ],
+   "fuentes": [
+    "https://nominatim.openstreetmap.org/lookup?osm_ids=W158222003&format=json"
+   ],
+   "notas": "Se asocia al colegio privado Villa de Móstoles por el nombre (único recinto deportivo plausible con ese nombre); no confirmado. Pistas sin describir en fuentes públicas."
+  },
+  {
+   "id": "ceip-federico-garcia-lorca",
+   "nombre": "CEIP Federico García Lorca",
+   "recinto": "CEIP Federico García Lorca",
+   "pista": null,
+   "direccion": "Calle Francisco Javier Sauquillo, 26, Móstoles",
+   "lat": 40.33337,
+   "lon": -3.85609,
+   "fuente_coordenadas": "OSM way/28685313 (centroide del colegio)",
+   "tipo": "desconocido",
+   "superficie": "desconocida",
+   "exposicion": "desconocida",
+   "verificacion": {
+    "coordenadas": "verificada",
+    "tipo": "desconocido",
+    "superficie": "desconocida"
+   },
+   "alias": [
+    "FEDERICO GARCIA LORCA"
+   ],
+   "fuentes": [
+    "https://nominatim.openstreetmap.org/lookup?osm_ids=W28685313&format=json",
+    "https://www.educa.madrid.org/cp.garcialorca.mostoles"
+   ],
+   "notas": "Tipo de pista desconocido."
+  },
+  {
+   "id": "iviasa-sin-identificar",
+   "nombre": "Iviasa (sin identificar)",
+   "recinto": null,
+   "pista": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "fuente_coordenadas": "Ninguna",
+   "tipo": "desconocido",
+   "superficie": "desconocida",
+   "exposicion": "desconocida",
+   "verificacion": {
+    "coordenadas": "desconocida",
+    "tipo": "desconocido",
+    "superficie": "desconocida"
+   },
+   "alias": [
+    "IVIASA"
+   ],
+   "fuentes": [
+    "https://padeldir.com/en/spain/mostoles/centro-cultural-y-deportivo-iviasa/"
+   ],
+   "notas": "Iviasa es un barrio de Móstoles (OSM node/2309771282, 40.33085,-3.86570). Un directorio de pádel (terceros) cita un 'Centro Cultural y Deportivo Iviasa' en Calle Pintor Velázquez 7 (28932), pero no se ha podido confirmar en fuentes oficiales ni que sea la instalación del calendario. No existe un colegio llamado Iviasa. Confirmar con la Concejalía."
+  },
+  {
+   "id": "ceip-joan-miro",
+   "nombre": "Joan Miró (CEIP / Polideportivo)",
+   "recinto": "CEIP Joan Miró (junto al Polideportivo Joan Miró)",
+   "pista": null,
+   "direccion": "Calle de París, 3, Villafontana I, Móstoles",
+   "lat": 40.31621,
+   "lon": -3.86129,
+   "fuente_coordenadas": "OSM relation/3533421 (centroide del colegio). El 'Polideportivo Joan Miró' (OSM way/263086156, sport=multi) está en 40.31602,-3.86042, a <100 m",
+   "tipo": "desconocido",
+   "superficie": "desconocida",
+   "exposicion": "desconocida",
+   "verificacion": {
+    "coordenadas": "verificada",
+    "tipo": "desconocido",
+    "superficie": "desconocida"
+   },
+   "alias": [
+    "JOAN MIRÓ"
+   ],
+   "fuentes": [
+    "https://nominatim.openstreetmap.org/lookup?osm_ids=R3533421&format=json",
+    "https://nominatim.openstreetmap.org/lookup?osm_ids=W263086156&format=json",
+    "https://www.educa.madrid.org/cp.joanmiro.mostoles"
+   ],
+   "notas": "Ambigüedad: existen el CEIP Joan Miró y el Polideportivo Joan Miró contiguos. El polideportivo no aparece en el directorio municipal actual, por lo que no se conocen sus espacios. Las coordenadas sirven para ambos."
+  },
+  {
+   "id": "ceip-juan-de-ocana",
+   "nombre": "CEIP Juan de Ocaña",
+   "recinto": "CEIP Juan de Ocaña",
+   "pista": null,
+   "direccion": "Avenida de Iker Casillas, 25, 28935 Móstoles",
+   "lat": 40.32547,
+   "lon": -3.88521,
+   "fuente_coordenadas": "OSM way/69550417 'Colegio de Educación Infantil y Primaria Juan Ocaña' (centroide del colegio)",
+   "tipo": "desconocido",
+   "superficie": "desconocida",
+   "exposicion": "desconocida",
+   "verificacion": {
+    "coordenadas": "verificada",
+    "tipo": "desconocido",
+    "superficie": "desconocida"
+   },
+   "alias": [
+    "JUAN DE OCAÑA"
+   ],
+   "fuentes": [
+    "https://nominatim.openstreetmap.org/lookup?osm_ids=W69550417&format=json",
+    "https://www.educa.madrid.org/cp.juandeocana.mostoles"
+   ],
+   "notas": "No confundir con la calle Juan de Ocaña (Parque Vosa). Tipo de pista desconocido."
+  },
+  {
+   "id": "ceip-julian-besteiro",
+   "nombre": "CEIP Julián Besteiro",
+   "recinto": "CEIP Julián Besteiro",
+   "pista": null,
+   "direccion": "Calle del Desarrollo, 52, 28935 Móstoles",
+   "lat": 40.3118,
+   "lon": -3.86524,
+   "fuente_coordenadas": "OSM relation/3354567 (centroide del colegio)",
+   "tipo": "desconocido",
+   "superficie": "desconocida",
+   "exposicion": "desconocida",
+   "verificacion": {
+    "coordenadas": "verificada",
+    "tipo": "desconocido",
+    "superficie": "desconocida"
+   },
+   "alias": [
+    "JULIAN BESTEIRO"
+   ],
+   "fuentes": [
+    "https://nominatim.openstreetmap.org/lookup?osm_ids=R3354567&format=json",
+    "https://www.educa.madrid.org/cp.julianbesteiro.mostoles"
+   ],
+   "notas": "Tipo de pista desconocido."
+  },
+  {
+   "id": "ies-manuel-de-falla",
+   "nombre": "IES Manuel de Falla",
+   "recinto": "IES Manuel de Falla",
+   "pista": null,
+   "direccion": "Avenida Olímpica, 16, 28935 Móstoles",
+   "lat": 40.32802,
+   "lon": -3.88344,
+   "fuente_coordenadas": "OSM way/28685447 (centroide del instituto)",
+   "tipo": "desconocido",
+   "superficie": "desconocida",
+   "exposicion": "desconocida",
+   "verificacion": {
+    "coordenadas": "verificada",
+    "tipo": "desconocido",
+    "superficie": "desconocida"
+   },
+   "alias": [
+    "MANUEL DE FALLA"
+   ],
+   "fuentes": [
+    "https://nominatim.openstreetmap.org/lookup?osm_ids=W28685447&format=json",
+    "https://www.educa.madrid.org/ies.manueldefalla.mostoles",
+    "https://www.comunidad.madrid/centros/instituto-educacion-secundaria-manuel-falla-mostoles"
+   ],
+   "notas": "Es un instituto (IES), no un CEIP: es el único centro educativo con ese nombre encontrado en Móstoles. Tipo de pista desconocido."
+  },
+  {
+   "id": "ceip-maruja-mallo",
+   "nombre": "CEIP Maruja Mallo",
+   "recinto": "CEIP Maruja Mallo",
+   "pista": null,
+   "direccion": "Avenida de la Osa Menor, 4, 28938 Móstoles (BOCM 22/08/2018; el BOCM 06/08/2018 citaba Avenida de la Vía Láctea)",
+   "lat": 40.30707,
+   "lon": -3.8559,
+   "fuente_coordenadas": "APROXIMADA: punto de un tramo de la Avenida de la Osa Menor (OSM way/166881532). El colegio no está mapeado en OSM y ninguna fuente consultada publica sus coordenadas. Error posible de varios cientos de metros",
+   "tipo": "desconocido",
+   "superficie": "desconocida",
+   "exposicion": "desconocida",
+   "verificacion": {
+    "coordenadas": "aproximada",
+    "tipo": "desconocido",
+    "superficie": "desconocida"
+   },
+   "alias": [
+    "MARUJA MALLO"
+   ],
+   "fuentes": [
+    "https://www.bocm.es/boletin/CM_Orden_BOCM/2018/08/06/BOCM-20180806-2.PDF",
+    "https://www.bocm.es/boletin/CM_Orden_BOCM/2018/08/22/BOCM-20180822-8.PDF",
+    "https://www.micole.net/madrid/mostoles/colegio-maruja-mallo",
+    "https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/253452"
+   ],
+   "notas": "CEIP público creado en 2018 (PAU-4). Las ampliaciones contratadas por la Comunidad de Madrid incluyen 'Gimnasio y Pista Deportiva', pero no se sabe cuál se usa en el calendario. Conviene fijar las coordenadas exactas manualmente."
+  },
+  {
+   "id": "ceip-miguel-delibes",
+   "nombre": "CEIP Miguel Delibes",
+   "recinto": "CEIP Miguel Delibes",
+   "pista": null,
+   "direccion": "Avenida de la O.N.U., 19, Cerro Prieto, Móstoles",
+   "lat": 40.32749,
+   "lon": -3.85202,
+   "fuente_coordenadas": "OSM way/220333400 (centroide del colegio)",
+   "tipo": "desconocido",
+   "superficie": "desconocida",
+   "exposicion": "desconocida",
+   "verificacion": {
+    "coordenadas": "verificada",
+    "tipo": "desconocido",
+    "superficie": "desconocida"
+   },
+   "alias": [
+    "MIGUEL DELIBES"
+   ],
+   "fuentes": [
+    "https://nominatim.openstreetmap.org/lookup?osm_ids=W220333400&format=json",
+    "https://www.educa.madrid.org/cp.delibes.mostoles"
+   ],
+   "notas": "Tipo de pista desconocido."
+  },
+  {
+   "id": "ies-miguel-hernandez",
+   "nombre": "IES Miguel Hernández",
+   "recinto": "IES Miguel Hernández",
+   "pista": null,
+   "direccion": "Avenida de Carlos V, 1, Villafontana II, Móstoles",
+   "lat": 40.3229,
+   "lon": -3.84848,
+   "fuente_coordenadas": "OSM relation/3554048 (centroide del instituto)",
+   "tipo": "desconocido",
+   "superficie": "desconocida",
+   "exposicion": "desconocida",
+   "verificacion": {
+    "coordenadas": "verificada",
+    "tipo": "desconocido",
+    "superficie": "desconocida"
+   },
+   "alias": [
+    "MIGUEL HERNANDEZ"
+   ],
+   "fuentes": [
+    "https://nominatim.openstreetmap.org/lookup?osm_ids=R3554048&format=json",
+    "https://www.educa.madrid.org/ies.miguelhernandez.mostoles"
+   ],
+   "notas": "Instituto (IES); único centro de Móstoles con ese nombre (el CEIP Miguel Hernández encontrado está en Alcorcón). Se usa para voleibol; tipo de pista desconocido."
+  },
+  {
+   "id": "ceip-pablo-sorozabal",
+   "nombre": "CEIP Pablo Sorozábal",
+   "recinto": "CEIP Pablo Sorozábal",
+   "pista": null,
+   "direccion": "Calle de los Hermanos Pinzón, 21, Villafontana II, Móstoles",
+   "lat": 40.32278,
+   "lon": -3.85121,
+   "fuente_coordenadas": "OSM relation/2971410 (centroide del colegio)",
+   "tipo": "desconocido",
+   "superficie": "desconocida",
+   "exposicion": "desconocida",
+   "verificacion": {
+    "coordenadas": "verificada",
+    "tipo": "desconocido",
+    "superficie": "desconocida"
+   },
+   "alias": [
+    "PABLO SOROZABAL"
+   ],
+   "fuentes": [
+    "https://nominatim.openstreetmap.org/lookup?osm_ids=R2971410&format=json",
+    "https://www.educa.madrid.org/cp.sorozabal.mostoles"
+   ],
+   "notas": "Está en la misma calle que el Polideportivo Municipal Villafontana (Hermanos Pinzón 18). Tipo de pista desconocido."
+  },
+  {
+   "id": "pista-villaeuropa",
+   "nombre": "Pista Villaeuropa (sin confirmar)",
+   "recinto": "Posiblemente Colegio Villaeuropa (centro privado) — no confirmado",
+   "pista": "Pista",
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "fuente_coordenadas": "Ninguna confirmada. Candidato: OSM way/32012475 'Colegio Villaeuropa', Calle Benito Pérez Galdós 13 (40.32284,-3.87820)",
+   "tipo": "desconocido",
+   "superficie": "desconocida",
+   "exposicion": "desconocida",
+   "verificacion": {
+    "coordenadas": "desconocida",
+    "tipo": "desconocido",
+    "superficie": "desconocida"
+   },
+   "alias": [
+    "PISTA VILLAEUROPA"
+   ],
+   "fuentes": [
+    "https://nominatim.openstreetmap.org/lookup?osm_ids=W32012475&format=json",
+    "https://colegio-villaeuropa.com/"
+   ],
+   "notas": "No se ha encontrado una instalación pública llamada 'Pista Villaeuropa'. Podría ser la pista del colegio privado Villaeuropa o una pista de la zona del mismo nombre. 'Pista' no implica exterior. Confirmar."
+  },
+  {
+   "id": "ceip-principe-de-asturias",
+   "nombre": "CEIP Príncipe de Asturias",
+   "recinto": "CEIP Príncipe de Asturias",
+   "pista": null,
+   "direccion": "Calle Camino de Humanes, 36, Villafontana I, Móstoles",
+   "lat": 40.31431,
+   "lon": -3.85876,
+   "fuente_coordenadas": "OSM way/263086194 (centroide del colegio)",
+   "tipo": "desconocido",
+   "superficie": "desconocida",
+   "exposicion": "desconocida",
+   "verificacion": {
+    "coordenadas": "verificada",
+    "tipo": "desconocido",
+    "superficie": "desconocida"
+   },
+   "alias": [
+    "PRINCIPE DE ASTURIAS"
+   ],
+   "fuentes": [
+    "https://nominatim.openstreetmap.org/lookup?osm_ids=W263086194&format=json",
+    "https://www.educa.madrid.org/cp.principeasturias.mostoles"
+   ],
+   "notas": "No confundir con la Avenida del Príncipe de Asturias (Villaviciosa de Odón / Las Nieves). Tipo de pista desconocido."
+  },
+  {
+   "id": "ceip-rafael-alberti",
+   "nombre": "CEIP Rafael Alberti",
+   "recinto": "CEIP Rafael Alberti",
+   "pista": null,
+   "direccion": "Calle del Río Miño, 7, 28935 Móstoles",
+   "lat": 40.31517,
+   "lon": -3.87966,
+   "fuente_coordenadas": "OSM way/279307693 (centroide del colegio)",
+   "tipo": "desconocido",
+   "superficie": "desconocida",
+   "exposicion": "desconocida",
+   "verificacion": {
+    "coordenadas": "verificada",
+    "tipo": "desconocido",
+    "superficie": "desconocida"
+   },
+   "alias": [
+    "RAFAEL ALBERTI"
+   ],
+   "fuentes": [
+    "https://nominatim.openstreetmap.org/lookup?osm_ids=W279307693&format=json",
+    "https://www.educa.madrid.org/cp.alberti.mostoles"
+   ],
+   "notas": "Tipo de pista desconocido."
+  },
+  {
+   "id": "ceip-rosalia-de-castro",
+   "nombre": "CEIP Rosalía de Castro",
+   "recinto": "CEIP Rosalía de Castro",
+   "pista": null,
+   "direccion": "Calle Berlín, 2, 28938 Móstoles",
+   "lat": 40.31824,
+   "lon": -3.86456,
+   "fuente_coordenadas": "OSM way/171789388 (centroide del colegio)",
+   "tipo": "desconocido",
+   "superficie": "desconocida",
+   "exposicion": "desconocida",
+   "verificacion": {
+    "coordenadas": "verificada",
+    "tipo": "desconocido",
+    "superficie": "desconocida"
+   },
+   "alias": [
+    "ROSALÍA DE CASTRO"
+   ],
+   "fuentes": [
+    "https://nominatim.openstreetmap.org/lookup?osm_ids=W171789388&format=json",
+    "https://www.educa.madrid.org/cp.rosaliadecastro.mostoles"
+   ],
+   "notas": "Tipo de pista desconocido."
+  },
+  {
+   "id": "ceip-vicente-aleixandre",
+   "nombre": "CEIP Vicente Aleixandre",
+   "recinto": "CEIP Vicente Aleixandre",
+   "pista": null,
+   "direccion": "Calle Nueva York, 14, Villafontana I, Móstoles",
+   "lat": 40.31568,
+   "lon": -3.85676,
+   "fuente_coordenadas": "OSM way/32012288 (centroide del colegio)",
+   "tipo": "desconocido",
+   "superficie": "desconocida",
+   "exposicion": "desconocida",
+   "verificacion": {
+    "coordenadas": "verificada",
+    "tipo": "desconocido",
+    "superficie": "desconocida"
+   },
+   "alias": [
+    "VICENTE ALEIXANDRE"
+   ],
+   "fuentes": [
+    "https://nominatim.openstreetmap.org/lookup?osm_ids=W32012288&format=json",
+    "https://www.educa.madrid.org/cp.vicentealeixandre.mostoles"
+   ],
+   "notas": "Hay otro CEIP Vicente Aleixandre en Alcorcón (Calle Polvoranca); no confundir. Tipo de pista desconocido."
+  }
+ ]
+}
