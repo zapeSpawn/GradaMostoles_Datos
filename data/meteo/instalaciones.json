@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-18T18:00:00Z",
+ "actualizado": "2026-12-19T12:00:00Z",
  "nota": "Catálogo de instalaciones. Investigación del 18/12/2026 con fuentes públicas (web municipal MostolesDeporte, OpenStreetMap/Nominatim, webs de los centros). Lo no verificado queda como desconocido; ver verificacion, fuentes y notas de cada entrada y docs/meteo/INSTALACIONES.md. Para añadir una instalación o un nombre nuevo del calendario basta con editar este archivo.",
  "municipio": {
   "nombre": "Móstoles",
@@ -15,6 +15,31 @@
   "https://nominatim.openstreetmap.org/ (datos © OpenStreetMap contributors, ODbL 1.0)",
   "https://www.educa.madrid.org/ (webs de centros enlazadas desde OSM)"
  ],
+ "tipo_por_deporte_por_clase": {
+  "_nota": "Dónde se juega cada deporte en una clase de recinto cuando la instalación no tiene ni tipo_por_deporte propio ni tipo conocido. Claves: deporte (exacto o primeras palabras: FÚTBOL vale para FÚTBOL SALA y FÚTBOL 7). Colegios: el fútbol, el voleibol y el balonmano (donde el fútbol sala) se juegan en la pista deportiva exterior y el baloncesto en el gimnasio (patrón indicado por el responsable el 19/12/2026 a partir de CEIP Maruja Mallo). Inferido: cada colegio puede ser distinto; lo propio de una instalación gana.",
+  "colegio": {
+   "FÚTBOL": {
+    "tipo": "exterior",
+    "pista": "Pista deportiva exterior",
+    "verificacion": "inferida"
+   },
+   "VOLEIBOL": {
+    "tipo": "exterior",
+    "pista": "Pista deportiva exterior",
+    "verificacion": "inferida"
+   },
+   "BALONMANO": {
+    "tipo": "exterior",
+    "pista": "Pista deportiva exterior",
+    "verificacion": "inferida"
+   },
+   "BALONCESTO": {
+    "tipo": "pabellon_cerrado",
+    "pista": "Gimnasio",
+    "verificacion": "inferida"
+   }
+  }
+ },
  "instalaciones": [
   {
    "id": "iker-casillas-campo-1",
@@ -458,6 +483,7 @@
    "lon": -3.87348,
    "fuente_coordenadas": "OSM relation/2953699 'Colegio de Educación Infantil y Primaria Gabriel Celaya' (centroide del colegio)",
    "tipo": "exterior",
+   "clase": "colegio",
    "superficie": "desconocida",
    "exposicion": "alta",
    "verificacion": {
@@ -484,6 +510,7 @@
    "lon": -3.85304,
    "fuente_coordenadas": "OSM way/28685490 (centroide del colegio)",
    "tipo": "desconocido",
+   "clase": "colegio",
    "superficie": "desconocida",
    "exposicion": "desconocida",
    "verificacion": {
@@ -510,6 +537,7 @@
    "lon": -3.86943,
    "fuente_coordenadas": "OSM way/158220652 (centroide del colegio)",
    "tipo": "desconocido",
+   "clase": "colegio",
    "superficie": "desconocida",
    "exposicion": "desconocida",
    "verificacion": {
@@ -536,6 +564,7 @@
    "lon": -3.88004,
    "fuente_coordenadas": "buscocolegio.com (enlace 'Buscar Colegios Cercanos'); no está mapeado como colegio en OSM (solo la Casa de Niños Antusana, way/28686039, 40.31418,-3.87989)",
    "tipo": "desconocido",
+   "clase": "colegio",
    "superficie": "desconocida",
    "exposicion": "desconocida",
    "verificacion": {
@@ -562,6 +591,7 @@
    "lon": -3.8801,
    "fuente_coordenadas": "OSM way/159684307 (centroide del colegio)",
    "tipo": "desconocido",
+   "clase": "colegio",
    "superficie": "desconocida",
    "exposicion": "desconocida",
    "verificacion": {
@@ -588,6 +618,7 @@
    "lon": -3.86706,
    "fuente_coordenadas": "OSM way/28685704 (centroide del colegio)",
    "tipo": "desconocido",
+   "clase": "colegio",
    "superficie": "desconocida",
    "exposicion": "desconocida",
    "verificacion": {
@@ -614,6 +645,7 @@
    "lon": -3.8577,
    "fuente_coordenadas": "OSM way/191040034 (centroide del colegio)",
    "tipo": "desconocido",
+   "clase": "colegio",
    "superficie": "desconocida",
    "exposicion": "desconocida",
    "verificacion": {
@@ -640,6 +672,7 @@
    "lon": -3.87589,
    "fuente_coordenadas": "OSM way/168307633 (centroide del colegio)",
    "tipo": "desconocido",
+   "clase": "colegio",
    "superficie": "desconocida",
    "exposicion": "desconocida",
    "verificacion": {
@@ -688,12 +721,13 @@
    "lat": 40.31196,
    "lon": -3.85664,
    "fuente_coordenadas": "OSM way/158222003 (centroide del colegio)",
-   "tipo": "desconocido",
+   "tipo": "pabellon_cerrado",
+   "clase": "colegio",
    "superficie": "desconocida",
    "exposicion": "desconocida",
    "verificacion": {
     "coordenadas": "verificada",
-    "tipo": "desconocido",
+    "tipo": "verificado",
     "superficie": "desconocida"
    },
    "alias": [
@@ -701,9 +735,10 @@
    ],
    "fuentes": [
     "https://nominatim.openstreetmap.org/lookup?osm_ids=W158222003&format=json",
-    "http://www.colegio-villademostoles.com/"
+    "http://www.colegio-villademostoles.com/",
+    "Indicación del responsable de GradaMóstoles (19/12/2026)"
    ],
-   "notas": "No confundir con el Centro Cultural / Teatro Villa de Móstoles (Plaza de la Cultura). Tipo de pista desconocido."
+   "notas": "No confundir con el Centro Cultural / Teatro Villa de Móstoles (Plaza de la Cultura). Se juega en el pabellón (según el responsable, 19/12/2026: «lo normal es pabellón»)."
   },
   {
    "id": "colegio-villa-de-mostoles-pistas-1-2",
@@ -714,12 +749,13 @@
    "lat": 40.31196,
    "lon": -3.85664,
    "fuente_coordenadas": "OSM way/158222003 (centroide del colegio)",
-   "tipo": "desconocido",
+   "tipo": "pabellon_cerrado",
+   "clase": "colegio",
    "superficie": "desconocida",
    "exposicion": "desconocida",
    "verificacion": {
     "coordenadas": "aproximada",
-    "tipo": "desconocido",
+    "tipo": "inferido",
     "superficie": "desconocida"
    },
    "alias": [
@@ -727,9 +763,10 @@
     "VILLA DE MÓSTOLES PISTA 2"
    ],
    "fuentes": [
-    "https://nominatim.openstreetmap.org/lookup?osm_ids=W158222003&format=json"
+    "https://nominatim.openstreetmap.org/lookup?osm_ids=W158222003&format=json",
+    "Indicación del responsable de GradaMóstoles (19/12/2026)"
    ],
-   "notas": "Se asocia al colegio privado Villa de Móstoles por el nombre (único recinto deportivo plausible con ese nombre); no confirmado. Pistas sin describir en fuentes públicas."
+   "notas": "Se asocia al colegio privado Villa de Móstoles por el nombre (único recinto deportivo plausible con ese nombre); no confirmado. Pistas sin describir en fuentes públicas. Tipo inferido: el responsable indica que en el Villa de Móstoles lo normal es jugar en el pabellón (19/12/2026); no consta si «Pista 1/2» son divisiones del pabellón."
   },
   {
    "id": "ceip-federico-garcia-lorca",
@@ -741,6 +778,7 @@
    "lon": -3.85609,
    "fuente_coordenadas": "OSM way/28685313 (centroide del colegio)",
    "tipo": "desconocido",
+   "clase": "colegio",
    "superficie": "desconocida",
    "exposicion": "desconocida",
    "verificacion": {
@@ -792,6 +830,7 @@
    "lon": -3.86129,
    "fuente_coordenadas": "OSM relation/3533421 (centroide del colegio). El 'Polideportivo Joan Miró' (OSM way/263086156, sport=multi) está en 40.31602,-3.86042, a <100 m",
    "tipo": "desconocido",
+   "clase": "colegio",
    "superficie": "desconocida",
    "exposicion": "desconocida",
    "verificacion": {
@@ -819,6 +858,7 @@
    "lon": -3.88521,
    "fuente_coordenadas": "OSM way/69550417 'Colegio de Educación Infantil y Primaria Juan Ocaña' (centroide del colegio)",
    "tipo": "desconocido",
+   "clase": "colegio",
    "superficie": "desconocida",
    "exposicion": "desconocida",
    "verificacion": {
@@ -845,6 +885,7 @@
    "lon": -3.86524,
    "fuente_coordenadas": "OSM relation/3354567 (centroide del colegio)",
    "tipo": "desconocido",
+   "clase": "colegio",
    "superficie": "desconocida",
    "exposicion": "desconocida",
    "verificacion": {
@@ -871,6 +912,7 @@
    "lon": -3.88344,
    "fuente_coordenadas": "OSM way/28685447 (centroide del instituto)",
    "tipo": "desconocido",
+   "clase": "colegio",
    "superficie": "desconocida",
    "exposicion": "desconocida",
    "verificacion": {
@@ -898,6 +940,24 @@
    "lon": -3.8559,
    "fuente_coordenadas": "APROXIMADA: punto de un tramo de la Avenida de la Osa Menor (OSM way/166881532). El colegio no está mapeado en OSM y ninguna fuente consultada publica sus coordenadas. Error posible de varios cientos de metros",
    "tipo": "desconocido",
+   "clase": "colegio",
+   "tipo_por_deporte": {
+    "FÚTBOL": {
+     "tipo": "exterior",
+     "pista": "Pista deportiva exterior",
+     "verificacion": "verificada"
+    },
+    "VOLEIBOL": {
+     "tipo": "exterior",
+     "pista": "Pista deportiva exterior",
+     "verificacion": "verificada"
+    },
+    "BALONCESTO": {
+     "tipo": "pabellon_cerrado",
+     "pista": "Gimnasio",
+     "verificacion": "verificada"
+    }
+   },
    "superficie": "desconocida",
    "exposicion": "desconocida",
    "verificacion": {
@@ -912,9 +972,10 @@
     "https://www.bocm.es/boletin/CM_Orden_BOCM/2018/08/06/BOCM-20180806-2.PDF",
     "https://www.bocm.es/boletin/CM_Orden_BOCM/2018/08/22/BOCM-20180822-8.PDF",
     "https://www.micole.net/madrid/mostoles/colegio-maruja-mallo",
-    "https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/253452"
+    "https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/253452",
+    "Indicación del responsable de GradaMóstoles (19/12/2026)"
    ],
-   "notas": "CEIP público creado en 2018 (PAU-4). Las ampliaciones contratadas por la Comunidad de Madrid incluyen 'Gimnasio y Pista Deportiva', pero no se sabe cuál se usa en el calendario. Conviene fijar las coordenadas exactas manualmente."
+   "notas": "CEIP público creado en 2018 (PAU-4). Las ampliaciones contratadas por la Comunidad de Madrid incluyen 'Gimnasio y Pista Deportiva', Según el responsable (19/12/2026): el fútbol y el voleibol se juegan en la pista exterior y el baloncesto en el gimnasio (tipo_por_deporte). Para otros deportes el tipo sigue sin constar. Conviene fijar las coordenadas exactas manualmente."
   },
   {
    "id": "ceip-miguel-delibes",
@@ -926,6 +987,7 @@
    "lon": -3.85202,
    "fuente_coordenadas": "OSM way/220333400 (centroide del colegio)",
    "tipo": "desconocido",
+   "clase": "colegio",
    "superficie": "desconocida",
    "exposicion": "desconocida",
    "verificacion": {
@@ -952,6 +1014,7 @@
    "lon": -3.84848,
    "fuente_coordenadas": "OSM relation/3554048 (centroide del instituto)",
    "tipo": "desconocido",
+   "clase": "colegio",
    "superficie": "desconocida",
    "exposicion": "desconocida",
    "verificacion": {
@@ -978,6 +1041,7 @@
    "lon": -3.85121,
    "fuente_coordenadas": "OSM relation/2971410 (centroide del colegio)",
    "tipo": "desconocido",
+   "clase": "colegio",
    "superficie": "desconocida",
    "exposicion": "desconocida",
    "verificacion": {
@@ -1030,6 +1094,7 @@
    "lon": -3.85876,
    "fuente_coordenadas": "OSM way/263086194 (centroide del colegio)",
    "tipo": "desconocido",
+   "clase": "colegio",
    "superficie": "desconocida",
    "exposicion": "desconocida",
    "verificacion": {
@@ -1056,6 +1121,7 @@
    "lon": -3.87966,
    "fuente_coordenadas": "OSM way/279307693 (centroide del colegio)",
    "tipo": "desconocido",
+   "clase": "colegio",
    "superficie": "desconocida",
    "exposicion": "desconocida",
    "verificacion": {
@@ -1082,6 +1148,7 @@
    "lon": -3.86456,
    "fuente_coordenadas": "OSM way/171789388 (centroide del colegio)",
    "tipo": "desconocido",
+   "clase": "colegio",
    "superficie": "desconocida",
    "exposicion": "desconocida",
    "verificacion": {
@@ -1108,6 +1175,7 @@
    "lon": -3.85676,
    "fuente_coordenadas": "OSM way/32012288 (centroide del colegio)",
    "tipo": "desconocido",
+   "clase": "colegio",
    "superficie": "desconocida",
    "exposicion": "desconocida",
    "verificacion": {
