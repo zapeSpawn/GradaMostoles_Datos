@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generado": "2026-12-25T13:33:17Z",
+ "generado": "2026-12-25T19:44:27Z",
  "proveedor": {
   "id": "open-meteo",
   "nombre": "Open-Meteo",
@@ -246,7 +246,7 @@
   "fuente": "aemet-meteoalerta",
   "atribucion": "© AEMET (avisos Meteoalerta)",
   "zona": "722802",
-  "obtenido": "2026-12-25T13:33:17Z",
+  "obtenido": "2026-12-25T19:44:27Z",
   "lista": []
  }
 }
